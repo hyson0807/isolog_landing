@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <LegalLayout title="Terms of Service" lastUpdated="July 2026">
+    <LegalLayout title="Terms of Service" lastUpdated="November 2026">
       <h2>1. Acceptance of Terms</h2>
       <p>
         By downloading, installing, or using IsoLog (&quot;the App&quot;), you
@@ -135,8 +135,9 @@ export default function TermsPage() {
 
       <h2>8. Premium Features</h2>
       <p>
-        Some features of the App require a one-time purchase (IsoLog Pro).
-        Premium features include:
+        Some features of the App require IsoLog Pro, available as a 6-month
+        auto-renewing subscription or a one-time lifetime purchase. Premium
+        features include:
       </p>
       <ul>
         <li>Tracking tab with dosage and skin trend charts</li>
@@ -144,6 +145,20 @@ export default function TermsPage() {
         <li>Backup and cross-device sync</li>
         <li>Ad-free experience</li>
       </ul>
+      <p>
+        <strong>Auto-renewing subscription.</strong> The 6-month plan is billed
+        to your Apple ID or Google Play account at confirmation of purchase and
+        renews automatically every 6 months at the then-current price unless
+        cancelled at least 24 hours before the end of the current period. You
+        can manage or cancel your subscription in your App Store or Google
+        Play account settings. Cancelling stops future renewals; access
+        continues until the end of the paid period.
+      </p>
+      <p>
+        <strong>Lifetime purchase.</strong> The lifetime option is a one-time
+        payment that unlocks IsoLog Pro without an expiration date. Existing
+        lifetime purchases remain valid.
+      </p>
       <p>
         All purchases are final and non-refundable, except as required by
         applicable law or app store policies.
