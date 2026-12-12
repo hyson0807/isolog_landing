@@ -4,7 +4,7 @@ import { SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 import { OG_BASE } from "@/lib/seo";
 
 const DESCRIPTION =
-  "How IsoLog handles your data. Your medication records and skin logs are stored on your device — read our full privacy policy.";
+  "How IsoLog handles your data — medication and skin logs, the community, and the AI counselor Iso. Read our full privacy policy.";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="July 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 2026">
       <h2>Introduction</h2>
       <p>
         IsoLog (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;) is
@@ -53,14 +53,28 @@ export default function PrivacyPage() {
           device.
         </li>
         <li>
-          <strong>Community Content:</strong> If you sign in and use the
-          community boards, we collect the content you create — posts, comments,
-          likes, and any photos you choose to attach to a post (up to 5 per
-          post) — along with your nickname. This content is stored on our
-          servers and is publicly visible to other users of the app. Reading the
-          community does not require an account, but posting, commenting, and
-          liking do. If you report or block another user, we store that action
-          to operate our moderation tools.
+          <strong>Community Content:</strong> If you use the community boards,
+          we collect the content you create — posts, comments, likes, and any
+          photos you choose to attach to a post (up to 5 per post) — along with
+          your nickname. This content is stored on our servers and is publicly
+          visible to other users of the app. Reading the community does not
+          require an account. Posting, commenting, and liking work without
+          signing in through a guest account (see below). If you report or block
+          another user, we store that action to operate our moderation tools.
+        </li>
+        <li>
+          <strong>Guest Account:</strong> If you post in the community or use
+          the AI counselor Iso without signing in, we create a guest account
+          linked to a random device identifier and an auto-generated nickname
+          (for example, user12345). It contains no email or name. If you later
+          sign in, your guest activity is moved to your account.
+        </li>
+        <li>
+          <strong>AI Counselor (Iso) Conversations:</strong> If you agree to use
+          Iso, we collect the messages you send and Iso&apos;s replies, a
+          summary of your recent records prepared on your device, and your own
+          community posts and comments. Details are in{" "}
+          <a href="#counselor">AI Counselor (Iso)</a> below.
         </li>
         <li>
           <strong>Device Identifier:</strong> A randomly generated ID is
@@ -84,7 +98,7 @@ export default function PrivacyPage() {
       <h2>Data Storage &amp; Sync</h2>
       <p>
         Your medication tracking data is stored locally on your device by
-        default. Only when an IsoLog Pro subscriber signs in and uses the sync
+        default. When an IsoLog Pro subscriber signs in and uses the sync
         feature, your medication and skin condition records are transmitted
         over encrypted connections (HTTPS) and stored on servers managed by
         IsoLog, so that your records can be backed up and restored on other
@@ -92,7 +106,75 @@ export default function PrivacyPage() {
         stored on our servers to operate the leaderboard. Community posts,
         comments, and attached photos are stored on our servers (including image
         hosting on Cloudflare R2) so they can be shown to other users. If you
-        never sign in, your medication data never leaves your device.
+        use the AI counselor Iso, a summary of your records and your
+        conversations are sent as described in{" "}
+        <a href="#counselor">AI Counselor (Iso)</a>. If you never sign in and
+        never use Iso, your medication data never leaves your device.
+      </p>
+      <p>
+        Our servers are located in Singapore. Iso&apos;s AI provider processes
+        requests in the United States. Your data may therefore be processed
+        outside your country of residence, always over encrypted connections.
+      </p>
+
+      <h2 id="counselor" className="scroll-mt-24">
+        AI Counselor (Iso)
+      </h2>
+      <p>
+        Iso is an optional AI chat feature that answers general questions about
+        isotretinoin, skin, and skincare, and can explain your own IsoLog
+        records. Iso is an AI, not a doctor or pharmacist, and it can make
+        mistakes. It does not diagnose, prescribe, or set your dose. Before you
+        first use Iso, the app asks for your consent to the data sharing
+        described here. If you do not agree, Iso stays off and nothing is sent.
+      </p>
+      <p>
+        <strong>What is sent with each question:</strong>
+      </p>
+      <ul>
+        <li>Your message and recent messages in your conversation with Iso</li>
+        <li>
+          A summary of your records that the app prepares on your device: your
+          medication plan and dose setting, doses logged (mainly the last 8
+          weeks, with totals), skin condition logs, drinking days, and up to
+          three recent short notes from your skin logs. Your full raw records
+          are not sent.
+        </li>
+        <li>Your five most recent community posts and comments</li>
+        <li>
+          Your app language, device region (to show the right emergency
+          numbers and local rules), and time zone
+        </li>
+      </ul>
+      <p>
+        <strong>Who processes it:</strong> Iso&apos;s replies are generated by
+        OpenAI (OpenAI, L.L.C.), which acts as our service provider. We send
+        requests through OpenAI&apos;s API with storage turned off. Under
+        OpenAI&apos;s API terms, this data is not used to train OpenAI&apos;s
+        models, and OpenAI may keep it for up to 30 days only to detect abuse,
+        then deletes it. We also use OpenAI&apos;s moderation service to check
+        messages for signs of self-harm so Iso can show crisis resources. We
+        do not sell this data or use it for advertising.
+      </p>
+      <p>
+        <strong>What we store and for how long:</strong> Your conversation with
+        Iso is stored on our servers so it appears on your devices and so Iso
+        can remember earlier context. Older parts of a conversation are
+        condensed into a short summary. We also keep a daily count of your
+        questions to apply usage limits. Your conversation is kept until you
+        delete it.
+      </p>
+      <p>
+        <strong>How to delete it:</strong> Tap the menu (⋯) in the Iso chat and
+        choose <strong>Delete chat</strong> to permanently delete your
+        conversation and its summary from our servers. Deleting your account
+        also deletes your conversations. You can stop using Iso at any time.
+      </p>
+      <p>
+        <strong>Legal basis:</strong> Health-related information is sensitive.
+        We process it for Iso only with your explicit consent, which you give
+        in the app before first use and can withdraw at any time by deleting
+        your chat and no longer using Iso.
       </p>
 
       <h2>Leaderboards</h2>
@@ -138,6 +220,20 @@ export default function PrivacyPage() {
           privacy policies.
         </li>
         <li>
+          <strong>OpenAI:</strong> To generate replies from the AI counselor Iso
+          and to check messages for self-harm risk, only when you use Iso. See{" "}
+          <a href="#counselor">AI Counselor (Iso)</a>.
+        </li>
+        <li>
+          <strong>Google Cloud Translation:</strong> To translate community
+          posts and comments when you tap translate. Only the text being
+          translated is sent.
+        </li>
+        <li>
+          <strong>Sentry:</strong> To collect error reports from our servers so
+          we can fix problems.
+        </li>
+        <li>
           <strong>Google AdMob:</strong> For displaying advertisements to free
           users. AdMob may collect device information for ad personalization.
           You can opt out of personalized ads in your device settings.
@@ -145,7 +241,7 @@ export default function PrivacyPage() {
       </ul>
       <p>
         Your health records are never sold or shared with third parties for
-        marketing purposes.
+        marketing or advertising purposes.
       </p>
 
       <h2>Data Security</h2>
@@ -162,10 +258,17 @@ export default function PrivacyPage() {
         Uninstalling the app deletes the data stored on your device. If you
         used sync while signed in, data backed up on our servers is retained so
         you can restore it by signing in again. You can permanently delete your
-        account and all server data, including synced records, game scores, and
-        community posts, comments, and photos, at any time in{" "}
+        account and all server data, including synced records, game scores,
+        community posts, comments, and photos, and your conversations with Iso,
+        at any time in{" "}
         <strong>Settings &gt; Account &gt; Delete Account</strong> inside the
         app. Deletion is immediate and cannot be recovered.
+      </p>
+      <p>
+        Without an account, you can delete your conversation with Iso from the
+        chat menu (<strong>Delete chat</strong>) and delete your own community
+        posts and comments at any time. To delete any other data tied to a
+        guest account, contact us at the email below.
       </p>
 
       <h2>Children&apos;s Privacy</h2>
