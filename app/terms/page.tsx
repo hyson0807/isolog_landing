@@ -70,7 +70,7 @@ export default function TermsPage() {
       </h2>
       <p>
         Iso is an optional chat feature powered by artificial intelligence
-        (provided by OpenAI). By agreeing to use Iso in the App, you understand
+        (provided by OpenAI). Iso is currently in beta. By agreeing to use Iso in the App, you understand
         and agree that:
       </p>
       <ul>
@@ -101,6 +101,11 @@ export default function TermsPage() {
         <li>
           You will not use Iso to get content that is unlawful or harmful, try
           to make it break its rules, or send automated or excessive requests.
+        </li>
+        <li>
+          If a reply looks wrong or harmful, report it in the App (tap the
+          thumbs-down under the reply, or press and hold it and choose
+          Report). We review reported replies to improve Iso&apos;s safety.
         </li>
         <li>
           Iso has daily usage limits, which are higher for IsoLog Pro. Limits
@@ -186,6 +191,11 @@ export default function TermsPage() {
         our discretion, with or without notice. You are solely responsible for
         the content you post, and IsoLog is not liable for content created by
         users.
+      </p>
+      <p>
+        To keep the boards active, the IsoLog team also posts and replies, and
+        some of these posts are written with the help of AI. They share general
+        experiences and information, not medical advice.
       </p>
 
       <h2>9. Premium Features</h2>
