@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 // 즉시 처리된다.
 export default function DeleteAccountPage() {
   return (
-    <LegalLayout title="Delete Your Account or Data" lastUpdated="July 2026">
+    <LegalLayout title="Delete Your Account or Data" lastUpdated="December 2026">
       <p>
         This page explains how to delete your <strong>IsoLog</strong> account,
         or delete some or all of your data without deleting your account.
@@ -56,8 +56,23 @@ export default function DeleteAccountPage() {
         <li>
           All medication and skin condition records backed up on our servers
         </li>
+        <li>Your game scores and leaderboard entries</li>
+        <li>
+          Your community posts, comments, attached photos, likes, reports, and
+          blocks
+        </li>
+        <li>
+          Your conversations with the AI counselor Iso, their summary, your
+          daily question counts, and any Iso replies you reported
+        </li>
         <li>All active sign-in sessions</li>
       </ul>
+      <p>
+        We keep only a de-identified marker that an account existed (no email,
+        name, records, or content) so that the same Google or Apple account can
+        sign up again cleanly. Purchase records are kept by Apple, Google, and
+        our payment provider RevenueCat as required for transactions and tax.
+      </p>
       <p>
         During deletion, you can choose whether to also remove the records
         stored locally on your device, or keep them on the device for offline
@@ -75,6 +90,15 @@ export default function DeleteAccountPage() {
           <strong>Calendar</strong> tab, tap a date, and uncheck the medication
           record or clear the skin record. If you are signed in, the deletion
           is applied to our servers automatically within seconds.
+        </li>
+        <li>
+          <strong>Iso conversations:</strong> In the Iso chat, tap the menu
+          (⋯) and choose <strong>Delete chat</strong>.
+        </li>
+        <li>
+          <strong>Community posts and comments:</strong> Open the post or
+          comment, tap the menu (⋯), and choose <strong>Delete</strong>. Photos
+          attached to a post are deleted with it.
         </li>
         <li>
           <strong>All records at once:</strong> Email us (see below) and we
@@ -99,8 +123,10 @@ export default function DeleteAccountPage() {
           removed when the account is deleted.
         </li>
         <li>
-          We do not retain backups of deleted accounts. No additional
-          retention period applies beyond the above.
+          We do not keep separate backups of deleted accounts. Our database
+          provider keeps short-term recovery history for disaster recovery
+          only; deleted data drops out of it automatically when that history
+          expires.
         </li>
       </ul>
 

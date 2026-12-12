@@ -39,8 +39,9 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Account Information (only if you sign in):</strong> If you
-          sign in with Google or Apple — to use cloud sync (IsoLog Pro) or to
-          join a game leaderboard — we collect your email address, name
+          sign in with Google or Apple — to use cloud sync (IsoLog Pro), to
+          join a game leaderboard, or to keep your community activity and Iso
+          conversations on your account — we collect your email address, name
           (nickname), and a social account identifier used to operate your
           account. You can set or change your nickname inside the app; if you
           appear on a game leaderboard, your nickname is visible to other users.
@@ -51,6 +52,12 @@ export default function PrivacyPage() {
           servers and displayed on the global leaderboard together with your
           nickname. For all other users, game scores are stored only on your
           device.
+        </li>
+        <li>
+          <strong>Purchase History:</strong> If you buy IsoLog Pro, RevenueCat
+          receives your App Store or Google Play purchase and subscription
+          status so we can unlock Pro features. We do not receive your payment
+          card details.
         </li>
         <li>
           <strong>Community Content:</strong> If you use the community boards,
@@ -77,15 +84,20 @@ export default function PrivacyPage() {
           <a href="#counselor">AI Counselor (Iso)</a> below.
         </li>
         <li>
-          <strong>Device Identifier:</strong> A randomly generated ID is
-          created for premium feature management. This ID cannot be used to
-          identify you personally.
+          <strong>Device Identifier:</strong> The app creates a random ID on
+          your device. It is used to restore purchases without an account
+          (shared with RevenueCat) and, if you use the community or Iso without
+          signing in, as the key of your guest account. It is not your
+          advertising ID and contains no name, email, or contact details.
         </li>
       </ul>
 
       <h2>Information We Do NOT Collect</h2>
       <ul>
-        <li>Location data</li>
+        <li>
+          Location data (GPS or precise location) — Iso uses only your
+          device&apos;s region setting
+        </li>
         <li>Health records beyond what you enter in the app</li>
         <li>Contacts</li>
         <li>
@@ -112,9 +124,11 @@ export default function PrivacyPage() {
         never use Iso, your medication data never leaves your device.
       </p>
       <p>
-        Our servers are located in Singapore. Iso&apos;s AI provider processes
-        requests in the United States. Your data may therefore be processed
-        outside your country of residence, always over encrypted connections.
+        Our servers are located in Singapore. Iso&apos;s AI provider (OpenAI)
+        processes requests in the United States, and the other services listed
+        under Third-Party Services may process data in other countries. Your
+        data may therefore be processed outside your country of residence,
+        always over encrypted connections.
       </p>
 
       <h2 id="counselor" className="scroll-mt-24">
@@ -167,8 +181,12 @@ export default function PrivacyPage() {
       <p>
         <strong>How to delete it:</strong> Tap the menu (⋯) in the Iso chat and
         choose <strong>Delete chat</strong> to permanently delete your
-        conversation and its summary from our servers. Deleting your account
-        also deletes your conversations. You can stop using Iso at any time.
+        conversation and its summary from our servers. If you reported one of
+        Iso&apos;s replies, that reply and the question you asked just before
+        it are kept with the report so we can review AI safety, and your daily
+        question counts are kept to apply usage limits; both are deleted when
+        you delete your account. Deleting your account also deletes your
+        conversations. You can stop using Iso at any time.
       </p>
       <p>
         <strong>Legal basis:</strong> Health-related information is sensitive.
@@ -221,22 +239,31 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>OpenAI:</strong> To generate replies from the AI counselor Iso
-          and to check messages for self-harm risk, only when you use Iso. See{" "}
-          <a href="#counselor">AI Counselor (Iso)</a>.
+          and to check messages for self-harm risk when you use Iso (see{" "}
+          <a href="#counselor">AI Counselor (Iso)</a>). We also use OpenAI to
+          help write community posts and replies: recent public community posts
+          and comments, with the nicknames shown next to them, may be sent to
+          OpenAI for this. Your private records and Iso conversations are not
+          used for this.
         </li>
         <li>
-          <strong>Google Cloud Translation:</strong> To translate community
-          posts and comments when you tap translate. Only the text being
-          translated is sent.
+          <strong>Google Cloud Translation:</strong> To detect the language of
+          community posts and comments when they are written, and to translate
+          them when you tap translate. Only the text of the post or comment is
+          sent — no account information.
         </li>
         <li>
           <strong>Sentry:</strong> To collect error reports from our servers so
-          we can fix problems.
+          we can fix problems. Error reports do not include the content of your
+          requests, such as your records or Iso messages.
         </li>
         <li>
           <strong>Google AdMob:</strong> For displaying advertisements to free
-          users. AdMob may collect device information for ad personalization.
-          You can opt out of personalized ads in your device settings.
+          users. We request non-personalized ads only, and the app does not
+          ask for permission to track you. AdMob may still collect device
+          information (such as IP address and device identifiers) to serve
+          ads, measure them, and prevent fraud, as described in Google&apos;s
+          privacy policy.
         </li>
       </ul>
       <p>
