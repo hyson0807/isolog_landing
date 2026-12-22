@@ -2,40 +2,44 @@ import Image from "next/image";
 import Link from "next/link";
 import { SUPPORT_EMAIL } from "@/lib/constants";
 
+const LINK =
+  "flex min-h-11 items-center transition-colors duration-150 hover:text-ink sm:min-h-0";
+
 export default function Footer() {
   return (
-    <footer className="border-t border-orange-200/70 bg-[linear-gradient(180deg,#fff0e8_0%,#fff7f2_100%)]">
-      <div className="mx-auto max-w-6xl px-5 py-14 md:py-20">
-        <div className="flex flex-col gap-8 border-b border-orange-200/70 pb-10 md:flex-row md:items-end md:justify-between">
-          <Link href="/" className="flex items-center gap-3">
+    <footer className="border-t border-line bg-page">
+      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 md:py-16">
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+          <Link href="/" className="flex h-11 items-center gap-2">
             <Image
               src="/logo.png"
-              alt="IsoLog logo"
-              width={48}
-              height={48}
-              className="size-11 rounded-xl sm:size-12"
+              alt=""
+              width={32}
+              height={32}
+              className="size-8 rounded-lg"
             />
-            <span className="text-3xl font-semibold tracking-tight text-gray-900 sm:text-4xl">
-              IsoLog
-            </span>
+            <span className="text-lg font-semibold text-ink">IsoLog</span>
           </Link>
-          <nav className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium text-gray-700">
-            <Link href="/accutane-tracker" className="transition hover:text-brand-dark">
-              Accutane Tracker Guide
+          <nav
+            aria-label="Footer"
+            className="flex flex-col text-[15px] text-ink-2 sm:flex-row sm:flex-wrap sm:gap-x-8 sm:gap-y-2"
+          >
+            <Link href="/accutane-tracker" className={LINK}>
+              Accutane tracker guide
             </Link>
-            <a href={`mailto:${SUPPORT_EMAIL}`} className="transition hover:text-brand-dark">
+            <a href={`mailto:${SUPPORT_EMAIL}`} className={LINK}>
               Support
             </a>
-            <Link href="/privacy" className="transition hover:text-brand-dark">
-              Privacy Policy
+            <Link href="/privacy" className={LINK}>
+              Privacy policy
             </Link>
-            <Link href="/terms" className="transition hover:text-brand-dark">
-              Terms of Service
+            <Link href="/terms" className={LINK}>
+              Terms of service
             </Link>
           </nav>
         </div>
-        <div className="mt-8 space-y-3 text-sm leading-relaxed text-gray-500">
-          <p>
+        <div className="mt-8 space-y-3 border-t border-line pt-8 text-sm leading-relaxed text-ink-3">
+          <p className="max-w-2xl">
             IsoLog is a personal tracking tool. It does not provide medical
             advice, diagnosis, or treatment. Always follow your
             dermatologist&apos;s guidance about your isotretinoin course.

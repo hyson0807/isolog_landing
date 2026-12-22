@@ -5,7 +5,7 @@ import { trackDownloadClick } from "@/lib/track";
 
 function AppleIcon() {
   return (
-    <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6 sm:h-7 sm:w-7" aria-hidden>
+    <svg viewBox="0 0 24 24" fill="currentColor" className="size-6" aria-hidden>
       <path d="M17.05 12.54c-.03-2.89 2.36-4.27 2.47-4.34-1.34-1.96-3.43-2.23-4.18-2.26-1.78-.18-3.47 1.05-4.37 1.05-.9 0-2.29-1.02-3.77-1-1.94.03-3.72 1.13-4.72 2.86-2.01 3.49-.51 8.66 1.45 11.49.96 1.39 2.1 2.94 3.6 2.89 1.45-.06 1.99-.93 3.74-.93s2.24.93 3.77.9c1.56-.03 2.54-1.41 3.49-2.81 1.1-1.61 1.55-3.17 1.58-3.25-.04-.02-3.03-1.16-3.06-4.6zM14.17 4.06c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.37 1.74-.74.85-1.39 2.22-1.22 3.53 1.29.1 2.6-.65 3.4-1.61z" />
     </svg>
   );
@@ -49,18 +49,14 @@ function Badge({ href, platform, topLine, bottomLine, icon }: BadgeProps) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackDownloadClick(platform)}
-      className={`flex h-14 w-full items-center justify-center gap-2 rounded-xl px-2 text-white shadow-sm transition duration-200 hover:scale-[1.04] hover:shadow-lg active:scale-[0.98] motion-reduce:transform-none sm:w-44 sm:gap-2.5 ${
-        platform === "android"
-          ? "bg-black hover:bg-[#202124]"
-          : "bg-gray-900 hover:bg-black"
-      }`}
+      className="flex h-14 w-full items-center justify-center gap-2 rounded-xl bg-ink px-2 text-white transition-[background-color,transform] duration-150 hover:bg-[#262d47] active:scale-[0.98] sm:w-40 sm:gap-2.5 lg:w-44"
     >
       {icon}
       <span className="text-left leading-tight">
-        <span className="block whitespace-nowrap text-[9px] font-medium uppercase tracking-wide text-gray-300 sm:text-[10px]">
+        <span className="block whitespace-nowrap text-xs text-white/70">
           {topLine}
         </span>
-        <span className="block whitespace-nowrap text-sm font-semibold sm:text-base">
+        <span className="block whitespace-nowrap text-base font-medium">
           {bottomLine}
         </span>
       </span>

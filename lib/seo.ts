@@ -11,7 +11,7 @@ export const OG_BASE = {
       url: "/og.png",
       width: 1200,
       height: 630,
-      alt: "IsoLog — Never miss a dose of your isotretinoin course",
+      alt: "IsoLog home screen next to the line: Track every dose of your Accutane course",
     },
   ],
 } satisfies Metadata["openGraph"];

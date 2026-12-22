@@ -73,7 +73,7 @@ const STRUCTURED_DATA = {
 };
 
 // Shared text styles (no typography plugin — mirror LegalLayout's prose look).
-const H2 = "text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl";
+const H2 = "text-2xl font-medium tracking-tight text-gray-900 sm:text-3xl";
 const P = "mt-4 leading-relaxed text-gray-600";
 const UL = "mt-4 space-y-2 pl-5 list-disc marker:text-brand text-gray-600";
 
@@ -83,7 +83,7 @@ export default function AccutaneTrackerPage() {
       <Header />
       <main className="flex-1">
         {/* Hero */}
-        <section className="bg-gradient-to-b from-white via-brand-tint to-orange-100/60">
+        <section className="border-b border-line">
           <div className="mx-auto max-w-3xl px-5 pt-12 pb-14 lg:pt-16 lg:pb-20">
             <nav
               aria-label="Breadcrumb"
@@ -97,7 +97,7 @@ export default function AccutaneTrackerPage() {
               </span>
               <span className="text-gray-700">Accutane Tracker</span>
             </nav>
-            <h1 className="mt-5 text-balance text-4xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-5xl">
+            <h1 className="mt-5 text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-gray-900 sm:text-5xl">
               The Accutane tracker guide: stay on course from day one
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-gray-600">

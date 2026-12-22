@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
-import HeroPinned from "@/components/landing/HeroPinned";
-import Promise from "@/components/landing/Promise";
-import Bento from "@/components/landing/Bento";
-import Spotlight from "@/components/landing/Spotlight";
+import Hero from "@/components/landing/Hero";
+import Tracking from "@/components/landing/Tracking";
+import Community from "@/components/landing/Community";
+import Iso from "@/components/landing/Iso";
+import More from "@/components/landing/More";
 import FinalCta from "@/components/landing/FinalCta";
-import FloatingDownload from "@/components/landing/FloatingDownload";
 import {
   APP_STORE_URL,
   DEVELOPER_URL,
@@ -71,7 +71,7 @@ const STRUCTURED_DATA = {
       operatingSystem: "iOS, Android",
       applicationCategory: "HealthApplication",
       description:
-        "Isotretinoin (Accutane) tracker for acne treatment. Log daily doses, get reminders, track your cumulative dose, and keep a skin diary.",
+        "Isotretinoin (Accutane) tracker for acne treatment. Log daily doses, get reminders, track your cumulative dose and skin, join a community of people on the same treatment, and ask Iso, an AI assistant that knows your logs.",
       url: SITE_URL,
       installUrl: APP_STORE_URL,
       sameAs: [APP_STORE_URL, PLAY_STORE_URL],
@@ -108,36 +108,42 @@ const STRUCTURED_DATA = {
 
 function Faq() {
   return (
-    <section id="faq" className="scroll-mt-20 bg-cream py-20 md:py-32">
-      <div className="mx-auto max-w-2xl px-5">
-        <Reveal>
-          <h2 className="text-balance text-center text-4xl font-semibold leading-[1.1] tracking-tight text-gray-900 sm:text-5xl">
-            Frequently asked questions
+    <section id="faq" className="scroll-mt-16 py-16 md:py-24">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-6">
+        <Reveal className="md:col-span-4">
+          <h2 className="text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
+            Questions about isotretinoin
           </h2>
+          <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-3">
+            General information only, not medical advice. Always consult your
+            dermatologist.
+          </p>
         </Reveal>
-        <div className="mt-12 space-y-3 md:mt-16">
-          {FAQ_ITEMS.map((item, i) => (
-            <Reveal key={item.question} delay={i * 80}>
-              <details className="group rounded-2xl border border-orange-100 bg-white px-5 py-4 transition-shadow duration-300 open:shadow-[0_18px_40px_-24px_rgba(229,90,43,0.4)] hover:border-orange-200">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left font-medium text-gray-900 [&::-webkit-details-marker]:hidden">
+        <Reveal className="md:col-span-8">
+          <div className="border-b border-line">
+            {FAQ_ITEMS.map((item) => (
+              <details key={item.question} className="group border-t border-line">
+                <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-4 text-left text-lg font-medium text-ink [&::-webkit-details-marker]:hidden">
                   {item.question}
-                  <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-brand-tint text-brand transition-transform duration-300 group-open:rotate-45">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" className="size-4" aria-hidden>
-                      <path d="M12 5v14M5 12h14" />
-                    </svg>
-                  </span>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    className="size-5 shrink-0 text-ink-3 transition-transform duration-200 ease-out-soft group-open:rotate-45"
+                    aria-hidden
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
                 </summary>
-                <p className="mt-3 animate-fade-in leading-relaxed text-gray-600">
+                <p className="max-w-2xl pb-6 leading-relaxed text-ink-2">
                   {item.answer}
                 </p>
               </details>
-            </Reveal>
-          ))}
-        </div>
-        <p className="mt-6 text-center text-sm text-gray-500">
-          General information only, not medical advice. Always consult your
-          dermatologist.
-        </p>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -148,15 +154,15 @@ export default function Home() {
     <>
       <Header />
       <main className="flex-1">
-        <HeroPinned />
-        <Promise />
-        <Bento />
-        <Spotlight />
+        <Hero />
+        <Tracking />
+        <Community />
+        <Iso />
+        <More />
         <Faq />
         <FinalCta />
       </main>
       <Footer />
-      <FloatingDownload />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
