@@ -13,6 +13,8 @@ const PRO = [
   "No ads",
   "Dose and skin trend charts",
   "Iso, 30 questions a day",
+  "Home screen widgets on iPhone",
+  "Backup and sync across devices",
 ];
 
 function Check() {
