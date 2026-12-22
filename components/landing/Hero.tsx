@@ -15,6 +15,17 @@ export default function Hero() {
             same treatment.
           </p>
           <StoreBadges className="mt-8 max-w-sm sm:max-w-none" />
+          <p className="mt-4 flex items-center gap-1.5 text-sm text-ink-2">
+            <svg
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              className="size-4 text-brand"
+              aria-hidden
+            >
+              <path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.8l-5.1 2.7 1-5.7-4.1-4 5.7-.8L10 1.8z" />
+            </svg>
+            4.4 on the App Store. Free to download
+          </p>
         </div>
 
         <div className="relative h-[420px] overflow-hidden rounded-[28px] bg-brand-tint sm:h-[520px] md:h-[560px] lg:h-[640px]">

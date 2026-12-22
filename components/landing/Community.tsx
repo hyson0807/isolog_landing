@@ -41,8 +41,9 @@ function DailyQuestion({ className = "" }: { className?: string }) {
 export default function Community() {
   return (
     <section id="community" className="scroll-mt-16 py-16 md:py-24">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 sm:px-8 md:grid-cols-2 md:gap-12">
-        <Reveal>
+      {/* On phones the screen comes right after the intro, before the list. */}
+      <div className="mx-auto grid max-w-6xl gap-x-12 gap-y-8 px-5 sm:px-8 md:grid-cols-2">
+        <Reveal className="md:col-start-1 md:row-start-1 md:self-end">
           <h2 className="text-balance text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
             Answer the daily question, then read everyone else&apos;s
           </h2>
@@ -51,7 +52,25 @@ export default function Community() {
             isotretinoin. Share a line or two and see how other people on the
             same treatment answered.
           </p>
-          <ul className="mt-8 max-w-xl">
+        </Reveal>
+
+        <Reveal
+          delay={60}
+          className="md:col-start-2 md:row-span-2 md:row-start-1 md:self-center"
+        >
+          <div className="relative h-[560px] overflow-hidden rounded-[28px] border border-line bg-white">
+            <Phone
+              src="/app/community.jpg"
+              alt="IsoLog community feed with experience posts, questions and a Daily Q tab"
+              sizes="280px"
+              className="absolute right-5 top-8 w-[248px] sm:right-12 sm:top-10 md:top-12 md:w-[280px]"
+            />
+            <DailyQuestion className="absolute bottom-5 left-5 w-[256px] sm:left-8 sm:w-[288px]" />
+          </div>
+        </Reveal>
+
+        <Reveal className="md:col-start-1 md:row-start-2 md:self-start">
+          <ul className="max-w-xl border-b border-line md:border-b-0">
             {POINTS.map((p) => (
               <li
                 key={p}
@@ -61,18 +80,6 @@ export default function Community() {
               </li>
             ))}
           </ul>
-        </Reveal>
-
-        <Reveal delay={60}>
-          <div className="relative h-[560px] overflow-hidden rounded-[28px] border border-line bg-white md:h-[560px]">
-            <Phone
-              src="/app/community.jpg"
-              alt="IsoLog community feed with experience posts, questions and a Daily Q tab"
-              sizes="280px"
-              className="absolute right-5 top-8 w-[248px] sm:right-12 sm:top-10 md:top-12 md:w-[280px]"
-            />
-            <DailyQuestion className="absolute bottom-5 left-5 w-[256px] sm:left-8 sm:w-[288px]" />
-          </div>
         </Reveal>
       </div>
     </section>

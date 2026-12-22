@@ -7,6 +7,8 @@ import Tracking from "@/components/landing/Tracking";
 import Community from "@/components/landing/Community";
 import Iso from "@/components/landing/Iso";
 import More from "@/components/landing/More";
+import Proof from "@/components/landing/Proof";
+import Plans from "@/components/landing/Plans";
 import FinalCta from "@/components/landing/FinalCta";
 import {
   APP_STORE_URL,
@@ -158,7 +160,9 @@ export default function Home() {
         <Tracking />
         <Community />
         <Iso />
+        <Proof />
         <More />
+        <Plans />
         <Faq />
         <FinalCta />
       </main>

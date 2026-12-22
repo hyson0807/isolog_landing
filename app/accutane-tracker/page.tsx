@@ -73,9 +73,9 @@ const STRUCTURED_DATA = {
 };
 
 // Shared text styles (no typography plugin — mirror LegalLayout's prose look).
-const H2 = "text-2xl font-medium tracking-tight text-gray-900 sm:text-3xl";
-const P = "mt-4 leading-relaxed text-gray-600";
-const UL = "mt-4 space-y-2 pl-5 list-disc marker:text-brand text-gray-600";
+const H2 = "text-2xl font-medium tracking-tight text-ink sm:text-3xl";
+const P = "mt-4 leading-relaxed text-ink-2";
+const UL = "mt-4 space-y-2 pl-5 list-disc marker:text-ink-3 text-ink-2";
 
 export default function AccutaneTrackerPage() {
   return (
@@ -87,7 +87,7 @@ export default function AccutaneTrackerPage() {
           <div className="mx-auto max-w-3xl px-5 pt-12 pb-14 lg:pt-16 lg:pb-20">
             <nav
               aria-label="Breadcrumb"
-              className="text-sm font-medium text-gray-500"
+              className="text-sm font-medium text-ink-3"
             >
               <Link href="/" className="transition hover:text-brand-dark">
                 Home
@@ -95,12 +95,12 @@ export default function AccutaneTrackerPage() {
               <span className="px-1.5" aria-hidden>
                 /
               </span>
-              <span className="text-gray-700">Accutane Tracker</span>
+              <span className="text-ink-2">Accutane Tracker</span>
             </nav>
-            <h1 className="mt-5 text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-gray-900 sm:text-5xl">
+            <h1 className="mt-5 text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
               The Accutane tracker guide: stay on course from day one
             </h1>
-            <p className="mt-5 text-lg leading-relaxed text-gray-600">
+            <p className="mt-5 text-lg leading-relaxed text-ink-2">
               An Accutane (isotretinoin) course runs for months, and the
               results depend on taking it consistently. This guide covers what
               an accutane tracker does, why your cumulative dose matters, and
@@ -191,7 +191,7 @@ export default function AccutaneTrackerPage() {
         </article>
 
         {/* Personal note (E-E-A-T) */}
-        <section className="bg-brand-tint/60">
+        <section className="border-y border-line bg-white">
           <div className="mx-auto max-w-3xl px-5 py-16 lg:py-20">
             <Reveal>
               <h2 className={H2}>
@@ -233,7 +233,7 @@ export default function AccutaneTrackerPage() {
                 to fade — and more facial redness, since my skin has grown more
                 sensitive over time.
               </p>
-              <p className="mt-4 rounded-xl border border-orange-200 bg-white/70 px-4 py-3 text-sm leading-relaxed text-gray-600">
+              <p className="mt-4 rounded-xl border border-line bg-page px-4 py-3 text-sm leading-relaxed text-ink-2">
                 This is my personal experience, not medical advice. Everyone
                 responds differently — only adjust your dose together with your
                 dermatologist.
@@ -246,20 +246,20 @@ export default function AccutaneTrackerPage() {
         <section className="mx-auto max-w-3xl px-5 py-16 text-center lg:py-20">
           <Reveal className="flex flex-col items-center gap-6">
             <h2 className={H2}>How IsoLog helps</h2>
-            <p className="max-w-xl leading-relaxed text-gray-600">
+            <p className="max-w-xl leading-relaxed text-ink-2">
               IsoLog turns all of this into a few taps: log each dose, get
               reminded before you forget, watch your cumulative dose add up, and
               keep a skin and alcohol diary — built specifically for people on
               isotretinoin.
             </p>
             <StoreBadges className="justify-center" />
-            <p className="text-sm text-gray-500">Free to download · iOS &amp; Android</p>
+            <p className="text-sm text-ink-3">Free to download · iOS &amp; Android</p>
           </Reveal>
         </section>
 
         {/* Disclaimer */}
-        <section className="border-t border-orange-100 bg-brand-tint/40">
-          <p className="mx-auto max-w-3xl px-5 py-8 text-center text-sm leading-relaxed text-gray-500">
+        <section className="border-t border-line">
+          <p className="mx-auto max-w-3xl px-5 py-8 text-center text-sm leading-relaxed text-ink-3">
             This page is general information only, not medical advice. Always
             consult your dermatologist about your treatment and dose.
           </p>
