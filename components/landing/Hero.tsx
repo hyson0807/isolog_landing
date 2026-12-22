@@ -1,4 +1,5 @@
 import StoreBadges from "@/components/StoreBadges";
+import { STORE_STATS } from "@/lib/constants";
 import Phone from "./Phone";
 
 export default function Hero() {
@@ -24,7 +25,7 @@ export default function Hero() {
             >
               <path d="M10 1.8l2.5 5.2 5.7.8-4.1 4 1 5.7L10 14.8l-5.1 2.7 1-5.7-4.1-4 5.7-.8L10 1.8z" />
             </svg>
-            4.4 on the App Store. Free to download
+            {STORE_STATS.appStoreUS.rating} on the App Store. Free to download
           </p>
         </div>
 
@@ -32,7 +33,7 @@ export default function Hero() {
           <Phone
             src="/app/home.jpg"
             alt="IsoLog home screen: today's 30 mg dose with a check-in button, this week's dose days, and a treatment total of 2,160 mg"
-            priority
+            preload
             sizes="(min-width: 1024px) 340px, (min-width: 640px) 300px, 248px"
             className="absolute left-1/2 top-10 w-[248px] -translate-x-1/2 sm:top-12 sm:w-[300px] lg:top-14 lg:w-[340px]"
           />

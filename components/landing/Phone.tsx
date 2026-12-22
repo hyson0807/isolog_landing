@@ -9,13 +9,14 @@ export default function Phone({
   alt,
   className = "",
   sizes = "320px",
-  priority = false,
+  preload = false,
 }: {
   src: string;
   alt: string;
   className?: string;
   sizes?: string;
-  priority?: boolean;
+  /** Set on the first-screen phone only: preloads it at high priority. */
+  preload?: boolean;
 }) {
   const button = "absolute w-[0.7cqw] rounded-[0.35cqw] bg-[#b9bac0]";
   return (
@@ -35,7 +36,8 @@ export default function Phone({
               fill
               sizes={sizes}
               quality={90}
-              priority={priority}
+              preload={preload}
+              fetchPriority={preload ? "high" : undefined}
               className="object-cover"
             />
           </div>

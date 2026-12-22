@@ -48,8 +48,8 @@ export default function Community() {
             Answer the daily question, then read everyone else&apos;s
           </h2>
           <p className="mt-4 max-w-xl text-lg leading-7 text-ink-2">
-            After you check in, IsoLog asks one short question about life on
-            isotretinoin. Share a line or two and see how other people on the
+            After you check in, the IsoLog community asks one short question
+            about life on isotretinoin. Share a line or two and see how other people on the
             same treatment answered.
           </p>
         </Reveal>

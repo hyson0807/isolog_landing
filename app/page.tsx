@@ -9,12 +9,16 @@ import Iso from "@/components/landing/Iso";
 import More from "@/components/landing/More";
 import Proof from "@/components/landing/Proof";
 import Plans from "@/components/landing/Plans";
+import GuideLinks from "@/components/landing/GuideLinks";
 import FinalCta from "@/components/landing/FinalCta";
 import {
   APP_STORE_URL,
   DEVELOPER_URL,
   PLAY_STORE_URL,
+  SITE_DESCRIPTION,
   SITE_URL,
+  STORE_STATS,
+  SUPPORT_EMAIL,
 } from "@/lib/constants";
 
 // Title, description, and openGraph intentionally fall through to the root
@@ -24,6 +28,26 @@ export const metadata: Metadata = {
 };
 
 const FAQ_ITEMS = [
+  {
+    question: "Is IsoLog free?",
+    answer:
+      "Yes. Dose check-ins, reminders, the calendar, your running treatment total, the skin log, drinking alerts, the community and curated articles are all free, and Iso answers 3 questions a day. IsoLog Pro is optional: it removes ads and adds dose and skin trend charts, 30 Iso questions a day, iPhone home screen widgets, and backup and sync across devices.",
+  },
+  {
+    question: "Is there a community for people taking isotretinoin?",
+    answer:
+      "Yes. IsoLog has a built-in community where people on isotretinoin share experiences and ask questions. After you check in, a daily question lets you post a short answer and read how others answered. You can read everything without an account, post as a guest, and translate posts written in English, Korean, German or Chinese.",
+  },
+  {
+    question: "What is Iso, the AI assistant in IsoLog?",
+    answer:
+      "Iso is an AI assistant inside IsoLog. You can ask about isotretinoin, side effects, drinking and skin care, and it answers with your last four weeks of dose and skin logs in view. It can also help you prepare questions for your next appointment. Iso is in beta. It is an AI, not a doctor, and it never diagnoses or sets your dose.",
+  },
+  {
+    question: "Does IsoLog work with low-dose or every-other-day schedules?",
+    answer:
+      "Yes. You can set a daily, every-other-day, every-third-day or weekly schedule and a dose from 5 mg to 50 mg, and change either at any point in your course. Reminders only go off on your dose days, and your cumulative total follows the dose you actually logged.",
+  },
   {
     question:
       "Does IsoLog work with Accutane, Roaccutane, Isotinon, and other brands?",
@@ -62,6 +86,7 @@ const STRUCTURED_DATA = {
       alternateName: "Iso Log",
       url: SITE_URL,
       logo: `${SITE_URL}/icon.png`,
+      email: SUPPORT_EMAIL,
       sameAs: [APP_STORE_URL, PLAY_STORE_URL, DEVELOPER_URL],
     },
     {
@@ -70,12 +95,29 @@ const STRUCTURED_DATA = {
       name: "IsoLog",
       // Matches the App Store / Play Store listing name.
       alternateName: "Accutane Tracking - IsoLog",
-      operatingSystem: "iOS, Android",
+      operatingSystem: "iOS 15.1 or later, Android",
       applicationCategory: "HealthApplication",
-      description:
-        "Isotretinoin (Accutane) tracker for acne treatment. Log daily doses, get reminders, track your cumulative dose and skin, join a community of people on the same treatment, and ask Iso, an AI assistant that knows your logs.",
+      applicationSubCategory: "Medication tracker",
+      description: SITE_DESCRIPTION,
       url: SITE_URL,
+      image: `${SITE_URL}/og.png`,
+      screenshot: ["home", "dosage", "calendar", "community", "counselor"].map(
+        (name) => `${SITE_URL}/app/${name}.jpg`,
+      ),
+      featureList: [
+        "Daily dose check-in",
+        "Dose reminders for daily, every-other-day and weekly schedules",
+        "Cumulative dose total and goal",
+        "Month calendar of doses",
+        "Skin log for breakouts and dryness",
+        "Drinking plan alerts",
+        "Community with a daily question",
+        "Iso, an AI assistant that reads your logs",
+        "Curated isotretinoin articles",
+      ],
+      inLanguage: ["en", "ko", "de", "zh-Hant"],
       installUrl: APP_STORE_URL,
+      downloadUrl: [APP_STORE_URL, PLAY_STORE_URL],
       sameAs: [APP_STORE_URL, PLAY_STORE_URL],
       author: { "@id": `${SITE_URL}/#organization` },
       publisher: { "@id": `${SITE_URL}/#organization` },
@@ -84,6 +126,14 @@ const STRUCTURED_DATA = {
         price: "0",
         priceCurrency: "USD",
       },
+      // US App Store figures, the same ones shown in the page's proof section.
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: STORE_STATS.appStoreUS.rating,
+        ratingCount: STORE_STATS.appStoreUS.count,
+        bestRating: "5",
+        worstRating: "1",
+      },
     },
     {
       "@type": "WebSite",
@@ -91,6 +141,7 @@ const STRUCTURED_DATA = {
       name: "IsoLog",
       alternateName: "Iso Log",
       url: SITE_URL,
+      inLanguage: "en",
       publisher: { "@id": `${SITE_URL}/#organization` },
       about: { "@id": `${SITE_URL}/#app` },
     },
@@ -114,7 +165,7 @@ function Faq() {
       <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-6">
         <Reveal className="md:col-span-4">
           <h2 className="text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-            Questions about isotretinoin
+            Questions about isotretinoin and IsoLog
           </h2>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-3">
             General information only, not medical advice. Always consult your
@@ -163,6 +214,7 @@ export default function Home() {
         <Proof />
         <More />
         <Plans />
+        <GuideLinks />
         <Faq />
         <FinalCta />
       </main>

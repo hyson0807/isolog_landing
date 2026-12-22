@@ -8,7 +8,7 @@ const NAV = [
   { href: "/#iso", label: "Iso" },
   { href: "/#pricing", label: "Pricing" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/accutane-tracker", label: "Guide" },
+  { href: "/guides", label: "Guides" },
 ];
 
 export default function Header() {

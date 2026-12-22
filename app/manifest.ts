@@ -1,15 +1,15 @@
 import type { MetadataRoute } from "next";
+import { SITE_DESCRIPTION } from "@/lib/constants";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "IsoLog — Isotretinoin & Accutane Tracker",
     short_name: "IsoLog",
-    description:
-      "Isotretinoin (Accutane) tracker for acne treatment. Log daily doses, get reminders, track your cumulative dose, and keep a skin diary.",
+    description: SITE_DESCRIPTION,
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#FF6B35",
+    background_color: "#f4f4f2",
+    theme_color: "#f4f4f2",
     icons: [
       {
         src: "/icon-192.png",

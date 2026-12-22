@@ -13,15 +13,15 @@ import {
 import { OG_BASE } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Accutane Tracker: How to Track Your Isotretinoin Course",
+  title: "Accutane Tracker Guide for Your Isotretinoin Course",
   description:
-    "A practical guide to tracking Accutane (isotretinoin) — cumulative dose, daily doses, reminders, side effects, and alcohol. Plus how IsoLog makes it one tap.",
+    "A practical guide to tracking Accutane (isotretinoin): cumulative dose, daily doses, reminders, side effects and alcohol, from someone on it since 2020.",
   alternates: { canonical: "/accutane-tracker" },
   openGraph: {
     ...OG_BASE,
     type: "article",
     url: `${SITE_URL}/accutane-tracker`,
-    title: "Accutane Tracker: How to Track Your Isotretinoin Course",
+    title: "Accutane Tracker Guide for Your Isotretinoin Course",
     description:
       "How to track an Accutane (isotretinoin) course: cumulative dose, daily doses, reminders, side effects, and alcohol — and how IsoLog makes it one tap.",
   },
@@ -31,7 +31,7 @@ const PAGE_URL = `${SITE_URL}/accutane-tracker`;
 
 // Keep in sync with CONTENT_UPDATED in app/sitemap.ts.
 const PUBLISHED = "2026-07-24";
-const MODIFIED = "2026-07-24";
+const MODIFIED = "2026-12-23";
 
 const STRUCTURED_DATA = {
   "@context": "https://schema.org",
@@ -47,11 +47,12 @@ const STRUCTURED_DATA = {
     },
     {
       "@type": "Article",
-      headline: "Accutane Tracker: How to Track Your Isotretinoin Course",
+      headline: "Accutane Tracker Guide for Your Isotretinoin Course",
       description:
         "A practical guide to tracking Accutane (isotretinoin): cumulative dose, daily doses, reminders, side effects, and alcohol.",
       image: `${SITE_URL}/og.png`,
       mainEntityOfPage: PAGE_URL,
+      inLanguage: "en",
       datePublished: PUBLISHED,
       dateModified: MODIFIED,
       author: { "@id": `${SITE_URL}/#organization` },
@@ -75,6 +76,8 @@ const STRUCTURED_DATA = {
 // Shared text styles (no typography plugin — mirror LegalLayout's prose look).
 const H2 = "text-2xl font-medium tracking-tight text-ink sm:text-3xl";
 const P = "mt-4 leading-relaxed text-ink-2";
+const A =
+  "text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink";
 const UL = "mt-4 space-y-2 pl-5 list-disc marker:text-ink-3 text-ink-2";
 
 export default function AccutaneTrackerPage() {
@@ -95,6 +98,12 @@ export default function AccutaneTrackerPage() {
               <span className="px-1.5" aria-hidden>
                 /
               </span>
+              <Link href="/guides" className="transition hover:text-brand-dark">
+                Guides
+              </Link>
+              <span className="px-1.5" aria-hidden>
+                /
+              </span>
               <span className="text-ink-2">Accutane Tracker</span>
             </nav>
             <h1 className="mt-5 text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
@@ -106,6 +115,10 @@ export default function AccutaneTrackerPage() {
               an accutane tracker does, why your cumulative dose matters, and
               how to keep doses, reminders, side effects, and alcohol all in one
               place.
+            </p>
+            <p className="mt-6 text-sm text-ink-3">
+              By the maker of IsoLog. Last updated{" "}
+              <time dateTime={MODIFIED}>December 23, 2026</time>
             </p>
           </div>
         </section>
@@ -188,10 +201,37 @@ export default function AccutaneTrackerPage() {
               place.
             </p>
           </Reveal>
+          <Reveal className="mt-12">
+            <h2 className={H2}>Questions between appointments</h2>
+            <p className={P}>
+              Most questions on isotretinoin come up between visits: is this
+              much dryness normal, can I have a drink at a wedding, what should
+              I ask next time. Two things help. The first is other people on
+              the same treatment. In the{" "}
+              <Link href="/#community" className={A}>
+                IsoLog community
+              </Link>{" "}
+              you can read experiences, ask a question, and answer a short
+              daily question after you check in.
+            </p>
+            <p className={P}>
+              The second is{" "}
+              <Link href="/#iso" className={A}>
+                Iso
+              </Link>
+              , the AI assistant in the app. It answers with your recent dose
+              and skin logs in view and can line up questions for your
+              dermatologist. It is an AI, not a doctor, so treat what it says
+              as preparation for the appointment, not a replacement for it.
+            </p>
+          </Reveal>
         </article>
 
         {/* Personal note (E-E-A-T) */}
-        <section className="border-y border-line bg-white">
+        <section
+          id="personal-note"
+          className="scroll-mt-16 border-y border-line bg-white"
+        >
           <div className="mx-auto max-w-3xl px-5 py-16 lg:py-20">
             <Reveal>
               <h2 className={H2}>
@@ -248,12 +288,13 @@ export default function AccutaneTrackerPage() {
             <h2 className={H2}>How IsoLog helps</h2>
             <p className="max-w-xl leading-relaxed text-ink-2">
               IsoLog turns all of this into a few taps: log each dose, get
-              reminded before you forget, watch your cumulative dose add up, and
-              keep a skin and alcohol diary — built specifically for people on
-              isotretinoin.
+              reminded before you forget, watch your cumulative dose add up,
+              and keep a skin and alcohol diary. It also has a community of
+              people on isotretinoin and Iso, an AI assistant that knows your
+              logs.
             </p>
             <StoreBadges className="justify-center" />
-            <p className="text-sm text-ink-3">Free to download · iOS &amp; Android</p>
+            <p className="text-sm text-ink-3">Free to download on iOS and Android</p>
           </Reveal>
         </section>
 

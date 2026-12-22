@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
+import { GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/constants";
 
 // Fixed content-change dates so crawlers see a stable <lastmod>.
 // Bump these when the corresponding page's content actually changes.
-const HOME_UPDATED = new Date("2026-07-24");
-const CONTENT_UPDATED = new Date("2026-07-24");
-const LEGAL_UPDATED = new Date("2026-07-01");
+const HOME_UPDATED = new Date("2026-12-23");
+const CONTENT_UPDATED = new Date("2026-12-23");
+const LEGAL_UPDATED = new Date("2026-12-12");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -21,6 +22,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.7,
     },
+    {
+      url: `${SITE_URL}/guides`,
+      // The index changes whenever a guide is added or edited.
+      lastModified: new Date(
+        GUIDES.map((g) => g.updated).sort().at(-1) ?? CONTENT_UPDATED,
+      ),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...GUIDES.map((g) => ({
+      url: `${SITE_URL}/guides/${g.slug}`,
+      lastModified: new Date(g.updated),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     {
       url: `${SITE_URL}/privacy`,
       lastModified: LEGAL_UPDATED,

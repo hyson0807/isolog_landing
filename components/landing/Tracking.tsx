@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Phone from "./Phone";
 
@@ -56,8 +57,8 @@ export default function Tracking() {
             One tap a day, and the record keeps itself
           </h2>
           <p className="mt-4 max-w-xl text-lg leading-7 text-ink-2">
-            Set your dose and schedule once. After that a check-in takes a
-            second, and IsoLog does the adding up.
+            Set your isotretinoin dose and schedule once. After that a
+            check-in takes a second, and IsoLog does the adding up.
           </p>
         </Reveal>
 
@@ -89,6 +90,15 @@ export default function Tracking() {
               </div>
             ))}
           </dl>
+          <p className="mt-10 text-ink-2">
+            New to tracking a course?{" "}
+            <Link
+              href="/accutane-tracker"
+              className="text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink"
+            >
+              Read the Accutane tracker guide
+            </Link>
+          </p>
         </Reveal>
       </div>
     </section>

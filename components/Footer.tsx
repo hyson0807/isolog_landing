@@ -24,8 +24,14 @@ export default function Footer() {
             aria-label="Footer"
             className="flex flex-col text-[15px] text-ink-2 sm:flex-row sm:flex-wrap sm:gap-x-8 sm:gap-y-2"
           >
+            <Link href="/guides" className={LINK}>
+              Isotretinoin guides
+            </Link>
             <Link href="/accutane-tracker" className={LINK}>
               Accutane tracker guide
+            </Link>
+            <Link href="/guides/accutane-cumulative-dose-calculator" className={LINK}>
+              Cumulative dose calculator
             </Link>
             <a href={`mailto:${SUPPORT_EMAIL}`} className={LINK}>
               Support

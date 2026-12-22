@@ -1,0 +1,54 @@
+import type { Guide } from "./types";
+
+const guide: Guide = {
+  slug: "accutane-cumulative-dose-calculator",
+  category: "Dosing",
+  published: "2026-12-23",
+  updated: "2026-12-23",
+  title: "Accutane Cumulative Dose Calculator",
+  h1: "Accutane cumulative dose calculator",
+  description:
+    "Work out an isotretinoin (Accutane) cumulative dose target from your weight, and see how many days are left at your current daily dose.",
+  summary:
+    "Enter your weight and daily dose to see a target range and how many days are left.",
+  lede: "Your cumulative dose is every milligram of isotretinoin you have taken over the whole course, added up. Dermatologists often plan a course around a total per kilogram of body weight. This calculator shows what that range looks like for you and how long it takes to get there.",
+  tool: "cumulative-dose",
+  sections: [
+    {
+      h: "How the target is worked out",
+      p: [
+        "The conventional benchmark for a course of isotretinoin is a cumulative dose of 120 to 150 mg for every kilogram of body weight. Someone who weighs 60 kg would be looking at 7,200 to 9,000 mg in total.",
+        "It is a planning figure and not a rule. Published reviews note that relapse is more common when the total stays low, but prescribers adjust the target to the person: how the acne responds, how the side effects are tolerated, and whether a lower daily dose over a longer time suits better.",
+      ],
+    },
+    {
+      h: "How long that takes",
+      p: [
+        "Divide what is left by what you take per day. At 40 mg a day, 7,200 mg takes 180 days, about six months. At 20 mg a day the same total takes twice as long. Rest days, dose changes and missed doses all move the finish date, which is why a running total is more useful than counting weeks.",
+      ],
+    },
+    {
+      h: "Keeping the running total",
+      p: [
+        "The total only means something if every dose is counted, including the days you took a different amount. IsoLog adds each check-in to your treatment total automatically and shows progress toward the goal you set.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      q: "What cumulative dose of Accutane do I need?",
+      a: "A common benchmark is 120 to 150 mg per kilogram of body weight across the whole course, but the right target is set by your dermatologist based on your response and side effects.",
+    },
+    {
+      q: "Does a missed dose change my cumulative dose?",
+      a: "Yes. A missed dose is simply not added to the total, so the course takes a little longer to reach the same number. Do not take a double dose to catch up.",
+    },
+    {
+      q: "Is a higher cumulative dose always better?",
+      a: "No. Reviews link very low totals with more relapse, but the target is individual. Do not raise your own dose to reach a number faster.",
+    },
+  ],
+  sources: ["review", "aadFaq", "medline"],
+};
+
+export default guide;

@@ -1,11 +1,23 @@
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import { STORE_STATS } from "@/lib/constants";
 
-// Store figures as shown on the public listings, checked 2026-12-23.
-// Update them by hand when they move.
 const STATS = [
-  { value: "4.4", label: "App Store rating in the United States", note: "14 ratings" },
-  { value: "5.0", label: "App Store rating in South Korea", note: "4 ratings" },
-  { value: "500+", label: "Downloads on Google Play", note: "" },
+  {
+    value: STORE_STATS.appStoreUS.rating,
+    label: "App Store rating in the United States",
+    note: `${STORE_STATS.appStoreUS.count} ratings`,
+  },
+  {
+    value: STORE_STATS.appStoreKR.rating,
+    label: "App Store rating in South Korea",
+    note: `${STORE_STATS.appStoreKR.count} ratings`,
+  },
+  {
+    value: STORE_STATS.playDownloads,
+    label: "Downloads on Google Play",
+    note: "",
+  },
 ];
 
 // Written App Store reviews, translated from Korean.
@@ -22,6 +34,16 @@ export default function Proof() {
           <h2 className="max-w-2xl text-balance text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
             Small, new, and already part of people&apos;s routines
           </h2>
+          <p className="mt-4 max-w-xl text-lg leading-7 text-ink-2">
+            IsoLog is built by someone who has been on isotretinoin since
+            2020.{" "}
+            <Link
+              href="/accutane-tracker#personal-note"
+              className="text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink"
+            >
+              Read the story behind it
+            </Link>
+          </p>
           <dl className="mt-10 grid gap-8 sm:grid-cols-3 md:mt-12 md:gap-6">
             {STATS.map((s) => (
               <div key={s.label} className="border-t border-line pt-5">

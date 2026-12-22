@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import RedditPixel from "@/components/RedditPixel";
-import { SITE_URL } from "@/lib/constants";
+import { SITE_DESCRIPTION, SITE_URL } from "@/lib/constants";
 import { OG_BASE } from "@/lib/seo";
 
 const instrument = Instrument_Sans({
@@ -16,8 +16,7 @@ export const metadata: Metadata = {
     default: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
     template: "%s | IsoLog",
   },
-  description:
-    "Isotretinoin (Accutane) tracker for acne treatment. Log daily doses, get reminders, track your cumulative dose, and keep a skin diary — on iOS & Android.",
+  description: SITE_DESCRIPTION,
   applicationName: "IsoLog",
   // No `alternates.canonical` here on purpose: it would be inherited by every
   // page, so any page that forgot to override it would self-canonicalize to the
@@ -41,20 +40,18 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     title: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
-    description:
-      "Dose tracking, smart reminders, cumulative dose, skin diary, and alcohol warnings. Built for people taking isotretinoin for acne.",
+    description: SITE_DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
     title: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
-    description:
-      "Dose tracking, smart reminders, cumulative dose, skin diary, and alcohol warnings. Built for people taking isotretinoin for acne.",
+    description: SITE_DESCRIPTION,
     images: ["/og.png"],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#FF6B35",
+  themeColor: "#f4f4f2",
 };
 
 export default function RootLayout({

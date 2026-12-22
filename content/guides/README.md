@@ -1,0 +1,24 @@
+# Guides
+
+Search-facing articles at `/guides/<slug>`. One file per guide.
+
+## Add a guide
+
+1. Copy an existing file in this folder and rename it to the slug, for example `accutane-hair-loss.ts`. The slug is the URL, so use the phrase people type into Google.
+2. Fill in every field. `types.ts` explains each one.
+3. Import it in `index.ts` and add it to `GUIDES`.
+
+That is all. The `/guides` index, the sitemap, related links, breadcrumbs and the Article and FAQ structured data are generated from `GUIDES`.
+
+## Rules
+
+- **Sources first.** This is health content. Every factual statement must come from a page listed in `sources.ts` (official health services, professional bodies, peer-reviewed papers). Add the source there, then cite its key.
+- **No dosing advice.** Describe what official sources say. Anything about a reader's own dose is "ask your prescriber".
+- **Answer early.** The `lede` answers the question in two sentences. Each `faqs` answer stands on its own.
+- **One topic per guide.** If two guides would target the same search, extend the existing one.
+- **Change `updated`** whenever the content changes. Never change a `slug` after publishing; add a redirect in `next.config.ts` if you must.
+- **Tie it back.** End with one section on how IsoLog helps with this specific problem.
+
+## Interactive blocks
+
+A guide can set `tool` to render a component under its lede. Tools live in `components/guides/` and are mapped in `app/guides/[slug]/page.tsx`.
