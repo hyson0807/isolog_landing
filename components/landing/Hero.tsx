@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section aria-label="IsoLog introduction">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-12 sm:px-8 md:grid-cols-2 md:gap-12 md:pb-24 md:pt-16">
-        <div>
+        <div className="animate-rise-in">
           <h1 className="text-balance text-[2.5rem] font-medium leading-[1.05] tracking-[-0.03em] text-ink sm:text-5xl lg:text-[3.75rem]">
             Track every dose of your Accutane course
           </h1>
@@ -28,7 +28,7 @@ export default function Hero() {
           </p>
         </div>
 
-        <div className="relative h-[420px] overflow-hidden rounded-[28px] bg-brand-tint sm:h-[520px] md:h-[560px] lg:h-[640px]">
+        <div className="relative h-[420px] animate-rise-in overflow-hidden rounded-[28px] bg-brand-tint [animation-delay:80ms] sm:h-[520px] md:h-[560px] lg:h-[640px]">
           <Phone
             src="/app/home.jpg"
             alt="IsoLog home screen: today's 30 mg dose with a check-in button, this week's dose days, and a treatment total of 2,160 mg"

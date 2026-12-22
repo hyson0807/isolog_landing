@@ -133,13 +133,13 @@ function Faq() {
                     stroke="currentColor"
                     strokeWidth="1.5"
                     strokeLinecap="round"
-                    className="size-5 shrink-0 text-ink-3 transition-transform duration-200 ease-out-soft group-open:rotate-45"
+                    className="size-5 shrink-0 text-ink-3 transition-[transform,color] duration-200 group-hover:text-ink group-open:rotate-45"
                     aria-hidden
                   >
                     <path d="M12 5v14M5 12h14" />
                   </svg>
                 </summary>
-                <p className="max-w-2xl pb-6 leading-relaxed text-ink-2">
+                <p className="max-w-2xl animate-open pb-6 leading-relaxed text-ink-2">
                   {item.answer}
                 </p>
               </details>

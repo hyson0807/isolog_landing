@@ -65,6 +65,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${instrument.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col font-sans">
+        <noscript>
+          <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         {children}
         <RedditPixel />
       </body>

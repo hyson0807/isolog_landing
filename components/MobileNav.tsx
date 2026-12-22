@@ -41,7 +41,7 @@ export default function MobileNav({
         <nav
           id="mobile-nav"
           aria-label="Main"
-          className="absolute inset-x-0 top-16 border-b border-line bg-page px-5 pb-3 shadow-[0_8px_24px_rgba(22,27,46,0.06)]"
+          className="absolute inset-x-0 top-16 animate-open border-b border-line bg-page px-5 pb-3 shadow-[0_8px_24px_rgba(22,27,46,0.06)]"
         >
           {items.map((item) => (
             <Link
