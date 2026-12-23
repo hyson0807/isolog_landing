@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import FloatingDownload from "./FloatingDownload";
 import MobileNav from "./MobileNav";
@@ -44,8 +45,32 @@ function useHeaderHidden() {
   return hidden;
 }
 
+// True while real store buttons (hero, final download section) are on screen.
+// `initial` is the guess before the first measurement, to avoid a flash.
+function useStoreBadgesInView(initial: boolean) {
+  const [inView, setInView] = useState(initial);
+
+  useEffect(() => {
+    const badges = document.querySelectorAll("[data-store-badges]");
+    const visible = new Set<Element>();
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) visible.add(e.target);
+        else visible.delete(e.target);
+      }
+      setInView(visible.size > 0);
+    });
+    badges.forEach((b) => io.observe(b));
+    return () => io.disconnect();
+  }, []);
+
+  return inView;
+}
+
 export default function Header() {
   const scrolledAway = useHeaderHidden();
+  // Only the home page opens with store buttons on the first screen.
+  const badgesInView = useStoreBadgesInView(usePathname() === "/");
   const [menuOpen, setMenuOpen] = useState(false);
   // An open menu keeps the header in place.
   const hidden = scrolledAway && !menuOpen;
@@ -85,7 +110,13 @@ export default function Header() {
           <div className="flex items-center gap-1">
             <Link
               href="/#download"
-              className="flex h-11 items-center rounded-[10px] bg-ink px-5 text-[15px] font-medium text-white transition-[background-color,transform] duration-150 hover:bg-[#262d47] active:scale-[0.98] md:h-10"
+              // One primary action per screen: while the store buttons are
+              // visible this one steps back to an outline.
+              className={`flex h-11 items-center rounded-[10px] border px-5 text-[15px] font-medium transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.98] md:h-10 ${
+                badgesInView
+                  ? "border-ink/20 text-ink hover:bg-ink/5"
+                  : "border-ink bg-ink text-white hover:border-[#262d47] hover:bg-[#262d47]"
+              }`}
             >
               Download
             </Link>
@@ -93,7 +124,7 @@ export default function Header() {
           </div>
         </div>
       </header>
-      <FloatingDownload headerHidden={hidden} />
+      <FloatingDownload show={hidden && !badgesInView} />
     </>
   );
 }

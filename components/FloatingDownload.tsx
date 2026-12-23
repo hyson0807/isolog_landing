@@ -13,15 +13,9 @@ const FALLBACK: Target = {
   label: "Get the app",
 };
 
-// Bottom-center download button. It takes over from the header's Download
-// button while the header is scrolled away, and steps aside whenever real
-// store buttons are already on screen.
-export default function FloatingDownload({
-  headerHidden,
-}: {
-  headerHidden: boolean;
-}) {
-  const [badgesInView, setBadgesInView] = useState(false);
+// Bottom-center download button. The header shows it while the header itself
+// is scrolled away and no real store buttons are on screen.
+export default function FloatingDownload({ show: shown }: { show: boolean }) {
   const [target, setTarget] = useState<Target>(FALLBACK);
 
   // Phones go straight to their own store; everything else goes to the
@@ -38,22 +32,6 @@ export default function FloatingDownload({
     return () => cancelAnimationFrame(frame);
   }, []);
 
-  useEffect(() => {
-    const badges = document.querySelectorAll("[data-store-badges]");
-    if (badges.length === 0) return;
-    const visible = new Set<Element>();
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (e.isIntersecting) visible.add(e.target);
-        else visible.delete(e.target);
-      }
-      setBadgesInView(visible.size > 0);
-    });
-    badges.forEach((b) => io.observe(b));
-    return () => io.disconnect();
-  }, []);
-
-  const shown = headerHidden && !badgesInView;
   const external = target.platform !== null;
 
   return (
