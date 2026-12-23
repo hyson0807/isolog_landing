@@ -2,6 +2,9 @@ import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Phone from "./Phone";
 
+const LINK =
+  "text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink";
+
 const DETAILS = [
   {
     title: "Reminders that follow your schedule",
@@ -51,6 +54,9 @@ function ScreenCard({
 export default function Tracking() {
   return (
     <section id="tracking" className="scroll-mt-16 py-16 md:py-24">
+      {/* Google still lists the old #features and #progress links. */}
+      <span id="features" aria-hidden />
+      <span id="progress" aria-hidden />
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <h2 className="max-w-2xl text-balance text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
@@ -91,11 +97,12 @@ export default function Tracking() {
             ))}
           </dl>
           <p className="mt-10 text-ink-2">
-            New to tracking a course?{" "}
-            <Link
-              href="/accutane-tracker"
-              className="text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink"
-            >
+            Want the number first?{" "}
+            <Link href="/guides/accutane-cumulative-dose-calculator" className={LINK}>
+              Try the Accutane cumulative dose calculator
+            </Link>
+            . New to tracking a course?{" "}
+            <Link href="/accutane-tracker" className={LINK}>
               Read the Accutane tracker guide
             </Link>
           </p>

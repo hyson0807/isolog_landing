@@ -5,10 +5,13 @@ const guide: Guide = {
   category: "Dosing",
   published: "2026-12-23",
   updated: "2026-12-23",
-  title: "Accutane Cumulative Dose Calculator",
+  title: "Accutane (Isotretinoin) Cumulative Dose Calculator",
   h1: "Accutane cumulative dose calculator",
+  // Search Console (Sep to Dec 2026) showed this whole family of queries
+  // landing on page 6 or 7: accutane calculator, dose / dosage / dosing
+  // calculator, isotretinoin (cumulative) dose calculator.
   description:
-    "Work out an isotretinoin (Accutane) cumulative dose target from your weight, and see how many days are left at your current daily dose.",
+    "Free Accutane (isotretinoin) dosage calculator: get your cumulative dose target in mg from your weight, and the days left at your daily dose.",
   summary:
     "Enter your weight and daily dose to see a target range and how many days are left.",
   lede: "Your cumulative dose is every milligram of isotretinoin you have taken over the whole course, added up. Dermatologists often plan a course around a total per kilogram of body weight. This calculator shows what that range looks like for you and how long it takes to get there.",
@@ -35,6 +38,10 @@ const guide: Guide = {
     },
   ],
   faqs: [
+    {
+      q: "How do I calculate my Accutane cumulative dose?",
+      a: "Multiply your weight in kilograms by the target in mg/kg. At the common 120 to 150 mg/kg benchmark, a 70 kg person gets 8,400 to 10,500 mg. To see how far along you are, add up every dose you have taken.",
+    },
     {
       q: "What cumulative dose of Accutane do I need?",
       a: "A common benchmark is 120 to 150 mg per kilogram of body weight across the whole course, but the right target is set by your dermatologist based on your response and side effects.",

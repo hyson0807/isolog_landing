@@ -1,15 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
 
 // Section links for small screens, behind one menu button.
 export default function MobileNav({
   items,
+  open,
+  onOpenChange: setOpen,
 }: {
   items: { href: string; label: string }[];
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
 }) {
-  const [open, setOpen] = useState(false);
 
   return (
     <div className="md:hidden">
@@ -18,7 +20,7 @@ export default function MobileNav({
         aria-expanded={open}
         aria-controls="mobile-nav"
         aria-label={open ? "Close menu" : "Open menu"}
-        onClick={() => setOpen((o) => !o)}
+        onClick={() => setOpen(!open)}
         className="flex size-11 items-center justify-center rounded-[10px] text-ink transition-colors duration-150 hover:bg-ink/5"
       >
         <svg

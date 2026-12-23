@@ -15,7 +15,7 @@ export default function More() {
         </Reveal>
 
         <div className="mt-10 grid gap-4 md:mt-12 md:grid-cols-12 md:gap-6">
-          <Reveal className="md:col-span-7">
+          <Reveal className="min-w-0 md:col-span-7">
             <article className="relative grid h-full overflow-hidden rounded-3xl border border-line bg-white sm:grid-cols-2">
               <div className="p-6 md:p-8">
                 <h3 className="text-xl font-medium text-ink">
@@ -38,7 +38,7 @@ export default function More() {
             </article>
           </Reveal>
 
-          <div className="grid gap-4 md:col-span-5 md:gap-6">
+          <div className="grid min-w-0 gap-4 md:col-span-5 md:gap-6">
             <Reveal delay={60}>
               <article className="flex h-full flex-col justify-between gap-8 rounded-3xl bg-[#1c1c1e] p-6 md:p-8">
                 <ol aria-hidden className="grid max-w-[17.25rem] grid-cols-7 gap-1.5">
@@ -75,7 +75,7 @@ export default function More() {
                   {LANGUAGES.map((l, i) => (
                     <span
                       key={l}
-                      className={`whitespace-nowrap ${i === 0 ? "" : "text-ink-3"}`}
+                      className={`inline-block whitespace-nowrap ${i === 0 ? "" : "text-ink-3"}`}
                     >
                       {i > 0 && <span className="px-1.5 text-ink-3/50">/</span>}
                       {l}

@@ -23,6 +23,10 @@ export const SOURCES = {
       "American Academy of Dermatology: Isotretinoin safety, side effects and skin care",
     url: "https://www.aad.org/public/diseases/acne/derm-treat/isotretinoin/side-effects",
   },
+  aadSafety: {
+    label: "American Academy of Dermatology: Isotretinoin patient safety",
+    url: "https://www.aad.org/public/diseases/acne/derm-treat/isotretinoin/safety",
+  },
   review: {
     label:
       "Layton A. et al., The use of isotretinoin in the treatment of acne vulgaris (J Clin Aesthet Dermatol, via PubMed Central)",

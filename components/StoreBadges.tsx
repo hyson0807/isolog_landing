@@ -67,6 +67,7 @@ function Badge({ href, platform, topLine, bottomLine, icon }: BadgeProps) {
 export default function StoreBadges({ className = "" }: { className?: string }) {
   return (
     <div
+      data-store-badges
       className={`grid grid-cols-2 items-center gap-3 sm:flex sm:flex-wrap ${className}`}
     >
       <Badge

@@ -7,6 +7,8 @@ import accutanePurge from "./accutane-purge";
 import accutaneVsRoaccutane from "./accutane-vs-roaccutane";
 import howLongDoesAccutaneTakeToWork from "./how-long-does-accutane-take-to-work";
 import isotretinoinForOilySkin from "./isotretinoin-for-oily-skin";
+import accutaneBloodTests from "./accutane-blood-tests";
+import howLongDoesAccutaneStayInYourSystem from "./how-long-does-accutane-stay-in-your-system";
 import whatToAvoidOnAccutane from "./what-to-avoid-on-accutane";
 import lowDoseAccutane from "./low-dose-accutane";
 
@@ -28,6 +30,8 @@ export const GUIDES: Guide[] = [
   isotretinoinForOilySkin,
   whatToAvoidOnAccutane,
   lowDoseAccutane,
+  accutaneBloodTests,
+  howLongDoesAccutaneStayInYourSystem,
 ];
 
 export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
