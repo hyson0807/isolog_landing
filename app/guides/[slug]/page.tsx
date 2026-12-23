@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StoreBadges from "@/components/StoreBadges";
 import CumulativeDoseCalculator from "@/components/guides/CumulativeDoseCalculator";
+import KeepReading from "@/components/guides/KeepReading";
 import {
   GUIDES,
   SOURCES,
@@ -221,31 +222,7 @@ export default async function GuidePage({ params }: Props) {
           </div>
         </article>
 
-        <section className="border-t border-line bg-white">
-          <div className="mx-auto max-w-3xl px-5 py-12 sm:px-8 lg:py-16">
-            <h2 className={H2}>Keep reading</h2>
-            <ul className="mt-4 border-b border-line">
-              {related.map((g) => (
-                <li key={g.slug} className="border-t border-line">
-                  <Link
-                    href={`/guides/${g.slug}`}
-                    className="group block py-5"
-                  >
-                    <span className="text-lg font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
-                      {g.h1}
-                    </span>
-                    <span className="mt-1 block text-ink-2">{g.summary}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <p className="mt-6">
-              <Link href="/guides" className={LINK}>
-                All isotretinoin guides
-              </Link>
-            </p>
-          </div>
-        </section>
+        <KeepReading guides={related} />
 
         <section className="mx-auto flex max-w-3xl flex-col items-center gap-6 px-5 py-16 text-center sm:px-8 lg:py-20">
           <h2 className={H2}>Track your course with IsoLog</h2>

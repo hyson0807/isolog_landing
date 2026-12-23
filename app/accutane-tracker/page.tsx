@@ -4,6 +4,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StoreBadges from "@/components/StoreBadges";
 import Reveal from "@/components/Reveal";
+import KeepReading from "@/components/guides/KeepReading";
+import { getGuide } from "@/content/guides";
 import {
   SITE_URL,
   APP_STORE_URL,
@@ -73,6 +75,17 @@ const STRUCTURED_DATA = {
   ],
 };
 
+// What to read after this page: the guides that go deeper on its sections.
+const NEXT_GUIDES = [
+  "accutane-cumulative-dose-calculator",
+  "missed-accutane-dose",
+  "accutane-dry-lips",
+  "accutane-and-alcohol",
+  "low-dose-accutane",
+]
+  .map(getGuide)
+  .filter((g) => g !== undefined);
+
 // Shared text styles (no typography plugin — mirror LegalLayout's prose look).
 const H2 = "text-2xl font-medium tracking-tight text-ink sm:text-3xl";
 const P = "mt-4 leading-relaxed text-ink-2";
@@ -87,7 +100,7 @@ export default function AccutaneTrackerPage() {
       <main className="flex-1">
         {/* Hero */}
         <section className="border-b border-line">
-          <div className="mx-auto max-w-3xl px-5 pt-12 pb-14 lg:pt-16 lg:pb-20">
+          <div className="mx-auto max-w-3xl px-5 sm:px-8 pt-12 pb-14 lg:pt-16 lg:pb-20">
             <nav
               aria-label="Breadcrumb"
               className="text-sm font-medium text-ink-3"
@@ -124,7 +137,7 @@ export default function AccutaneTrackerPage() {
         </section>
 
         {/* Body */}
-        <article className="mx-auto max-w-3xl px-5 py-16 lg:py-20">
+        <article className="mx-auto max-w-3xl px-5 sm:px-8 py-16 lg:py-20">
           <Reveal>
             <h2 className={H2}>What is an Accutane tracker?</h2>
             <p className={P}>
@@ -232,7 +245,7 @@ export default function AccutaneTrackerPage() {
           id="personal-note"
           className="scroll-mt-16 border-y border-line bg-white"
         >
-          <div className="mx-auto max-w-3xl px-5 py-16 lg:py-20">
+          <div className="mx-auto max-w-3xl px-5 sm:px-8 py-16 lg:py-20">
             <Reveal>
               <h2 className={H2}>
                 A personal note: 6+ years on low-dose isotretinoin
@@ -282,8 +295,10 @@ export default function AccutaneTrackerPage() {
           </div>
         </section>
 
+        <KeepReading guides={NEXT_GUIDES} title="Go deeper" plain />
+
         {/* Product tie-in + CTA */}
-        <section className="mx-auto max-w-3xl px-5 py-16 text-center lg:py-20">
+        <section className="mx-auto max-w-3xl px-5 sm:px-8 py-16 text-center lg:py-20">
           <Reveal className="flex flex-col items-center gap-6">
             <h2 className={H2}>How IsoLog helps</h2>
             <p className="max-w-xl leading-relaxed text-ink-2">
@@ -300,7 +315,7 @@ export default function AccutaneTrackerPage() {
 
         {/* Disclaimer */}
         <section className="border-t border-line">
-          <p className="mx-auto max-w-3xl px-5 py-8 text-center text-sm leading-relaxed text-ink-3">
+          <p className="mx-auto max-w-3xl px-5 sm:px-8 py-8 text-center text-sm leading-relaxed text-ink-3">
             This page is general information only, not medical advice. Always
             consult your dermatologist about your treatment and dose.
           </p>
