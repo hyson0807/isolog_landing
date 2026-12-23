@@ -1,24 +1,19 @@
 import type { MetadataRoute } from "next";
 import { GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/constants";
-
-// Fixed content-change dates so crawlers see a stable <lastmod>.
-// Bump these when the corresponding page's content actually changes.
-const HOME_UPDATED = new Date("2026-12-23");
-const CONTENT_UPDATED = new Date("2026-12-23");
-const LEGAL_UPDATED = new Date("2026-12-12");
+import { PAGE_UPDATED } from "@/lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: SITE_URL,
-      lastModified: HOME_UPDATED,
+      lastModified: new Date(PAGE_UPDATED.home),
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${SITE_URL}/accutane-tracker`,
-      lastModified: CONTENT_UPDATED,
+      lastModified: new Date(PAGE_UPDATED.tracker),
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -26,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/guides`,
       // The index changes whenever a guide is added or edited.
       lastModified: new Date(
-        GUIDES.map((g) => g.updated).sort().at(-1) ?? CONTENT_UPDATED,
+        GUIDES.map((g) => g.updated).sort().at(-1) ?? PAGE_UPDATED.home,
       ),
       changeFrequency: "weekly",
       priority: 0.8,
@@ -38,20 +33,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     {
+      url: `${SITE_URL}/about`,
+      lastModified: new Date(PAGE_UPDATED.about),
+      changeFrequency: "yearly",
+      priority: 0.4,
+    },
+    {
       url: `${SITE_URL}/privacy`,
-      lastModified: LEGAL_UPDATED,
+      lastModified: new Date(PAGE_UPDATED.legal),
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/terms`,
-      lastModified: LEGAL_UPDATED,
+      lastModified: new Date(PAGE_UPDATED.legal),
       changeFrequency: "yearly",
       priority: 0.3,
     },
     {
       url: `${SITE_URL}/delete-account`,
-      lastModified: LEGAL_UPDATED,
+      lastModified: new Date(PAGE_UPDATED.legal),
       changeFrequency: "yearly",
       priority: 0.2,
     },

@@ -5,6 +5,10 @@ Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) —
 ## Pages
 
 - `/` — landing page (pinned scroll hero, promise, feature bento, progress spotlight, FAQ, download CTA)
+- `/accutane-tracker` — tracker guide, comparison of tracking methods, personal account
+- `/guides`, `/guides/<slug>` — search-facing articles, see `content/guides/README.md`
+- `/about` — who makes IsoLog and how the guides are written
+- `/llms.txt` — plain-text site summary, generated from the guides
 - `/privacy` — Privacy Policy
 - `/terms` — Terms of Service
 
@@ -41,13 +45,28 @@ Once enabled, the site fires `PageVisit` on load and a `Custom` event named `Dow
 - `components/landing/` — homepage sections (pinned scroll hero, promise, bento, spotlight, final CTA, floating download card)
 - `lib/useScrollProgress.ts` — scroll-progress hook driving the scroll-linked animations
 
+### SEO checks
+
+```bash
+npm run build && npm start     # then, in another terminal:
+npm run seo:check              # titles, canonicals, social tags, JSON-LD, broken links, inlinks
+npm run seo:indexnow           # after a deploy is live: tells Bing and others what changed
+```
+
+When a hand-written page changes, bump its date in `PAGE_UPDATED` (`lib/seo.ts`).
+It feeds the sitemap, the visible date and the Article schema.
+
 ### Metadata conventions
 
 Next merges `metadata` **shallowly**, so a page that declares `openGraph` replaces
-the root layout's object entirely. Two rules follow:
+the root layout's object entirely. Four rules follow:
 
 - Any page with its own `openGraph` must spread `OG_BASE` from `lib/seo.ts` first,
   or it silently loses `og:site_name`, `og:locale`, and `og:image`.
 - Every page declares its own `alternates.canonical`. The root layout deliberately
   does not set one — it would be inherited, and a page that forgot to override it
   would self-canonicalize to the homepage and drop out of the index.
+- `twitter` in the root layout holds only the card type. Adding a title there puts
+  the homepage's title on every page's card.
+- Do not put App Store or Play ratings in JSON-LD. Google's review snippet rules
+  exclude ratings collected from other sites.

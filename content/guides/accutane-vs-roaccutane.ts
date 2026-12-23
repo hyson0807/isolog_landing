@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-vs-roaccutane",
   category: "Basics",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Accutane vs Roaccutane vs Isotretinoin",
   h1: "Accutane vs Roaccutane vs isotretinoin: the names explained",
   description:
@@ -25,13 +25,13 @@ const guide: Guide = {
     {
       h: "Does the brand matter?",
       p: [
-        "The active ingredient is the same, and so are the precautions. Capsule strengths differ between brands, and a few formulations are designed to be absorbed differently, so do not switch between products or strengths without your pharmacist or prescriber.",
+        "The active ingredient is the same, and so are [the precautions](/guides/what-to-avoid-on-accutane). Capsule strengths differ between brands, and a few formulations are designed to be absorbed differently, so do not switch between products or strengths without your pharmacist or prescriber.",
       ],
     },
     {
       h: "Tracking any of them",
       p: [
-        "Because they are all isotretinoin, a course is tracked the same way: milligrams per dose, added up. IsoLog works with any brand or generic. You set the dose per capsule and it keeps the total.",
+        "Because they are all isotretinoin, a course is tracked the same way: milligrams per dose, added up to a [cumulative dose](/guides/accutane-cumulative-dose-calculator). IsoLog works with any brand or generic. You set the dose per capsule and it keeps the total.",
       ],
     },
   ],

@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "what-to-avoid-on-accutane",
   category: "Daily life",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "What to Avoid While Taking Accutane",
   h1: "What to avoid while taking Accutane",
   description:
@@ -15,7 +15,7 @@ const guide: Guide = {
     {
       h: "The one that matters most",
       p: [
-        "Isotretinoin must not be taken during pregnancy. It carries a high risk of pregnancy loss and serious birth defects. That is why people who can become pregnant are placed on a pregnancy prevention programme, such as iPLEDGE in the United States, with regular tests and contraception requirements.",
+        "Isotretinoin must not be taken during pregnancy. It carries a high risk of pregnancy loss and serious birth defects. That is why people who can become pregnant are placed on a pregnancy prevention programme, such as [iPLEDGE](/guides/ipledge-program) in the United States, with regular tests and contraception requirements.",
       ],
     },
     {
@@ -42,9 +42,9 @@ const guide: Guide = {
     {
       h: "Other things",
       ul: [
-        "Do not donate blood while taking isotretinoin or for 1 month after your treatment.",
+        "Do not donate blood while taking isotretinoin or for [1 month after your treatment](/guides/how-long-does-accutane-stay-in-your-system).",
         "Do not share your capsules with anyone.",
-        "Alcohol: the NHS says it is best not to drink during treatment.",
+        "[Alcohol](/guides/accutane-and-alcohol): the NHS says it is best not to drink during treatment.",
         "Very intense exercise: the NHS warns it can cause severe joint and muscle pain.",
         "Driving at night needs care, because isotretinoin can affect night vision.",
       ],

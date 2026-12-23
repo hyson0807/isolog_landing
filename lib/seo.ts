@@ -1,5 +1,14 @@
 import type { Metadata } from "next";
 
+// Last real content change of the hand-written pages. Feeds the sitemap, the
+// visible date and the Article schema. Guides carry their own `updated`.
+export const PAGE_UPDATED = {
+  home: "2026-12-24",
+  about: "2026-12-24",
+  tracker: "2026-12-24",
+  legal: "2026-12-12",
+} as const;
+
 // Next merges `metadata` shallowly: a page that sets `openGraph` REPLACES the
 // layout's whole object rather than merging into it. So any page with its own
 // openGraph must re-supply these shared fields or it silently loses them.

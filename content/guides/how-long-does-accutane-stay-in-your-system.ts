@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-long-does-accutane-stay-in-your-system",
   category: "Basics",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "How Long Does Accutane Stay in Your System?",
   h1: "How long does Accutane stay in your system?",
   description:
@@ -16,7 +16,7 @@ const guide: Guide = {
       h: "What continues for one month after the last dose",
       ul: [
         "Contraception. The NHS says to keep using it for at least 1 month after you stop. US rules require two forms of birth control for 1 month after treatment.",
-        "Pregnancy testing. In the US, a final laboratory pregnancy test is done 30 days after the last dose.",
+        "Pregnancy testing. In the US, a final pregnancy test follows 30 days after the last dose. [Since November 2026](/guides/ipledge-program) your prescriber can let you do it at home.",
         "Blood donation. Do not donate blood for 1 month after your treatment.",
         "Breastfeeding. MedlinePlus says not to breastfeed while taking isotretinoin or for 1 month after stopping.",
       ],
@@ -30,7 +30,7 @@ const guide: Guide = {
     {
       h: "What about side effects?",
       p: [
-        "Dryness generally eases in the weeks after the course ends. MedlinePlus notes that some effects, such as dry eyes or changes in night vision, can continue after treatment stops. Tell your prescriber about anything that lingers.",
+        "[Dryness](/guides/accutane-dry-lips) generally eases in the weeks after the course ends. MedlinePlus notes that some effects, such as dry eyes or changes in night vision, can continue after treatment stops. Tell your prescriber about anything that lingers.",
         "Your skin can also keep improving after the last capsule, which is one reason dermatologists wait before deciding on a second course.",
       ],
     },
@@ -55,7 +55,7 @@ const guide: Guide = {
       a: "MedlinePlus advises waiting 6 months after treatment for waxing, laser skin treatments and dermabrasion.",
     },
   ],
-  sources: ["medline", "nhs", "aadFaq"],
+  sources: ["medline", "nhs", "aadFaq", "fdaIpledge"],
 };
 
 export default guide;

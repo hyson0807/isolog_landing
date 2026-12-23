@@ -19,6 +19,13 @@ That is all. The `/guides` index, the sitemap, related links, breadcrumbs and th
 - **Change `updated`** whenever the content changes. Never change a `slug` after publishing; add a redirect in `next.config.ts` if you must.
 - **Tie it back.** End with one section on how IsoLog helps with this specific problem.
 
+## Links and tables
+
+- `p` and `ul` text can link inside the site: `[cumulative dose](/guides/accutane-cumulative-dose-calculator)`. Give each guide at least two such links, and link to a new guide from at least two older ones. `faqs` and `lede` stay plain text, because they also go into the structured data and meta tags.
+- A section can carry a `table` (caption, head, rows).
+- Run `npm run seo:check` after a build. It reports broken links, orphans and bad meta lengths.
+- US rules on iPLEDGE changed on November 15, 2026. MedlinePlus still shows the old ones, so use the FDA pages for anything about iPLEDGE.
+
 ## Interactive blocks
 
 A guide can set `tool` to render a component under its lede. Tools live in `components/guides/` and are mapped in `app/guides/[slug]/page.tsx`.

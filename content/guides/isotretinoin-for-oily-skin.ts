@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "isotretinoin-for-oily-skin",
   category: "Side effects",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "How Isotretinoin Reduces Oil (Sebum)",
   h1: "How isotretinoin reduces oil and sebum",
   description:
@@ -21,8 +21,8 @@ const guide: Guide = {
     {
       h: "What isotretinoin changes",
       p: [
-        "During treatment the oil glands get smaller and produce far less sebum. With less oil, pores block less often and inflammation settles. The same change explains the common side effects: dry lips, dry skin, dry eyes and a dry nose.",
-        "Isotretinoin is prescribed for acne, usually severe acne or acne that has not responded to other treatment. It is not a general remedy for oily skin, and it carries serious precautions, including a strict ban on use in pregnancy.",
+        "During treatment the oil glands get smaller and produce far less sebum. With less oil, pores block less often and inflammation settles. The same change explains the common side effects: [dry lips](/guides/accutane-dry-lips), dry skin, dry eyes and a dry nose.",
+        "Isotretinoin is prescribed for acne, usually severe acne or acne that has not responded to other treatment. It is not a general remedy for oily skin, and it carries serious precautions, including a [strict ban on use in pregnancy](/guides/what-to-avoid-on-accutane).",
       ],
     },
     {

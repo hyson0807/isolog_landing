@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-purge",
   category: "Side effects",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "The Accutane Purge: Why Acne Can Flare First",
   h1: "The Accutane purge: why acne can flare first",
   description:
@@ -15,7 +15,7 @@ const guide: Guide = {
     {
       h: "What to expect",
       p: [
-        "People call it the purge. Clinicians call it an initial flare. It shows up early in the course and settles as treatment continues. MedlinePlus notes that it may take several weeks or longer to feel the full benefit, and that acne can keep improving even after the course ends.",
+        "People call it the purge. Clinicians call it an initial flare. It shows up early in the course and settles as treatment continues. MedlinePlus notes that it may take [several weeks or longer](/guides/how-long-does-accutane-take-to-work) to feel the full benefit, and that acne can keep improving even after the course ends.",
       ],
     },
     {
@@ -23,7 +23,7 @@ const guide: Guide = {
       ul: [
         "Keep taking your prescribed dose unless your prescriber changes it.",
         "Leave spots alone. Skin on isotretinoin is fragile and marks more easily.",
-        "Keep skincare gentle: moisturiser and sunscreen, no exfoliants or other acne treatments unless your prescriber says so.",
+        "Keep skincare gentle: [moisturiser and sunscreen](/guides/accutane-dry-lips), no exfoliants or other acne treatments unless your prescriber says so.",
       ],
     },
     {
@@ -35,7 +35,7 @@ const guide: Guide = {
     {
       h: "Tracking it",
       p: [
-        "A flare feels endless while you are in it. A short daily note on breakouts makes it obvious when things turn. IsoLog's skin log sits next to each dose and charts breakouts over your course.",
+        "A flare feels endless while you are in it. A [short daily note on breakouts](/guides/how-to-track-accutane-side-effects) makes it obvious when things turn. IsoLog's skin log sits next to each dose and charts breakouts over your course.",
       ],
     },
   ],

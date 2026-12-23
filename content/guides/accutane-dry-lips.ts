@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-dry-lips",
   category: "Side effects",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Accutane Dry Lips: What Actually Helps",
   h1: "Accutane dry lips: what actually helps",
   description:
@@ -25,7 +25,7 @@ const guide: Guide = {
       h: "Skin",
       ul: [
         "Moisturise regularly with a cream or ointment, and ask a pharmacist which type suits you.",
-        "Stop exfoliating and anti-acne products while you are on isotretinoin. The NHS specifically lists salicylic acid and benzoyl peroxide, as well as peels and microdermabrasion.",
+        "Stop [exfoliating and anti-acne products](/guides/what-to-avoid-on-accutane) while you are on isotretinoin. The NHS specifically lists salicylic acid and benzoyl peroxide, as well as peels and microdermabrasion.",
         "Use sunscreen of at least SPF 30 and skip sunbeds. Isotretinoin makes skin more sensitive to sunlight.",
       ],
     },
@@ -39,7 +39,7 @@ const guide: Guide = {
     {
       h: "See whether it is getting better or worse",
       p: [
-        "Dryness tends to change with dose and with the season. Logging it next to each dose lets you and your dermatologist see the pattern. In IsoLog you can note dryness when you check in and see it on a chart.",
+        "Dryness tends to change with dose and with the season. [Logging it next to each dose](/guides/how-to-track-accutane-side-effects) lets you and your dermatologist see the pattern. In IsoLog you can note dryness when you check in and see it on a chart.",
       ],
     },
   ],

@@ -33,6 +33,9 @@ export default function Footer() {
             <Link href="/guides/accutane-cumulative-dose-calculator" className={LINK}>
               Cumulative dose calculator
             </Link>
+            <Link href="/about" className={LINK}>
+              About
+            </Link>
             <a href={`mailto:${SUPPORT_EMAIL}`} className={LINK}>
               Support
             </a>

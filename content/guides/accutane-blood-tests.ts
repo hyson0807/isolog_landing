@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-blood-tests",
   category: "Daily life",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Accutane Blood Tests & Monitoring Explained",
   h1: "Accutane blood tests and monitoring: what gets checked",
   description:
@@ -28,16 +28,16 @@ const guide: Guide = {
       h: "How often",
       p: [
         "It varies by country and by person. DermNet notes that monitoring is a prescribing requirement in some countries, and that blood tests are specifically indicated before treatment and at intervals for people on a high dose, on a long course, or with risk factors such as a family history of high blood fats, viral hepatitis or high alcohol intake.",
-        "Pregnancy testing is stricter. In the United States, the iPLEDGE programme requires two negative tests before starting, then a laboratory pregnancy test every month during treatment, at the last dose and 30 days after it.",
+        "Pregnancy testing is stricter. In the United States, the iPLEDGE programme requires negative pregnancy tests in a medical setting before you start, then a test every month during treatment. Since November 15, 2026, your prescriber can let you do the later tests at home. See [what changed in iPLEDGE](/guides/ipledge-program).",
       ],
     },
     {
       h: "Getting ready for a lab visit",
       ul: [
         "Ask whether you need to fast beforehand. Triglyceride tests are often done fasting, and your clinic will tell you.",
-        "Be straightforward about alcohol. Your prescriber reads your results alongside how much you drink.",
+        "Be straightforward about alcohol. Your prescriber reads your results alongside [how much you drink](/guides/accutane-and-alcohol).",
         "Bring your dose history: what you took, any missed doses, and any dose changes since the last visit.",
-        "Write down side effects as they happen, so you are not reconstructing a month from memory in the waiting room.",
+        "Write down [side effects as they happen](/guides/how-to-track-accutane-side-effects), so you are not reconstructing a month from memory in the waiting room.",
       ],
     },
     {
@@ -54,14 +54,14 @@ const guide: Guide = {
     },
     {
       q: "How often do you need blood work on isotretinoin?",
-      a: "It depends on your country, dose and risk factors. Your prescriber sets the schedule. In the US, people who can become pregnant need a laboratory pregnancy test every month.",
+      a: "It depends on your country, dose and risk factors. Your prescriber sets the schedule. In the US, people who can become pregnant need a pregnancy test every month, which can be done at home if the prescriber permits it.",
     },
     {
       q: "Do I need to fast before an Accutane blood test?",
       a: "Ask your clinic. Triglyceride tests are often done after fasting, but the instruction comes from the lab or your prescriber.",
     },
   ],
-  sources: ["nhs", "dermnet", "aadSafety", "medline"],
+  sources: ["nhs", "dermnet", "aadSafety", "medline", "fdaIpledge"],
 };
 
 export default guide;

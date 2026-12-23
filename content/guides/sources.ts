@@ -6,6 +6,18 @@ export const SOURCES = {
     label: "NHS: Isotretinoin capsules",
     url: "https://www.nhs.uk/medicines/isotretinoin-capsules/",
   },
+  nhsSide: {
+    label: "NHS: Side effects of isotretinoin capsules",
+    url: "https://www.nhs.uk/medicines/isotretinoin-capsules/side-effects-of-isotretinoin-capsules/",
+  },
+  fdaIpledge: {
+    label: "US Food and Drug Administration: iPLEDGE REMS",
+    url: "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/ipledge-risk-evaluation-and-mitigation-strategy-rems",
+  },
+  fdaIpledgeQa: {
+    label: "US Food and Drug Administration: Questions and answers on the iPLEDGE REMS",
+    url: "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-ipledge-rems",
+  },
   medline: {
     label: "MedlinePlus (US National Library of Medicine): Isotretinoin",
     url: "https://medlineplus.gov/druginfo/meds/a681043.html",

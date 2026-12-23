@@ -28,8 +28,9 @@
   --animate-open: open 200ms cubic-bezier(0.22, 1, 0.36, 1) both;
 
   @keyframes rise-in {
+    /* Movement only. Starting at opacity 0 hides the headline from Largest
+       Contentful Paint and delays the first thing people read. */
     from {
-      opacity: 0;
       transform: translateY(8px);
     }
   }

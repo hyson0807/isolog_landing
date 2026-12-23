@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-cumulative-dose-calculator",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Accutane (Isotretinoin) Cumulative Dose Calculator",
   h1: "Accutane cumulative dose calculator",
   // Search Console (Sep to Dec 2026) showed this whole family of queries
@@ -21,19 +21,41 @@ const guide: Guide = {
       h: "How the target is worked out",
       p: [
         "The conventional benchmark for a course of isotretinoin is a cumulative dose of 120 to 150 mg for every kilogram of body weight. Someone who weighs 60 kg would be looking at 7,200 to 9,000 mg in total.",
-        "It is a planning figure and not a rule. Published reviews note that relapse is more common when the total stays low, but prescribers adjust the target to the person: how the acne responds, how the side effects are tolerated, and whether a lower daily dose over a longer time suits better.",
+        "It is a planning figure and not a rule. Published reviews note that relapse is more common when the total stays low, but prescribers adjust the target to the person: how the acne responds, how the side effects are tolerated, and whether a lower daily dose over a longer time suits better. That last option is covered in the [low-dose guide](/guides/low-dose-accutane).",
       ],
+    },
+    {
+      h: "Cumulative dose by body weight",
+      table: {
+        caption:
+          "Total course dose in mg at the 120 and 150 mg/kg benchmarks, and days to reach it at 40 mg a day",
+        head: ["Body weight", "120 mg/kg", "150 mg/kg", "Days at 40 mg"],
+        rows: [
+          ["45 kg (99 lb)", "5,400", "6,750", "135 to 169"],
+          ["50 kg (110 lb)", "6,000", "7,500", "150 to 188"],
+          ["55 kg (121 lb)", "6,600", "8,250", "165 to 207"],
+          ["60 kg (132 lb)", "7,200", "9,000", "180 to 225"],
+          ["65 kg (143 lb)", "7,800", "9,750", "195 to 244"],
+          ["70 kg (154 lb)", "8,400", "10,500", "210 to 263"],
+          ["75 kg (165 lb)", "9,000", "11,250", "225 to 282"],
+          ["80 kg (176 lb)", "9,600", "12,000", "240 to 300"],
+          ["85 kg (187 lb)", "10,200", "12,750", "255 to 319"],
+          ["90 kg (198 lb)", "10,800", "13,500", "270 to 338"],
+          ["95 kg (209 lb)", "11,400", "14,250", "285 to 357"],
+          ["100 kg (220 lb)", "12,000", "15,000", "300 to 375"],
+        ],
+      },
     },
     {
       h: "How long that takes",
       p: [
-        "Divide what is left by what you take per day. At 40 mg a day, 7,200 mg takes 180 days, about six months. At 20 mg a day the same total takes twice as long. Rest days, dose changes and missed doses all move the finish date, which is why a running total is more useful than counting weeks.",
+        "Divide what is left by what you take per day. At 40 mg a day, 7,200 mg takes 180 days, about six months. At 20 mg a day the same total takes twice as long. Rest days, dose changes and [missed doses](/guides/missed-accutane-dose) all move the finish date, which is why a running total is more useful than [counting weeks](/guides/how-long-does-accutane-take-to-work).",
       ],
     },
     {
       h: "Keeping the running total",
       p: [
-        "The total only means something if every dose is counted, including the days you took a different amount. IsoLog adds each check-in to your treatment total automatically and shows progress toward the goal you set.",
+        "The total only means something if every dose is counted, including the days you took a different amount. IsoLog adds each check-in to your treatment total automatically and shows progress toward the goal you set. The [Accutane tracker guide](/accutane-tracker) covers what else to record.",
       ],
     },
   ],

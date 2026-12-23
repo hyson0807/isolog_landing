@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/constants";
+import { APP_STORE_URL, playStoreUrl } from "@/lib/constants";
 import { trackDownloadClick } from "@/lib/track";
 
 type Target = { href: string; platform: "ios" | "android" | null; label: string };
@@ -16,6 +17,7 @@ const FALLBACK: Target = {
 // Bottom-center download button. The header shows it while the header itself
 // is scrolled away and no real store buttons are on screen.
 export default function FloatingDownload({ show: shown }: { show: boolean }) {
+  const pathname = usePathname();
   const [target, setTarget] = useState<Target>(FALLBACK);
 
   // Phones go straight to their own store; everything else goes to the
@@ -26,11 +28,11 @@ export default function FloatingDownload({ show: shown }: { show: boolean }) {
       if (/iPhone|iPad|iPod/.test(ua)) {
         setTarget({ href: APP_STORE_URL, platform: "ios", label: "Get it on the App Store" });
       } else if (/Android/.test(ua)) {
-        setTarget({ href: PLAY_STORE_URL, platform: "android", label: "Get it on Google Play" });
+        setTarget({ href: playStoreUrl(pathname), platform: "android", label: "Get it on Google Play" });
       }
     });
     return () => cancelAnimationFrame(frame);
-  }, []);
+  }, [pathname]);
 
   const external = target.platform !== null;
 

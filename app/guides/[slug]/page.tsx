@@ -5,6 +5,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StoreBadges from "@/components/StoreBadges";
 import CumulativeDoseCalculator from "@/components/guides/CumulativeDoseCalculator";
+import DataTable from "@/components/guides/DataTable";
+import RichText from "@/components/guides/RichText";
 import KeepReading from "@/components/guides/KeepReading";
 import {
   GUIDES,
@@ -68,13 +70,14 @@ export default async function GuidePage({ params }: Props) {
         "@type": "Article",
         headline: guide.title,
         description: guide.description,
-        image: `${SITE_URL}/og.png`,
+        image: `${url}/opengraph-image`,
         mainEntityOfPage: url,
         inLanguage: "en",
         datePublished: guide.published,
         dateModified: guide.updated,
         author: { "@id": `${SITE_URL}/#organization` },
         publisher: { "@id": `${SITE_URL}/#organization` },
+        isAccessibleForFree: true,
         citation: guide.sources.map((key) => SOURCES[key].url),
       },
       {
@@ -83,7 +86,23 @@ export default async function GuidePage({ params }: Props) {
         name: "IsoLog",
         url: SITE_URL,
         logo: `${SITE_URL}/icon.png`,
+        publishingPrinciples: `${SITE_URL}/about#guides`,
       },
+      ...(guide.tool
+        ? [
+            {
+              "@type": "WebApplication",
+              name: guide.h1,
+              url,
+              description: guide.description,
+              applicationCategory: "HealthApplication",
+              operatingSystem: "Any",
+              isAccessibleForFree: true,
+              offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+              publisher: { "@id": `${SITE_URL}/#organization` },
+            },
+          ]
+        : []),
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -140,7 +159,11 @@ export default async function GuidePage({ params }: Props) {
                 {guide.lede}
               </p>
               <p className="mt-6 text-sm text-ink-3">
-                By the maker of IsoLog. Last updated{" "}
+                By the{" "}
+                <Link href="/about" className={LINK}>
+                  maker of IsoLog
+                </Link>
+                . Last updated{" "}
                 <time dateTime={guide.updated}>
                   {formatGuideDate(guide.updated)}
                 </time>
@@ -163,15 +186,18 @@ export default async function GuidePage({ params }: Props) {
                   {s.ul && (
                     <ul className="mt-4 list-disc space-y-2 pl-5 leading-relaxed text-ink-2 marker:text-ink-3">
                       {s.ul.map((item) => (
-                        <li key={item}>{item}</li>
+                        <li key={item}>
+                          <RichText text={item} />
+                        </li>
                       ))}
                     </ul>
                   )}
                   {s.p?.map((text) => (
                     <p key={text} className="mt-4 leading-relaxed text-ink-2">
-                      {text}
+                      <RichText text={text} />
                     </p>
                   ))}
+                  {s.table && <DataTable {...s.table} />}
                   {s.link && (
                     <p className="mt-4">
                       <Link href={s.link.href} className={LINK}>

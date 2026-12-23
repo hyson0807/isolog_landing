@@ -5,14 +5,15 @@ import Footer from "@/components/Footer";
 import StoreBadges from "@/components/StoreBadges";
 import Reveal from "@/components/Reveal";
 import KeepReading from "@/components/guides/KeepReading";
-import { getGuide } from "@/content/guides";
+import DataTable from "@/components/guides/DataTable";
+import { formatGuideDate, getGuide } from "@/content/guides";
 import {
   SITE_URL,
   APP_STORE_URL,
   DEVELOPER_URL,
   PLAY_STORE_URL,
 } from "@/lib/constants";
-import { OG_BASE } from "@/lib/seo";
+import { OG_BASE, PAGE_UPDATED } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Accutane Tracker Guide for Your Isotretinoin Course",
@@ -31,9 +32,8 @@ export const metadata: Metadata = {
 
 const PAGE_URL = `${SITE_URL}/accutane-tracker`;
 
-// Keep in sync with CONTENT_UPDATED in app/sitemap.ts.
 const PUBLISHED = "2026-07-24";
-const MODIFIED = "2026-12-23";
+const MODIFIED = PAGE_UPDATED.tracker;
 
 const STRUCTURED_DATA = {
   "@context": "https://schema.org",
@@ -79,12 +79,40 @@ const STRUCTURED_DATA = {
 const NEXT_GUIDES = [
   "accutane-cumulative-dose-calculator",
   "missed-accutane-dose",
-  "accutane-dry-lips",
-  "accutane-and-alcohol",
+  "ipledge-program",
+  "accutane-blood-tests",
   "low-dose-accutane",
 ]
   .map(getGuide)
   .filter((g) => g !== undefined);
+
+// Answers to "what is the best way to track Accutane" searches.
+const COMPARISON = {
+  caption: "Ways to keep track of an isotretinoin course",
+  head: ["Method", "Good at", "Falls short on"],
+  rows: [
+    [
+      "Notes app or paper",
+      "Free, private, nothing to set up. Fine for questions and one-off symptoms.",
+      "No reminders, and you add up the milligrams yourself.",
+    ],
+    [
+      "Spreadsheet",
+      "Totals, and any column you like.",
+      "Awkward on a phone, so entries get skipped. No reminders.",
+    ],
+    [
+      "Apple Health or a general pill reminder",
+      "Reminders, and all your medicines in one list.",
+      "Not built around an isotretinoin course: a cumulative goal in milligrams, dryness and drinking days.",
+    ],
+    [
+      "An isotretinoin tracker such as IsoLog",
+      "Dose, schedule, cumulative total, skin log and drinking days together.",
+      "It covers this one course. Other medicines need their own reminder.",
+    ],
+  ],
+};
 
 // Shared text styles (no typography plugin — mirror LegalLayout's prose look).
 const H2 = "text-2xl font-medium tracking-tight text-ink sm:text-3xl";
@@ -130,8 +158,12 @@ export default function AccutaneTrackerPage() {
               place.
             </p>
             <p className="mt-6 text-sm text-ink-3">
-              By the maker of IsoLog. Last updated{" "}
-              <time dateTime={MODIFIED}>December 23, 2026</time>
+              By the{" "}
+              <Link href="/about" className={A}>
+                maker of IsoLog
+              </Link>
+              . Last updated{" "}
+              <time dateTime={MODIFIED}>{formatGuideDate(MODIFIED)}</time>
             </p>
           </div>
         </section>
@@ -153,6 +185,20 @@ export default function AccutaneTrackerPage() {
           </Reveal>
 
           <Reveal className="mt-12">
+            <h2 id="compare" className={`${H2} scroll-mt-20`}>
+              What is the best way to track Accutane?
+            </h2>
+            <p className={P}>
+              The one you will still be using in month five. If you only need
+              a nudge to take a capsule, a general reminder is enough. If you
+              also want the running total and your side effects in one place, a
+              tracker made for isotretinoin saves the most work. We make
+              IsoLog, so weigh this table with that in mind.
+            </p>
+            <DataTable {...COMPARISON} />
+          </Reveal>
+
+          <Reveal className="mt-12">
             <h2 className={H2}>Cumulative dose, explained</h2>
             <p className={P}>
               Your cumulative dose is the total amount of isotretinoin you take
@@ -161,7 +207,15 @@ export default function AccutaneTrackerPage() {
               the running total is one of the most important numbers to watch. A
               tracker that adds up every logged dose automatically means you
               always know where you stand without doing the math yourself. Your
-              own target is a conversation for you and your dermatologist.
+              own target is a conversation for you and your dermatologist. To see
+              what the usual range looks like at your weight, use the{" "}
+              <Link
+                href="/guides/accutane-cumulative-dose-calculator"
+                className={A}
+              >
+                cumulative dose calculator
+              </Link>
+              .
             </p>
           </Reveal>
 
@@ -192,7 +246,14 @@ export default function AccutaneTrackerPage() {
               oil production, which is why it&apos;s prescribed for stubborn
               acne. Along the way it&apos;s worth logging how your skin responds
               — dryness, breakouts, and hydration — so you can see the trend
-              rather than guessing.
+              rather than guessing. Here is{" "}
+              <Link
+                href="/guides/how-to-track-accutane-side-effects"
+                className={A}
+              >
+                what to log and which symptoms should not wait
+              </Link>
+              .
             </p>
             <p className={P}>
               Alcohol is worth tracking too. Isotretinoin is processed by the

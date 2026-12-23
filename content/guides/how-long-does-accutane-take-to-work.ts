@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-long-does-accutane-take-to-work",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "How Long Does Accutane Take to Work?",
   h1: "How long does Accutane take to work?",
   description:
@@ -15,13 +15,13 @@ const guide: Guide = {
     {
       h: "How long a course lasts",
       p: [
-        "MedlinePlus describes isotretinoin as usually taken for 4 to 5 months at a time. The American Academy of Dermatology says one course usually takes about 5 to 8 months, and that your dermatologist tailors both the dose and the length to you. A lower dose can mean a longer course.",
+        "MedlinePlus describes isotretinoin as usually taken for 4 to 5 months at a time. The American Academy of Dermatology says one course usually takes about 5 to 8 months, and that your dermatologist tailors both the dose and the length to you. A [lower dose](/guides/low-dose-accutane) can mean a longer course.",
       ],
     },
     {
       h: "When you see a difference",
       ul: [
-        "First weeks: dryness starts, and acne may flare before it improves.",
+        "First weeks: dryness starts, and [acne may flare](/guides/accutane-purge) before it improves.",
         "After several weeks: MedlinePlus notes it may take several weeks or longer to feel the full benefit.",
         "After the course: skin can keep improving even after you finish.",
       ],
@@ -29,7 +29,7 @@ const guide: Guide = {
     {
       h: "What changes the timeline",
       ul: [
-        "Your daily dose. Half the dose takes about twice as long to reach the same cumulative total.",
+        "Your daily dose. Half the dose takes about twice as long to reach the same [cumulative total](/guides/accutane-cumulative-dose-calculator).",
         "Missed doses and rest days.",
         "Dose changes your prescriber makes for side effects or blood results.",
       ],

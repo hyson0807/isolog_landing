@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "missed-accutane-dose",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Missed a Dose of Accutane? What to Do",
   h1: "Missed a dose of Accutane? What to do",
   description:
@@ -26,14 +26,14 @@ const guide: Guide = {
     {
       h: "Does it affect the result?",
       p: [
-        "A missed dose is not added to your cumulative total, so it pushes the end of the course back slightly. A few scattered misses matter little. Regularly missing doses is worth telling your dermatologist about, because courses that end on a low total are linked with more relapse.",
+        "A missed dose is not added to your [cumulative total](/guides/accutane-cumulative-dose-calculator), so it pushes the end of the course back slightly. A few scattered misses matter little. Regularly missing doses is worth telling your dermatologist about, because courses that end on a low total are linked with more relapse.",
       ],
     },
     {
       h: "Making misses rare",
       ul: [
         "Take it at the same time every day, with food.",
-        "Set a reminder that matches your actual schedule, including every-other-day plans.",
+        "Set a reminder that matches your actual schedule, including [every-other-day plans](/guides/low-dose-accutane).",
         "Check in when you take it, so tomorrow you are not guessing whether you did.",
       ],
       p: [

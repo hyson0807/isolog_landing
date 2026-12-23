@@ -1,3 +1,4 @@
+import type { Table } from "@/components/guides/DataTable";
 import type { SourceKey } from "./sources";
 
 /** Groups guides on the /guides index. Add a new one here when needed. */
@@ -22,10 +23,15 @@ export type Guide = {
   lede: string;
   /** Optional interactive block rendered under the lede. */
   tool?: "cumulative-dose";
+  /**
+   * `p` and `ul` text may link to other pages with [label](/path). Link the
+   * first natural mention of a topic another guide covers.
+   */
   sections: {
     h: string;
     p?: string[];
     ul?: string[];
+    table?: Table;
     /** Optional link shown at the end of the section. */
     link?: { href: string; label: string };
   }[];

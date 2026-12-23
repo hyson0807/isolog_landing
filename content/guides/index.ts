@@ -10,6 +10,8 @@ import isotretinoinForOilySkin from "./isotretinoin-for-oily-skin";
 import accutaneBloodTests from "./accutane-blood-tests";
 import howLongDoesAccutaneStayInYourSystem from "./how-long-does-accutane-stay-in-your-system";
 import whatToAvoidOnAccutane from "./what-to-avoid-on-accutane";
+import ipledgeProgram from "./ipledge-program";
+import howToTrackAccutaneSideEffects from "./how-to-track-accutane-side-effects";
 import lowDoseAccutane from "./low-dose-accutane";
 
 export { CATEGORIES } from "./types";
@@ -21,6 +23,8 @@ export { SOURCES } from "./sources";
 // all read from this array.
 export const GUIDES: Guide[] = [
   accutaneCumulativeDoseCalculator,
+  ipledgeProgram,
+  howToTrackAccutaneSideEffects,
   accutaneDryLips,
   accutaneAndAlcohol,
   missedAccutaneDose,

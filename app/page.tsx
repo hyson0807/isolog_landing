@@ -17,7 +17,6 @@ import {
   PLAY_STORE_URL,
   SITE_DESCRIPTION,
   SITE_URL,
-  STORE_STATS,
   SUPPORT_EMAIL,
 } from "@/lib/constants";
 
@@ -125,14 +124,6 @@ const STRUCTURED_DATA = {
         "@type": "Offer",
         price: "0",
         priceCurrency: "USD",
-      },
-      // US App Store figures, the same ones shown in the page's proof section.
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: STORE_STATS.appStoreUS.rating,
-        ratingCount: STORE_STATS.appStoreUS.count,
-        bestRating: "5",
-        worstRating: "1",
       },
     },
     {

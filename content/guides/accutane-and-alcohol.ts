@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-and-alcohol",
   category: "Daily life",
   published: "2026-12-23",
-  updated: "2026-12-23",
+  updated: "2026-12-24",
   title: "Can You Drink Alcohol on Accutane?",
   h1: "Can you drink alcohol on Accutane?",
   description:
@@ -16,13 +16,13 @@ const guide: Guide = {
       h: "What the guidance says",
       p: [
         "The NHS says it is best not to drink alcohol while taking isotretinoin because it could cause liver problems. In the US, patients are asked to tell their doctor if they drink, or have ever drunk, large amounts of alcohol before starting.",
-        "This is also why blood tests are part of the course. They show how your liver and blood fats are coping, and your prescriber reads your drinking against those results.",
+        "This is also why [blood tests](/guides/accutane-blood-tests) are part of the course. They show how your liver and blood fats are coping, and your prescriber reads your drinking against those results.",
       ],
     },
     {
       h: "If there is an event coming up",
       p: [
-        "Weddings and holidays happen during a course that lasts months. Ask your prescriber what is reasonable for you, ideally before the event and with your latest blood results in hand. Do not skip doses on your own initiative to make room for drinking unless they have told you to.",
+        "Weddings and holidays happen during a course that lasts months. Ask your prescriber what is reasonable for you, ideally before the event and with your latest blood results in hand. Do not [skip doses](/guides/missed-accutane-dose) on your own initiative to make room for drinking unless they have told you to.",
       ],
     },
     {

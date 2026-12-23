@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import RedditPixel from "@/components/RedditPixel";
-import { SITE_DESCRIPTION, SITE_URL } from "@/lib/constants";
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_URL } from "@/lib/constants";
 import { OG_BASE } from "@/lib/seo";
 
 const instrument = Instrument_Sans({
@@ -13,7 +13,7 @@ const instrument = Instrument_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
+    default: SITE_TITLE,
     template: "%s | IsoLog",
   },
   description: SITE_DESCRIPTION,
@@ -39,15 +39,13 @@ export const metadata: Metadata = {
     ...OG_BASE,
     type: "website",
     url: SITE_URL,
-    title: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
+    title: SITE_TITLE,
     description: SITE_DESCRIPTION,
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "IsoLog — Isotretinoin & Accutane Tracker for Acne Treatment",
-    description: SITE_DESCRIPTION,
-    images: ["/og.png"],
-  },
+  // Only the card type. Title, description and image fall back to each page's
+  // own Open Graph values; setting them here would put the homepage's title on
+  // every page's card.
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

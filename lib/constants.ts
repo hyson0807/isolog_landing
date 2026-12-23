@@ -15,8 +15,9 @@ export const SUPPORT_EMAIL = "contact@hyson.kr";
 export const REDDIT_PIXEL_ID = "a2_j5sessohjqiw";
 
 // Store figures as shown on the public listings. They are typed in by hand:
-// when they move, change them here and bump STORE_STATS_CHECKED. The page copy
-// and the JSON-LD aggregateRating both read from this object.
+// when they move, change them here and bump STORE_STATS_CHECKED. Page copy only:
+// Google's review snippet rules say not to mark up ratings taken from other
+// sites, so they stay out of the JSON-LD.
 export const STORE_STATS_CHECKED = "2026-12-23";
 export const STORE_STATS = {
   appStoreUS: { rating: "4.4", count: 14 },
@@ -24,5 +25,15 @@ export const STORE_STATS = {
   playDownloads: "500+",
 } as const;
 
+// Home <title>. Leads with the phrase the site already ranks for.
+export const SITE_TITLE = "IsoLog: Accutane Tracker App for Isotretinoin Courses";
+
 export const SITE_DESCRIPTION =
-  "IsoLog is an isotretinoin (Accutane) tracker for iOS and Android: dose reminders, cumulative dose, a skin log, a community, and Iso, an AI assistant.";
+  "Free Accutane (isotretinoin) tracker app for iPhone and Android. Log each dose, get reminders, see your cumulative dose and keep a skin log.";
+
+/** Play listing link that tells Play Console which page sent the install. */
+export const playStoreUrl = (pathname: string) => {
+  const campaign = pathname.split("/").filter(Boolean).at(-1) ?? "home";
+  const utm = `utm_source=isolog.app&utm_medium=website&utm_campaign=${campaign}`;
+  return `${PLAY_STORE_URL}&referrer=${encodeURIComponent(utm)}`;
+};

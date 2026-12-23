@@ -1,6 +1,7 @@
 "use client";
 
-import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/constants";
+import { usePathname } from "next/navigation";
+import { APP_STORE_URL, playStoreUrl } from "@/lib/constants";
 import { trackDownloadClick } from "@/lib/track";
 
 function AppleIcon() {
@@ -65,6 +66,7 @@ function Badge({ href, platform, topLine, bottomLine, icon }: BadgeProps) {
 }
 
 export default function StoreBadges({ className = "" }: { className?: string }) {
+  const pathname = usePathname();
   return (
     <div
       data-store-badges
@@ -78,7 +80,7 @@ export default function StoreBadges({ className = "" }: { className?: string }) 
         icon={<AppleIcon />}
       />
       <Badge
-        href={PLAY_STORE_URL}
+        href={playStoreUrl(pathname)}
         platform="android"
         topLine="Get it on"
         bottomLine="Google Play"
