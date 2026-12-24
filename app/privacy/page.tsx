@@ -98,7 +98,8 @@ export default function PrivacyPage() {
           day, whether or not you are signed in. We use it only to understand
           how many people keep using IsoLog. It does not include what you
           logged — no dosage, skin condition, or notes. If you sign in, it is
-          linked to your account.
+          linked to your account. You can turn it off at any time in{" "}
+          <strong>Settings &gt; Share usage statistics</strong>.
         </li>
       </ul>
 
