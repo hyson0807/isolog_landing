@@ -1,6 +1,6 @@
 # IsoLog Landing Page
 
-Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) — an isotretinoin (Accutane) medication tracker. Built with Next.js + Tailwind CSS, deployed on Vercel at **https://isolog.app**.
+Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) — an isotretinoin (Accutane) medication tracker. Built with Next.js + Tailwind CSS, served as static files by Cloudflare Workers at **https://isolog.app**.
 
 ## Pages
 
@@ -17,14 +17,29 @@ Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) —
 ```bash
 npm install
 npm run dev    # http://localhost:3000
-npm run build  # production build (all pages are static)
+npm run build    # static files in out/
+npm run preview  # serves out/ the way Cloudflare does, http://localhost:3000
 ```
 
-## Deploy (Vercel)
+## Deploy (Cloudflare Workers)
 
-1. Push this repo to GitHub.
-2. In Vercel, **Add New Project** → import the repo (zero config needed — Next.js is auto-detected).
-3. Project → **Settings → Domains** → add `isolog.app` and follow the DNS instructions (A record `76.76.21.21` or nameserver delegation at your registrar).
+Pushing to `main` builds and deploys through Workers Builds. `npm run deploy` does the same from
+your machine; use it only when the automatic build is broken.
+
+- `next build` writes plain files to `out/` (`output: "export"`). No Worker code runs, so features
+  that need a server (redirects in `next.config.ts`, route handlers that read the request, ISR) are
+  not available.
+- `wrangler.jsonc`: domain, 404 page and trailing-slash handling
+- `public/_headers`, `public/_redirects`: response headers and redirects
+- `scripts/build-images.mjs` makes the resized WebP files that `next/image` asks for. It runs before
+  `dev` and `build`; a new image in `public/app` needs nothing else, but restart `npm run dev`.
+
+Settings on the `isolog.app` zone that affect search, all chosen on purpose:
+
+- `www` goes to `isolog.app` through a Redirect Rule (308); `http` goes to `https` (Always Use HTTPS)
+- Bot Preference Sync is off, so Cloudflare does not add lines to `robots.txt`
+- AI crawler policy for Training is Allow. "Disallow" answers GPTBot and ClaudeBot with 403
+- Email obfuscation and automatic Web Analytics are off, so pages are served exactly as built
 
 ## Reddit Pixel
 
@@ -48,7 +63,7 @@ Once enabled, the site fires `PageVisit` on load and a `Custom` event named `Dow
 ### SEO checks
 
 ```bash
-npm run build && npm start     # then, in another terminal:
+npm run build && npm run preview     # then, in another terminal:
 npm run seo:check              # titles, canonicals, social tags, JSON-LD, broken links, inlinks
 npm run seo:indexnow           # after a deploy is live: tells Bing and others what changed
 ```

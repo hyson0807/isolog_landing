@@ -16,6 +16,10 @@
 /guides/:slug/opengraph-image
   Content-Type: image/png
 
+# llms.txt may contain non-ASCII text
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
 # Only isolog.app belongs in search results
 https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
