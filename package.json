@@ -5,10 +5,14 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
     "lint": "eslint",
     "seo:check": "node scripts/seo-check.mjs",
-    "seo:indexnow": "node scripts/indexnow.mjs"
+    "seo:indexnow": "node scripts/indexnow.mjs",
+    "images": "node scripts/build-images.mjs",
+    "predev": "npm run images",
+    "prebuild": "npm run images",
+    "preview": "wrangler dev --port 3000",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "next": "16.2.9",
@@ -22,7 +26,9 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "sharp": "^0.34.5",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.86.0"
   }
 }

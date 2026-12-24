@@ -3,6 +3,8 @@ import { GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/constants";
 import { PAGE_UPDATED } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {

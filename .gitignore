@@ -44,3 +44,9 @@ next-env.d.ts
 
 # temp
 .tmp/
+
+# cloudflare
+.wrangler/
+
+# made by scripts/build-images.mjs
+/public/img/

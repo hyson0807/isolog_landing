@@ -1,5 +1,5 @@
 // Crawls every sitemap URL of a running site and checks the SEO basics.
-//   npm run build && npm start   then   npm run seo:check [base URL]
+//   npm run build && npm run preview   then   npm run seo:check [base URL]
 // Exits 1 on errors. Warnings are advice.
 const SITE = "https://isolog.app";
 const BASE = (process.argv[2] ?? "http://localhost:3000").replace(/\/$/, "");

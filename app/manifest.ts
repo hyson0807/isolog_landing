@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { SITE_DESCRIPTION } from "@/lib/constants";
 
+export const dynamic = "force-static";
+
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "IsoLog — Isotretinoin & Accutane Tracker",

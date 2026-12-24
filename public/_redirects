@@ -1,0 +1,3 @@
+# Permanent, because Cloudflare's own trailing-slash redirect is a temporary 307
+/guides/:slug/ /guides/:slug 308
+/:page/ /:page 308
