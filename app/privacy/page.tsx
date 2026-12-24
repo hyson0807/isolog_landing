@@ -87,8 +87,18 @@ export default function PrivacyPage() {
           <strong>Device Identifier:</strong> The app creates a random ID on
           your device. It is used to restore purchases without an account
           (shared with RevenueCat) and, if you use the community or Iso without
-          signing in, as the key of your guest account. It is not your
-          advertising ID and contains no name, email, or contact details.
+          signing in, as the key of your guest account. It is also sent with
+          the usage signal described below. It is not your advertising ID and
+          contains no name, email, or contact details.
+        </li>
+        <li>
+          <strong>Usage Signal:</strong> When you log something in the app (a
+          dose, a skin entry, or a drinking day), the app sends our server the
+          random device identifier and that day&apos;s date, at most once per
+          day, whether or not you are signed in. We use it only to understand
+          how many people keep using IsoLog. It does not include what you
+          logged — no dosage, skin condition, or notes. If you sign in, it is
+          linked to your account.
         </li>
       </ul>
 
@@ -121,7 +131,9 @@ export default function PrivacyPage() {
         use the AI counselor Iso, a summary of your records and your
         conversations are sent as described in{" "}
         <a href="#counselor">AI Counselor (Iso)</a>. If you never sign in and
-        never use Iso, your medication data never leaves your device.
+        never use Iso, the contents of your medication and skin records never
+        leave your device; only the dates on which you used the app to log
+        something are sent, as described under Usage Signal above.
       </p>
       <p>
         Our servers are located in Singapore. Iso&apos;s AI provider (OpenAI)
@@ -294,8 +306,9 @@ export default function PrivacyPage() {
       <p>
         Without an account, you can delete your conversation with Iso from the
         chat menu (<strong>Delete chat</strong>) and delete your own community
-        posts and comments at any time. To delete any other data tied to a
-        guest account, contact us at the email below.
+        posts and comments at any time. Deleting your account also deletes the
+        usage signal linked to it. To delete any other data tied to a guest
+        account or your device identifier, contact us at the email below.
       </p>
 
       <h2>Children&apos;s Privacy</h2>
