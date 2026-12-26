@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-to-track-accutane-side-effects",
   category: "Side effects",
   published: "2026-12-24",
-  updated: "2026-12-24",
+  updated: "2026-12-26",
   title: "How to Track Accutane Side Effects",
   h1: "How to track Accutane side effects for your dermatologist",
   description:
@@ -65,7 +65,7 @@ const guide: Guide = {
     {
       h: "Doing it in an app",
       p: [
-        "IsoLog puts the skin log next to the dose check-in, so dryness and breakouts are saved with the day they belong to. You can add drinking days to the same calendar, and Iso can help you prepare questions. For aches, mood and sleep, a line in your notes app works fine.",
+        "IsoLog puts the skin log next to the dose check-in, so dryness and breakouts are saved with the day they belong to. You can add drinking days to the same calendar, and Iso can help you prepare questions. For aches, mood and sleep, a line in your notes app works fine, or see [how IsoLog compares with Cleyra](/isolog-vs-cleyra), an iPhone app that rates joint discomfort and mood.",
       ],
     },
   ],

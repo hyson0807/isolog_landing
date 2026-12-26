@@ -20,6 +20,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${SITE_URL}/accutane-community`,
+      lastModified: new Date(PAGE_UPDATED.community),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${SITE_URL}/isolog-vs-cleyra`,
+      lastModified: new Date(PAGE_UPDATED.versusCleyra),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${SITE_URL}/guides`,
       // The index changes whenever a guide is added or edited.
       lastModified: new Date(

@@ -3,9 +3,11 @@ import type { Metadata } from "next";
 // Last real content change of the hand-written pages. Feeds the sitemap, the
 // visible date and the Article schema. Guides carry their own `updated`.
 export const PAGE_UPDATED = {
-  home: "2026-12-24",
+  home: "2026-12-26",
   about: "2026-12-24",
-  tracker: "2026-12-24",
+  tracker: "2026-12-26",
+  community: "2026-12-26",
+  versusCleyra: "2026-12-26",
   legal: "2026-12-12",
 } as const;
 

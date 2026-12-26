@@ -58,6 +58,20 @@ const STRUCTURED_DATA = {
   ],
 };
 
+// Hand-written pages that are not guides (see components/ArticlePage.tsx).
+const MORE = [
+  {
+    href: "/accutane-community",
+    h: "Where to find an Accutane community",
+    p: "Reddit, forums, support groups and the IsoLog community compared.",
+  },
+  {
+    href: "/isolog-vs-cleyra",
+    h: "IsoLog vs Cleyra: which Accutane tracker fits you?",
+    p: "Photos, symptoms, privacy, Android and price, side by side.",
+  },
+];
+
 export default function GuidesIndex() {
   return (
     <>
@@ -114,6 +128,24 @@ export default function GuidesIndex() {
               </section>
             );
           })}
+
+          <section className="mt-12 lg:mt-16">
+            <h2 className="text-2xl font-medium tracking-tight text-ink sm:text-3xl">
+              Apps and community
+            </h2>
+            <ul className="mt-4 grid gap-x-6 border-b border-line md:grid-cols-2">
+              {MORE.map((m) => (
+                <li key={m.href} className="border-t border-line">
+                  <Link href={m.href} className="group block py-5">
+                    <span className="text-lg font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
+                      {m.h}
+                    </span>
+                    <span className="mt-1 block text-ink-2">{m.p}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           <p className="mt-12 max-w-2xl text-sm leading-relaxed text-ink-3">
             These guides are general information, not medical advice. Always

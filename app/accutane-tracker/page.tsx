@@ -196,6 +196,13 @@ export default function AccutaneTrackerPage() {
               IsoLog, so weigh this table with that in mind.
             </p>
             <DataTable {...COMPARISON} />
+            <p className={P}>
+              Choosing between isotretinoin apps? We wrote an{" "}
+              <Link href="/isolog-vs-cleyra" className={A}>
+                honest comparison of IsoLog and Cleyra
+              </Link>
+              , including where Cleyra is the better choice.
+            </p>
           </Reveal>
 
           <Reveal className="mt-12">
@@ -286,7 +293,11 @@ export default function AccutaneTrackerPage() {
                 IsoLog community
               </Link>{" "}
               you can read experiences, ask a question, and answer a short
-              daily question after you check in.
+              daily question after you check in. There are{" "}
+              <Link href="/accutane-community" className={A}>
+                bigger Accutane communities
+              </Link>{" "}
+              too, such as Reddit.
             </p>
             <p className={P}>
               The second is{" "}

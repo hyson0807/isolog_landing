@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Phone from "./Phone";
 
@@ -80,6 +81,14 @@ export default function Community() {
               </li>
             ))}
           </ul>
+          <p className="mt-6">
+            <Link
+              href="/accutane-community"
+              className="text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink"
+            >
+              How it compares with Reddit and other Accutane communities
+            </Link>
+          </p>
         </Reveal>
       </div>
     </section>

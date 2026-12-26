@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-purge",
   category: "Side effects",
   published: "2026-12-23",
-  updated: "2026-12-24",
+  updated: "2026-12-26",
   title: "The Accutane Purge: Why Acne Can Flare First",
   h1: "The Accutane purge: why acne can flare first",
   description:
@@ -35,7 +35,7 @@ const guide: Guide = {
     {
       h: "Tracking it",
       p: [
-        "A flare feels endless while you are in it. A [short daily note on breakouts](/guides/how-to-track-accutane-side-effects) makes it obvious when things turn. IsoLog's skin log sits next to each dose and charts breakouts over your course.",
+        "A flare feels endless while you are in it. A [short daily note on breakouts](/guides/how-to-track-accutane-side-effects) makes it obvious when things turn. IsoLog's skin log sits next to each dose and charts breakouts over your course. If company would help, here is [where people on Accutane talk to each other](/accutane-community).",
       ],
     },
   ],

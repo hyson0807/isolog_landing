@@ -9,8 +9,8 @@ export default function Footer() {
   return (
     <footer className="border-t border-line bg-page">
       <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 md:py-16">
-        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-          <Link href="/" className="flex h-11 items-center gap-2">
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between md:gap-12">
+          <Link href="/" className="flex h-11 shrink-0 items-center gap-2">
             <Image
               src="/logo.png"
               alt=""
@@ -32,6 +32,9 @@ export default function Footer() {
             </Link>
             <Link href="/guides/accutane-cumulative-dose-calculator" className={LINK}>
               Cumulative dose calculator
+            </Link>
+            <Link href="/accutane-community" className={LINK}>
+              Accutane community
             </Link>
             <Link href="/about" className={LINK}>
               About
