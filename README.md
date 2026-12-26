@@ -7,7 +7,6 @@ Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) —
 - `/` — landing page (pinned scroll hero, promise, feature bento, progress spotlight, FAQ, download CTA)
 - `/accutane-tracker` — tracker guide, comparison of tracking methods, personal account
 - `/accutane-community` — Reddit, forums and the IsoLog community compared
-- `/isolog-vs-cleyra` — comparison with the top-ranked competitor. Cleyra facts come from its public pages; re-check them and bump `CHECKED` in the page about every three months. Our own rating comes from `STORE_STATS`
 - `/guides`, `/guides/<slug>` — search-facing articles, see `content/guides/README.md`
 - `/about` — who makes IsoLog and how the guides are written
 - `/llms.txt` — plain-text site summary, generated from the guides

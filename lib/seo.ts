@@ -7,7 +7,6 @@ export const PAGE_UPDATED = {
   about: "2026-12-24",
   tracker: "2026-12-26",
   community: "2026-12-26",
-  versusCleyra: "2026-12-26",
   legal: "2026-12-12",
 } as const;
 

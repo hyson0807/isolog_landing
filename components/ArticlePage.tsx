@@ -103,7 +103,7 @@ export function ArticleSection({
   );
 }
 
-// Frame for hand-written pages about apps and communities, which do not fit the
+// Frame for hand-written pages such as the community one, which do not fit the
 // guide format (guides cite health sources only). The body is ArticleSections.
 export default function ArticlePage({
   info,

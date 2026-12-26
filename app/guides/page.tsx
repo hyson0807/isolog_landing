@@ -65,11 +65,6 @@ const MORE = [
     h: "Where to find an Accutane community",
     p: "Reddit, forums, support groups and the IsoLog community compared.",
   },
-  {
-    href: "/isolog-vs-cleyra",
-    h: "IsoLog vs Cleyra: which Accutane tracker fits you?",
-    p: "Photos, symptoms, privacy, Android and price, side by side.",
-  },
 ];
 
 export default function GuidesIndex() {
@@ -131,7 +126,7 @@ export default function GuidesIndex() {
 
           <section className="mt-12 lg:mt-16">
             <h2 className="text-2xl font-medium tracking-tight text-ink sm:text-3xl">
-              Apps and community
+              Community
             </h2>
             <ul className="mt-4 grid gap-x-6 border-b border-line md:grid-cols-2">
               {MORE.map((m) => (

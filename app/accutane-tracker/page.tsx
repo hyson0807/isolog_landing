@@ -196,13 +196,6 @@ export default function AccutaneTrackerPage() {
               IsoLog, so weigh this table with that in mind.
             </p>
             <DataTable {...COMPARISON} />
-            <p className={P}>
-              Choosing between isotretinoin apps? We wrote an{" "}
-              <Link href="/isolog-vs-cleyra" className={A}>
-                honest comparison of IsoLog and Cleyra
-              </Link>
-              , including where Cleyra is the better choice.
-            </p>
           </Reveal>
 
           <Reveal className="mt-12">
