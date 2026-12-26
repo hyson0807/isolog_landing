@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "accutane-blood-tests",
   category: "Daily life",
   published: "2026-12-23",
-  updated: "2026-12-24",
+  updated: "2026-12-26",
   title: "Accutane Blood Tests & Monitoring Explained",
   h1: "Accutane blood tests and monitoring: what gets checked",
   description:
@@ -28,7 +28,7 @@ const guide: Guide = {
       h: "How often",
       p: [
         "It varies by country and by person. DermNet notes that monitoring is a prescribing requirement in some countries, and that blood tests are specifically indicated before treatment and at intervals for people on a high dose, on a long course, or with risk factors such as a family history of high blood fats, viral hepatitis or high alcohol intake.",
-        "Pregnancy testing is stricter. In the United States, the iPLEDGE programme requires negative pregnancy tests in a medical setting before you start, then a test every month during treatment. Since November 15, 2026, your prescriber can let you do the later tests at home. See [what changed in iPLEDGE](/guides/ipledge-program).",
+        "Pregnancy testing is stricter. In the United States, the iPLEDGE programme requires negative pregnancy tests in a medical setting before you start, then a test every month during treatment. Your prescriber can let you do the later tests at home. See [what changed in iPLEDGE](/guides/ipledge-program).",
       ],
     },
     {

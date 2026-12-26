@@ -18,6 +18,14 @@ export const SOURCES = {
     label: "US Food and Drug Administration: Questions and answers on the iPLEDGE REMS",
     url: "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/questions-and-answers-ipledge-rems",
   },
+  fdaIpledgeApproval: {
+    label: "US Food and Drug Administration: FDA approves iPLEDGE REMS modification (February 2026)",
+    url: "https://content.govdelivery.com/accounts/USFDA/bulletins/4092fcb",
+  },
+  aadIpledge: {
+    label: "American Academy of Dermatology: FDA implements iPLEDGE recommendations",
+    url: "https://www.aad.org/news/fda-implements-ipledge-recommedations",
+  },
   medline: {
     label: "MedlinePlus (US National Library of Medicine): Isotretinoin",
     url: "https://medlineplus.gov/druginfo/meds/a681043.html",

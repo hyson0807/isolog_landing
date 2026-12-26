@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-long-does-accutane-stay-in-your-system",
   category: "Basics",
   published: "2026-12-23",
-  updated: "2026-12-24",
+  updated: "2026-12-26",
   title: "How Long Does Accutane Stay in Your System?",
   h1: "How long does Accutane stay in your system?",
   description:
@@ -16,7 +16,7 @@ const guide: Guide = {
       h: "What continues for one month after the last dose",
       ul: [
         "Contraception. The NHS says to keep using it for at least 1 month after you stop. US rules require two forms of birth control for 1 month after treatment.",
-        "Pregnancy testing. In the US, a final pregnancy test follows 30 days after the last dose. [Since November 2026](/guides/ipledge-program) your prescriber can let you do it at home.",
+        "Pregnancy testing. In the US, a final pregnancy test follows 30 days after the last dose. Your prescriber can let you do it at home under the [current iPLEDGE rules](/guides/ipledge-program).",
         "Blood donation. Do not donate blood for 1 month after your treatment.",
         "Breastfeeding. MedlinePlus says not to breastfeed while taking isotretinoin or for 1 month after stopping.",
       ],

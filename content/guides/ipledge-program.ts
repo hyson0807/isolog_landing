@@ -4,13 +4,13 @@ const guide: Guide = {
   slug: "ipledge-program",
   category: "Basics",
   published: "2026-12-24",
-  updated: "2026-12-24",
+  updated: "2026-12-26",
   title: "iPLEDGE Rules: What Changed in November 2026",
   h1: "iPLEDGE explained, and what changed in November 2026",
   description:
     "The iPLEDGE rules for isotretinoin (Accutane) changed on November 15, 2026. See what is new for home pregnancy tests, missed pickups and monthly steps.",
   summary: "Home pregnancy tests, missed pickups, and what stays the same.",
-  lede: "iPLEDGE is the safety program everyone in the United States must join to get isotretinoin. New rules took effect on November 15, 2026: home pregnancy tests can be allowed during treatment, and a missed pickup no longer means a waiting period.",
+  lede: "iPLEDGE is the safety program everyone in the United States must join to get isotretinoin. New rules took effect on November 15, 2026: home pregnancy tests during treatment are now a permanent option if your prescriber agrees, and a missed first pickup no longer means a 19-day wait.",
   sections: [
     {
       h: "What iPLEDGE is for",
@@ -22,37 +22,38 @@ const guide: Guide = {
     {
       h: "What changed on November 15, 2026",
       table: {
-        caption: "iPLEDGE changes in force since November 15, 2026, per the FDA",
-        head: ["Topic", "Rule now"],
+        caption: "iPLEDGE rules before and after November 15, 2026",
+        head: ["Topic", "Before", "Rule now"],
         rows: [
           [
             "Pregnancy tests before treatment",
-            "Still done in a medical setting.",
+            "In a medical setting.",
+            "No change. Still in a medical setting.",
           ],
           [
             "Pregnancy tests during and after treatment",
-            "Can be done at home, if your prescriber permits it.",
+            "Home tests allowed only under a temporary FDA policy, from October 2023.",
+            "Home tests are part of the program, if your prescriber permits them.",
           ],
           [
-            "Missed 7-day pickup (can become pregnant)",
-            "A repeat test can be done right away. There is no extra waiting period.",
+            "Missed first 7-day pickup (can become pregnant)",
+            "A 19-day wait before the repeat test.",
+            "Repeat the test right away. If you have not started isotretinoin, it must be done in a medical setting.",
           ],
           [
-            "30-day pickup window (cannot become pregnant)",
+            "Pickup window (cannot become pregnant)",
+            "30 days from the office visit.",
             "Removed.",
           ],
           [
-            "Monthly counseling record (cannot become pregnant)",
-            "No longer required in the system. Counseling at enrollment stays.",
-          ],
-          [
-            "Existing accounts",
-            "Keep working. Enrolled patients do not need to enroll again.",
+            "Counseling record (cannot become pregnant)",
+            "Entered in the system every month.",
+            "Entered at enrollment only.",
           ],
         ],
       },
       p: [
-        "The FDA approved these changes on February 9, 2026. They were due in August and then moved to November. Many leaflets and websites still describe the older rules, so check the date on anything you read.",
+        "The FDA approved these changes on February 9, 2026. They were due in August and then moved to November. Enrolled patients keep their existing accounts and do not need to enroll again. Many leaflets and websites still describe the older rules, so check the date on anything you read.",
       ],
     },
     {
@@ -80,11 +81,11 @@ const guide: Guide = {
   faqs: [
     {
       q: "Can I take my iPLEDGE pregnancy test at home?",
-      a: "During and after treatment, yes, if your prescriber permits it. That has been allowed since November 15, 2026. The tests before you start still have to be done in a medical setting.",
+      a: "During and after treatment, yes, if your prescriber permits it. The FDA first allowed this temporarily in October 2023, and it became part of the program on November 15, 2026. The tests before you start still have to be done in a medical setting.",
     },
     {
       q: "What happens if I miss my 7-day iPLEDGE window?",
-      a: "Under the rules in force since November 15, 2026, you can repeat the pregnancy test right away, with no extra waiting period. Contact your prescriber to arrange it.",
+      a: "Under the rules in force since November 15, 2026, you can repeat the pregnancy test right away, with no extra waiting period. If you have not started isotretinoin yet, that repeat test must be done in a medical setting. Contact your prescriber to arrange it.",
     },
     {
       q: "Do men have to register with iPLEDGE?",
@@ -95,7 +96,7 @@ const guide: Guide = {
       a: "No. The FDA says enrolled patients can keep using their existing accounts.",
     },
   ],
-  sources: ["fdaIpledge", "fdaIpledgeQa", "medline"],
+  sources: ["fdaIpledge", "fdaIpledgeQa", "fdaIpledgeApproval", "aadIpledge", "medline"],
 };
 
 export default guide;
