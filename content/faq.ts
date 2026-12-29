@@ -3,8 +3,6 @@ export type FaqItem = {
   /** Plain text: it is shown on the page and emitted as FAQPage schema. */
   a: string;
   link?: { href: string; label: string };
-  /** Also shown on the home page. Keep it to the few that decide a download. */
-  home?: true;
 };
 
 // Questions about the app. Questions about the medicine belong in a guide
@@ -18,12 +16,10 @@ export const FAQ_GROUPS: { id: string; h: string; items: FaqItem[] }[] = [
       {
         q: "Does it work with low-dose or every-other-day schedules?",
         a: "Yes. You can take it twice a day, daily, every other day, every third day or weekly, among others, with doses from 5 mg to 50 mg. You can change either at any point in your course. Your total follows the doses you actually logged.",
-        home: true,
       },
       {
         q: "I am already halfway through my course. Can I still start?",
         a: "Yes. Tell IsoLog when you started, your usual dose and your schedule, and it can fill in the past days for you. The total it gives you is an estimate, because it assumes you did not miss any. You can correct single days on the calendar.",
-        home: true,
       },
       {
         q: "Does it work with my brand of isotretinoin?",
@@ -52,12 +48,11 @@ export const FAQ_GROUPS: { id: string; h: string; items: FaqItem[] }[] = [
       {
         q: "Is IsoLog free?",
         a: "Yes. Check-ins, reminders, the calendar, your running total, the skin log, drinking alerts and the community are free for your whole course. The free version shows ads. IsoLog Pro is optional.",
-        home: true,
       },
       {
         q: "What does Pro add?",
         a: "Pro removes ads and adds dose and skin trend charts, backup and sync across devices, home screen widgets on iPhone, and 30 questions a day to Iso instead of 3. You can pay every 6 months or once for lifetime access.",
-        link: { href: "/#pricing", label: "Compare Free and Pro" },
+        link: { href: "/faq#plans", label: "Compare Free and Pro" },
       },
       {
         q: "How do I cancel my subscription?",
@@ -81,7 +76,6 @@ export const FAQ_GROUPS: { id: string; h: string; items: FaqItem[] }[] = [
         q: "Who can see my records?",
         a: "Nobody in the community can. Your dose and skin records stay on your phone unless you turn on something that needs them elsewhere: Pro backup, which stores them on our servers, or Iso, which sends a summary with each question. We never sell them or share them for advertising.",
         link: { href: "/privacy", label: "Read the privacy policy" },
-        home: true,
       },
       {
         q: "What happens to my records if I change phones?",
@@ -95,8 +89,6 @@ export const FAQ_GROUPS: { id: string; h: string; items: FaqItem[] }[] = [
     ],
   },
 ];
-
-export const HOME_FAQ = FAQ_GROUPS.flatMap((g) => g.items).filter((i) => i.home);
 
 /** Medicine questions people bring to an FAQ, and the guide that answers each. */
 export const GUIDE_QUESTIONS: { q: string; slug: string }[] = [

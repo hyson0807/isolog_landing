@@ -4,11 +4,11 @@ Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) —
 
 ## Pages
 
-- `/` — landing page (pinned scroll hero, promise, feature bento, progress spotlight, FAQ, download CTA)
+- `/` — landing page (hero and course in one pinned scene, 9 PM reminder, Iso, app gallery, guides, download)
 - `/accutane-tracker` — tracker guide, comparison of tracking methods, personal account
 - `/accutane-community` — Reddit, forums and the IsoLog community compared
 - `/guides`, `/guides/<slug>` — search-facing articles, see `content/guides/README.md`
-- `/faq` — questions about the app, from `content/faq.ts` (items marked `home` also show on `/`); medicine questions link to guides
+- `/faq` — questions about the app, from `content/faq.ts`, and the Free/Pro comparison (`/faq#plans`); medicine questions link to guides
 - `/about` — who makes IsoLog and how the guides are written
 - `/llms.txt` — plain-text site summary, generated from the guides
 - `/privacy` — Privacy Policy
@@ -61,8 +61,10 @@ Once enabled, the site fires `PageVisit` on load and a `Custom` event named `Dow
 - `app/page.tsx` — landing page sections
 - `components/` — Header, Footer, StoreBadges, RedditPixel, LegalLayout, Reveal
 - `components/ArticlePage.tsx` — frame, meta tags and schema for hand-written articles
-- `components/landing/` — homepage sections (pinned scroll hero, promise, bento, spotlight, final CTA, floating download card)
-- `lib/useScrollProgress.ts` — scroll-progress hook driving the scroll-linked animations
+- `components/landing/` — homepage scenes. The components only render markup; `motion.ts` finds the elements marked `data-m`
+  and moves them with the scroll, and `landing.css` (scoped to `#landing`) holds the layout
+- `components/landing/motion.ts` — scene timings (`playCourse` and below, in screen heights), wheel speed (`WHEEL`)
+- `scripts/build-capsules.mjs` — draws `public/capsules.webp`, the 3D capsule frames. Run by hand after changing the look
 
 ### SEO checks
 

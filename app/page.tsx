@@ -1,19 +1,14 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import FaqList from "@/components/FaqList";
 import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import Reveal from "@/components/Reveal";
+import Course from "@/components/landing/Course";
+import Finale from "@/components/landing/Finale";
+import Gallery from "@/components/landing/Gallery";
+import GuideRail from "@/components/landing/GuideRail";
 import Hero from "@/components/landing/Hero";
-import Tracking from "@/components/landing/Tracking";
-import Community from "@/components/landing/Community";
 import Iso from "@/components/landing/Iso";
-import More from "@/components/landing/More";
-import Proof from "@/components/landing/Proof";
-import Plans from "@/components/landing/Plans";
-import GuideLinks from "@/components/landing/GuideLinks";
-import FinalCta from "@/components/landing/FinalCta";
-import { HOME_FAQ } from "@/content/faq";
+import LandingMotion from "@/components/landing/LandingMotion";
+import Night from "@/components/landing/Night";
+import { GUIDES } from "@/content/guides";
 import {
   APP_STORE_URL,
   DEVELOPER_URL,
@@ -22,6 +17,7 @@ import {
   SITE_URL,
   SUPPORT_EMAIL,
 } from "@/lib/constants";
+import "@/components/landing/landing.css";
 
 // Title, description, and openGraph intentionally fall through to the root
 // layout's defaults — only the canonical is page-specific.
@@ -93,48 +89,36 @@ const STRUCTURED_DATA = {
   ],
 };
 
-function Faq() {
-  return (
-    <section id="faq" className="scroll-mt-16 py-16 md:py-24">
-      <div className="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 md:grid-cols-12 md:gap-6">
-        <Reveal className="md:col-span-4">
-          <h2 className="text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink md:text-[2.5rem]">
-            Before you download
-          </h2>
-          <p className="mt-6">
-            <Link
-              href="/faq"
-              className="text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink"
-            >
-              See all questions
-            </Link>
-          </p>
-        </Reveal>
-        <Reveal className="md:col-span-8">
-          <FaqList items={HOME_FAQ} />
-        </Reveal>
-      </div>
-    </section>
-  );
-}
+// Six guides on the home page, so new ones surface without touching this file.
+// Reorder GUIDES to change what shows here.
+const HOME_GUIDES = GUIDES.slice(0, 6).map((g) => ({
+  slug: g.slug,
+  title: g.h1,
+  summary: g.summary,
+  photo: g.cover.photo,
+}));
 
 export default function Home() {
   return (
     <>
       <Header />
-      <main className="flex-1">
-        <Hero />
-        <Tracking />
-        <Community />
-        <Iso />
-        <Proof />
-        <More />
-        <Plans />
-        <GuideLinks />
-        <Faq />
-        <FinalCta />
-      </main>
-      <Footer />
+      <div id="landing">
+        {/* Without the script the scenes would stay hidden. */}
+        <noscript>
+          <style>{`#landing .course{height:100svh}#landing :is(.note,.week,.chat .me,.chat .ai,.nstage h2,.nstage .sub){opacity:1;transform:none}#landing .night{height:100svh}#landing :is(.night,.iso){background:#121626}`}</style>
+        </noscript>
+        <div className="dark" data-m="dark" aria-hidden />
+        <main>
+          <Hero />
+          <Course />
+          <Night />
+          <Iso />
+          <Gallery />
+          <GuideRail guides={HOME_GUIDES} total={GUIDES.length} />
+        </main>
+        <Finale />
+      </div>
+      <LandingMotion />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}

@@ -67,7 +67,8 @@ function useStoreBadgesInView(initial: boolean) {
 export default function Header() {
   const scrolledAway = useHeaderHidden();
   // Only the home page opens with store buttons on the first screen.
-  const badgesInView = useStoreBadgesInView(usePathname() === "/");
+  const home = usePathname() === "/";
+  const badgesInView = useStoreBadgesInView(home);
   const [menuOpen, setMenuOpen] = useState(false);
   // An open menu keeps the header in place.
   const hidden = scrolledAway && !menuOpen;
@@ -75,11 +76,22 @@ export default function Header() {
   return (
     <>
       <header
-        className={`sticky top-0 z-50 border-b border-line bg-page/90 backdrop-blur-md transition-transform duration-300 ${
+        id="site-header"
+        // The home page runs edge to edge, and landing.css recolors the header
+        // over its night scenes.
+        className={`sticky top-0 z-50 transition-transform duration-300 ${
+          home ? "bg-page" : "border-b border-line bg-page/90 backdrop-blur-md"
+        } ${
           hidden ? "-translate-y-full" : "translate-y-0"
         }`}
       >
-        <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 pl-5 pr-3 sm:px-8">
+        <div
+          className={`mx-auto flex h-16 items-center justify-between gap-6 ${
+            home
+              ? "max-w-[1920px] pl-5 pr-3 md:px-[clamp(20px,1.7vw,32px)]"
+              : "max-w-6xl pl-5 pr-3 sm:px-8"
+          }`}
+        >
           <Link href="/" className="flex h-11 items-center gap-2">
             <Image
               src="/logo.png"
@@ -88,11 +100,11 @@ export default function Header() {
               height={32}
               className="size-8 rounded-lg"
             />
-            <span className="text-lg font-semibold text-ink">IsoLog</span>
+            <span className="brand text-lg font-semibold text-ink">IsoLog</span>
           </Link>
           <nav
             aria-label="Main"
-            className="ml-auto hidden items-center gap-8 pr-2 text-[15px] text-ink-2 md:flex"
+            className="menu ml-auto hidden items-center gap-8 pr-2 text-[15px] text-ink-2 md:flex"
           >
             {NAV.map((item) => (
               <Link
@@ -109,7 +121,7 @@ export default function Header() {
               href="/#download"
               // One primary action per screen: while the store buttons are
               // visible this one steps back to an outline.
-              className={`flex h-11 items-center rounded-[10px] border px-5 text-[15px] font-medium transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.98] md:h-10 ${
+              className={`get flex h-11 items-center rounded-[10px] border px-5 text-[15px] font-medium transition-[background-color,border-color,color,transform] duration-150 active:scale-[0.98] md:h-10 ${
                 badgesInView
                   ? "border-ink/20 text-ink hover:bg-ink/5"
                   : "border-ink bg-ink text-white hover:border-[#262d47] hover:bg-[#262d47]"
@@ -121,7 +133,8 @@ export default function Header() {
           </div>
         </div>
       </header>
-      <FloatingDownload show={hidden && !badgesInView} />
+      {/* The home page is one long scene; a floating button would cover it. */}
+      {!home && <FloatingDownload show={hidden && !badgesInView} />}
     </>
   );
 }

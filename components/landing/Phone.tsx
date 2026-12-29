@@ -10,6 +10,7 @@ export default function Phone({
   className = "",
   sizes = "320px",
   preload = false,
+  children,
 }: {
   src: string;
   alt: string;
@@ -17,6 +18,8 @@ export default function Phone({
   sizes?: string;
   /** Set on the first-screen phone only: preloads it at high priority. */
   preload?: boolean;
+  /** Drawn on the screen, above the screenshot. */
+  children?: React.ReactNode;
 }) {
   const button = "absolute w-[0.7cqw] rounded-[0.35cqw] bg-[#b9bac0]";
   return (
@@ -40,6 +43,7 @@ export default function Phone({
               fetchPriority={preload ? "high" : undefined}
               className="object-cover"
             />
+            {children}
           </div>
         </div>
       </div>

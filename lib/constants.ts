@@ -14,17 +14,6 @@ export const SUPPORT_EMAIL = "contact@hyson.kr";
 // Get your Pixel ID from Reddit Ads Manager → Events Manager, then paste it here (e.g. "a2_xxxxxxxx").
 export const REDDIT_PIXEL_ID = "a2_j5sessohjqiw";
 
-// Store figures as shown on the public listings. They are typed in by hand:
-// when they move, change them here and bump STORE_STATS_CHECKED. Page copy only:
-// Google's review snippet rules say not to mark up ratings taken from other
-// sites, so they stay out of the JSON-LD.
-export const STORE_STATS_CHECKED = "2026-12-23";
-export const STORE_STATS = {
-  appStoreUS: { rating: "4.4", count: 14 },
-  appStoreKR: { rating: "5.0", count: 4 },
-  playDownloads: "500+",
-} as const;
-
 // Home <title>. Leads with the phrase the site already ranks for.
 export const SITE_TITLE = "IsoLog: Accutane Tracker App for Isotretinoin Courses";
 

@@ -41,23 +41,28 @@ type BadgeProps = {
   topLine: string;
   bottomLine: string;
   icon: React.ReactNode;
+  small: boolean;
 };
 
-function Badge({ href, platform, topLine, bottomLine, icon }: BadgeProps) {
+function Badge({ href, platform, topLine, bottomLine, icon, small }: BadgeProps) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackDownloadClick(platform)}
-      className="flex h-14 w-full items-center justify-center gap-2 rounded-xl bg-ink px-2 text-white transition-[background-color,transform] duration-150 hover:bg-[#262d47] active:scale-[0.98] sm:w-40 sm:gap-2.5 lg:w-44"
+      className={`flex items-center justify-center gap-2 bg-ink px-2 text-white transition-[background-color,transform] duration-150 hover:bg-[#262d47] active:scale-[0.98] ${
+        small
+          ? "h-[46px] w-[146px] rounded-[11px] [&_svg]:size-5"
+          : "h-14 w-full rounded-xl sm:w-40 sm:gap-2.5 lg:w-44"
+      }`}
     >
       {icon}
       <span className="text-left leading-tight">
-        <span className="block whitespace-nowrap text-xs text-white/70">
+        <span className={`block whitespace-nowrap text-white/70 ${small ? "text-[11px]" : "text-xs"}`}>
           {topLine}
         </span>
-        <span className="block whitespace-nowrap text-base font-medium">
+        <span className={`block whitespace-nowrap font-medium ${small ? "text-[15px]" : "text-base"}`}>
           {bottomLine}
         </span>
       </span>
@@ -65,12 +70,21 @@ function Badge({ href, platform, topLine, bottomLine, icon }: BadgeProps) {
   );
 }
 
-export default function StoreBadges({ className = "" }: { className?: string }) {
+export default function StoreBadges({
+  className = "",
+  size = "md",
+}: {
+  className?: string;
+  size?: "sm" | "md";
+}) {
+  const small = size === "sm";
   const pathname = usePathname();
   return (
     <div
       data-store-badges
-      className={`grid grid-cols-2 items-center gap-3 sm:flex sm:flex-wrap ${className}`}
+      className={`${
+        small ? "flex gap-2.5" : "grid grid-cols-2 items-center gap-3 sm:flex sm:flex-wrap"
+      } ${className}`}
     >
       <Badge
         href={APP_STORE_URL}
@@ -78,6 +92,7 @@ export default function StoreBadges({ className = "" }: { className?: string }) 
         topLine="Download on the"
         bottomLine="App Store"
         icon={<AppleIcon />}
+        small={small}
       />
       <Badge
         href={playStoreUrl(pathname)}
@@ -85,6 +100,7 @@ export default function StoreBadges({ className = "" }: { className?: string }) 
         topLine="Get it on"
         bottomLine="Google Play"
         icon={<PlayIcon />}
+        small={small}
       />
     </div>
   );

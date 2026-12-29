@@ -3,6 +3,7 @@ import Link from "next/link";
 import FaqList from "@/components/FaqList";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import Plans from "@/components/Plans";
 import { FAQ_GROUPS, GUIDE_QUESTIONS } from "@/content/faq";
 import { SITE_URL, SUPPORT_EMAIL } from "@/lib/constants";
 import { OG_BASE } from "@/lib/seo";
@@ -70,7 +71,8 @@ export default function FaqPage() {
             {FAQ_GROUPS.map((group) => (
               <section key={group.id} id={group.id} className="scroll-mt-20">
                 <h2 className={H2}>{group.h}</h2>
-                <div className="mt-5">
+                <div className="mt-5 space-y-6">
+                  {group.id === "price-and-pro" && <Plans />}
                   <FaqList items={group.items} />
                 </div>
               </section>
