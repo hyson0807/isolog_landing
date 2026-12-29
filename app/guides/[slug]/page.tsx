@@ -57,10 +57,9 @@ const TOOLS = {
 const LINK =
   "text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink";
 const H2 =
-  "max-w-[46rem] text-balance text-2xl font-medium leading-snug tracking-tight text-ink sm:text-[30px]";
-// Text keeps a readable line length; photos, tables and panels fill the column.
-const BODY = "max-w-[46rem] text-[17px] leading-[1.75] text-ink-2";
-const COLUMN_SIZES = "(min-width: 1024px) 66vw, 100vw";
+  "text-balance text-2xl font-medium leading-snug tracking-tight text-ink sm:text-[30px]";
+const BODY = "text-[17px] leading-[1.75] text-ink-2";
+const COLUMN_SIZES = "(min-width: 820px) 760px, 100vw";
 
 function BlockView({ block }: { block: Block }) {
   if (typeof block === "string")
@@ -235,10 +234,11 @@ export default async function GuidePage({ params }: Props) {
             )}
           </header>
 
-          <div className="wide grid gap-x-5 pt-12 lg:grid-cols-[1fr_2fr] lg:pt-24">
+          <div className="wide grid grid-cols-[minmax(0,760px)] justify-center gap-x-10 pt-12 lg:pt-24 xl:grid-cols-[1fr_minmax(0,760px)_1fr]">
+            {/* The text is centered; the contents sit in the left margin. */}
             <nav
               aria-label="On this page"
-              className="hidden self-start text-[15px] leading-snug text-ink-2 lg:sticky lg:top-24 lg:block lg:max-h-[calc(100vh-8rem)] lg:max-w-xs lg:overflow-y-auto"
+              className="hidden max-h-[calc(100vh-8rem)] max-w-60 self-start overflow-y-auto text-sm leading-snug text-ink-2 xl:sticky xl:top-24 xl:block"
             >
               <p className="font-medium text-ink">On this page</p>
               <ol className="mt-4 space-y-3">
