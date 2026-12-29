@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Guide } from "@/content/guides";
 
@@ -25,11 +26,24 @@ export default function KeepReading({
         <ul className="mt-4 border-b border-line">
           {guides.map((g) => (
             <li key={g.slug} className="border-t border-line">
-              <Link href={`/guides/${g.slug}`} className="group block py-5">
-                <span className="text-lg font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
-                  {g.h1}
+              <Link
+                href={`/guides/${g.slug}`}
+                className="group flex items-start gap-4 py-5 sm:gap-6"
+              >
+                <Image
+                  src={`/guides/${g.cover.photo}.jpg`}
+                  alt=""
+                  width={160}
+                  height={90}
+                  sizes="160px"
+                  className="aspect-video w-28 shrink-0 rounded-lg object-cover sm:w-40"
+                />
+                <span>
+                  <span className="block text-lg font-medium leading-snug text-ink transition-colors duration-150 group-hover:text-brand-ink">
+                    {g.h1}
+                  </span>
+                  <span className="mt-1 block text-ink-2">{g.summary}</span>
                 </span>
-                <span className="mt-1 block text-ink-2">{g.summary}</span>
               </Link>
             </li>
           ))}

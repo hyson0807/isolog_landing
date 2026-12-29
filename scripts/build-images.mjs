@@ -12,19 +12,25 @@ const widths = ["imageSizes", "deviceSizes"].flatMap((key) => {
   return list[1].split(",").map(Number);
 });
 
-const screens = (await readdir("public/app")).filter((f) => /\.(jpg|png)$/.test(f));
-const sources = ["logo.png", ...screens.map((f) => `app/${f}`)];
+const jpgs = async (dir) => (await readdir(dir)).filter((f) => /\.(jpg|png)$/.test(f));
+// [file, path under public/img without the extension, WebP quality].
+// Guide photos live in assets/, so the originals are not deployed.
+const sources = [
+  ["public/logo.png", "logo", 90],
+  // Screenshots carry small text that softens at lower quality
+  ...(await jpgs("public/app")).map((f) => [`public/app/${f}`, `app/${f}`, 90]),
+  ...(await jpgs("assets/guides")).map((f) => [`assets/guides/${f}`, `guides/${f}`, 76]),
+];
 
 await rm("public/img", { recursive: true, force: true });
 await Promise.all(
-  sources.flatMap((source) =>
+  sources.flatMap(([file, name, quality]) =>
     widths.map(async (width) => {
-      const out = `public/img/${source.replace(/\.\w+$/, "")}-${width}.webp`;
+      const out = `public/img/${name.replace(/\.\w+$/, "")}-${width}.webp`;
       await mkdir(dirname(out), { recursive: true });
-      await sharp(`public/${source}`)
+      await sharp(file)
         .resize({ width, withoutEnlargement: true })
-        // Screenshots carry small text that softens at lower quality
-        .webp({ quality: 90 })
+        .webp({ quality })
         .toFile(out);
     }),
   ),

@@ -118,7 +118,11 @@ export default function AboutPage() {
                   background reading, not medical advice.
                 </li>
                 <li>
-                  Many sections mention IsoLog, because we make it.
+                  Each guide ends with a part about IsoLog, because we make it.
+                </li>
+                <li>
+                  The photos in the guides are AI-generated illustrations. They
+                  do not show real patients or real products.
                 </li>
               </ul>
               <p className={P}>

@@ -33,7 +33,8 @@ your machine; use it only when the automatic build is broken.
 - `wrangler.jsonc`: domain, 404 page and trailing-slash handling
 - `public/_headers`, `public/_redirects`: response headers and redirects
 - `scripts/build-images.mjs` makes the resized WebP files that `next/image` asks for. It runs before
-  `dev` and `build`; a new image in `public/app` needs nothing else, but restart `npm run dev`.
+  `dev` and `build`; a new image in `public/app` (screenshots) or `assets/guides` (guide photos)
+  needs nothing else, but restart `npm run dev`.
 
 Settings on the `isolog.app` zone that affect search, all chosen on purpose:
 

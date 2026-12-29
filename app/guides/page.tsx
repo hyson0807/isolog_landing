@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import GuideGrid from "@/components/guides/GuideGrid";
+import type { CardInfo } from "@/components/guides/GuideCard";
 import { CATEGORIES, GUIDES } from "@/content/guides";
 import { SITE_URL } from "@/lib/constants";
 import { OG_BASE } from "@/lib/seo";
@@ -59,12 +60,39 @@ const STRUCTURED_DATA = {
 };
 
 // Hand-written pages that are not guides (see components/ArticlePage.tsx).
-const MORE = [
-  {
-    href: "/accutane-community",
-    h: "Where to find an Accutane community",
-    p: "Reddit, forums, support groups and the IsoLog community compared.",
-  },
+const TRACKER: CardInfo = {
+  href: "/accutane-tracker",
+  title: "The Accutane tracker guide: stay on course from day one",
+  summary:
+    "What to track, why the cumulative dose matters, and a personal account of six years on low-dose isotretinoin.",
+  tag: "Basics",
+  cover: { photo: "tracker-cover", text: "Your course,\nfrom day one" },
+};
+const COMMUNITY: CardInfo = {
+  href: "/accutane-community",
+  title: "Where to find an Accutane community",
+  summary: "Reddit, forums, support groups and the IsoLog community compared.",
+  tag: "Daily life",
+  cover: { photo: "community-cover", text: "You are not\ndoing this alone" },
+};
+
+/** Shown first, next to the tracker guide. */
+const FEATURED = ["accutane-cumulative-dose-calculator", "accutane-side-effects"];
+
+const toCard = (g: (typeof GUIDES)[number]): CardInfo => ({
+  href: `/guides/${g.slug}`,
+  title: g.h1,
+  summary: g.summary,
+  tag: g.category,
+  cover: { photo: g.cover.photo, text: g.cover.text },
+});
+const featured = [
+  TRACKER,
+  ...GUIDES.filter((g) => FEATURED.includes(g.slug)).map(toCard),
+];
+const cards = [
+  ...GUIDES.filter((g) => !FEATURED.includes(g.slug)).map(toCard),
+  COMMUNITY,
 ];
 
 export default function GuidesIndex() {
@@ -72,77 +100,19 @@ export default function GuidesIndex() {
     <>
       <Header />
       <main className="flex-1">
-        <section className="border-b border-line">
-          <div className="mx-auto max-w-6xl px-5 pb-12 pt-10 sm:px-8 lg:pb-16 lg:pt-14">
-            <h1 className="max-w-3xl text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
-              Guides for your isotretinoin course
-            </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-2">
-              Plain answers to the questions that come up on Accutane,
-              Roaccutane and other isotretinoin brands. Each guide lists the
-              health services and studies it draws on.
-            </p>
-          </div>
-        </section>
+        <div className="mx-auto max-w-6xl px-5 pb-16 pt-10 sm:px-8 lg:pb-24 lg:pt-14">
+          <h1 className="max-w-3xl text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
+            Guides for your isotretinoin course
+          </h1>
+          <p className="mb-8 mt-5 max-w-2xl text-lg leading-relaxed text-ink-2">
+            Plain answers to the questions that come up on Accutane, Roaccutane
+            and other isotretinoin brands. Each guide links to the health
+            services and studies it draws on.
+          </p>
 
-        <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8 lg:py-16">
-          <Link
-            href="/accutane-tracker"
-            className="group block rounded-3xl border border-line bg-white p-6 md:p-8"
-          >
-            <span className="text-sm text-ink-3">Start here</span>
-            <span className="mt-1 block text-2xl font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
-              The Accutane tracker guide: stay on course from day one
-            </span>
-            <span className="mt-2 block max-w-2xl leading-relaxed text-ink-2">
-              What to track, why the cumulative dose matters, and a personal
-              account of six years on low-dose isotretinoin.
-            </span>
-          </Link>
+          <GuideGrid categories={CATEGORIES} featured={featured} cards={cards} />
 
-          {CATEGORIES.map((category) => {
-            const guides = GUIDES.filter((g) => g.category === category);
-            if (guides.length === 0) return null;
-            return (
-              <section key={category} className="mt-12 lg:mt-16">
-                <h2 className="text-2xl font-medium tracking-tight text-ink sm:text-3xl">
-                  {category}
-                </h2>
-                <ul className="mt-4 grid gap-x-6 border-b border-line md:grid-cols-2">
-                  {guides.map((g) => (
-                    <li key={g.slug} className="border-t border-line">
-                      <Link href={`/guides/${g.slug}`} className="group block py-5">
-                        <span className="text-lg font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
-                          {g.h1}
-                        </span>
-                        <span className="mt-1 block text-ink-2">{g.summary}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            );
-          })}
-
-          <section className="mt-12 lg:mt-16">
-            <h2 className="text-2xl font-medium tracking-tight text-ink sm:text-3xl">
-              Community
-            </h2>
-            <ul className="mt-4 grid gap-x-6 border-b border-line md:grid-cols-2">
-              {MORE.map((m) => (
-                <li key={m.href} className="border-t border-line">
-                  <Link href={m.href} className="group block py-5">
-                    <span className="text-lg font-medium text-ink transition-colors duration-150 group-hover:text-brand-ink">
-                      {m.h}
-                    </span>
-                    <span className="mt-1 block text-ink-2">{m.p}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <p className="mt-12 max-w-2xl text-sm leading-relaxed text-ink-3">
+          <p className="mt-16 max-w-2xl text-sm leading-relaxed text-ink-3">
             These guides are general information, not medical advice. Always
             follow your own prescriber and the leaflet that comes with your
             medicine.

@@ -4,80 +4,121 @@ const guide: Guide = {
   slug: "ipledge-program",
   category: "Basics",
   published: "2026-12-24",
-  updated: "2026-12-26",
+  updated: "2026-12-29",
   title: "iPLEDGE Rules: What Changed in November 2026",
   h1: "iPLEDGE explained, and what changed in November 2026",
   description:
     "The iPLEDGE rules for isotretinoin (Accutane) changed on November 15, 2026. See what is new for home pregnancy tests, missed pickups and monthly steps.",
   summary: "Home pregnancy tests, missed pickups, and what stays the same.",
-  lede: "iPLEDGE is the safety program everyone in the United States must join to get isotretinoin. New rules took effect on November 15, 2026: home pregnancy tests during treatment are now a permanent option if your prescriber agrees, and a missed first pickup no longer means a 19-day wait.",
+  cover: {
+    photo: "ipledge-cover",
+    alt: "A pharmacist handing a plain white paper bag across a counter",
+    text: "iPLEDGE changed.\nHere is what is new",
+  },
+  takeaways: [
+    "Since November 15, 2026, home pregnancy tests are allowed during and after treatment if your prescriber agrees.",
+    "Missing your first 7-day pickup no longer means a 19-day wait.",
+    "Tests before you start still happen in a medical setting, and everyone still has to enroll.",
+  ],
+  intro: [
+    "If you started isotretinoin a year ago, you may remember a prescription that expired on day eight and a **19-day lockout** after it. That rule is gone. So are a few others, and many leaflets and websites still describe the old version. Here is how iPLEDGE works now, in the order you will meet it.",
+  ],
   sections: [
     {
       h: "What iPLEDGE is for",
-      p: [
-        "Isotretinoin can cause severe birth defects. The FDA requires iPLEDGE to keep the medicine away from pregnancy. Prescribers, pharmacies and patients all have to be enrolled before isotretinoin can be dispensed.",
-        "It is a US program. Other countries run their own pregnancy prevention rules for the same medicine, often sold there as [Roaccutane or another brand](/guides/accutane-vs-roaccutane).",
+      body: [
+        "Isotretinoin can cause severe birth defects. iPLEDGE is the program the FDA requires to **keep the medicine away from pregnancy**. Prescribers, pharmacies and patients all have to be enrolled before isotretinoin can be dispensed. That includes men and anyone who cannot become pregnant.",
+        "It is a US program. Other countries run their own rules for the same medicine, often sold there as [Roaccutane or another brand](/guides/accutane-vs-roaccutane).",
       ],
     },
     {
       h: "What changed on November 15, 2026",
-      table: {
-        caption: "iPLEDGE rules before and after November 15, 2026",
-        head: ["Topic", "Before", "Rule now"],
-        rows: [
-          [
-            "Pregnancy tests before treatment",
-            "In a medical setting.",
-            "No change. Still in a medical setting.",
-          ],
-          [
-            "Pregnancy tests during and after treatment",
-            "Home tests allowed only under a temporary FDA policy, from October 2023.",
-            "Home tests are part of the program, if your prescriber permits them.",
-          ],
-          [
-            "Missed first 7-day pickup (can become pregnant)",
-            "A 19-day wait before the repeat test.",
-            "Repeat the test right away. If you have not started isotretinoin, it must be done in a medical setting.",
-          ],
-          [
-            "Pickup window (cannot become pregnant)",
-            "30 days from the office visit.",
-            "Removed.",
-          ],
-          [
-            "Counseling record (cannot become pregnant)",
-            "Entered in the system every month.",
-            "Entered at enrollment only.",
-          ],
-        ],
-      },
-      p: [
-        "The FDA approved these changes on February 9, 2026. They were due in August and then moved to November. Enrolled patients keep their existing accounts and do not need to enroll again. Many leaflets and websites still describe the older rules, so check the date on anything you read.",
+      body: [
+        {
+          photo: "ipledge-home",
+          alt: "A sealed test pouch, a small timer and a folded leaflet on a bathroom counter",
+          caption: "Home tests are now a permanent option during and after treatment, if your prescriber permits them.",
+        },
+        {
+          table: {
+            caption: "iPLEDGE rules before and after November 15, 2026",
+            head: ["Topic", "Before", "Rule now"],
+            rows: [
+              [
+                "Pregnancy tests before treatment",
+                "In a medical setting.",
+                "No change. Still in a medical setting.",
+              ],
+              [
+                "Pregnancy tests during and after treatment",
+                "Home tests allowed only under a temporary FDA policy, from October 2023.",
+                "Home tests are part of the program, if your prescriber permits them.",
+              ],
+              [
+                "Missed first 7-day pickup (can become pregnant)",
+                "A 19-day wait before the repeat test.",
+                "Repeat the test right away. If you have not started isotretinoin, it must be done in a medical setting.",
+              ],
+              [
+                "Pickup window (cannot become pregnant)",
+                "30 days from the office visit.",
+                "Removed.",
+              ],
+              [
+                "Counseling record (cannot become pregnant)",
+                "Entered in the system every month.",
+                "Entered at enrollment only.",
+              ],
+            ],
+          },
+        },
+        "The [FDA approved these changes](src:fdaIpledgeApproval) on February 9, 2026. They were due in August and then moved to November. If you were already enrolled, you **keep your existing account** and do not need to enroll again.",
       ],
     },
     {
       h: "What has not changed",
-      ul: [
-        "Isotretinoin must never be taken during pregnancy.",
-        "Pregnancy testing continues every month for people who can become pregnant. Only the place it can happen has changed.",
-        "If you can become pregnant, you still collect each prescription within 7 days of your pregnancy test.",
-        "Do not donate blood during treatment or for [one month after your last dose](/guides/how-long-does-accutane-stay-in-your-system).",
+      body: [
+        {
+          ul: [
+            "Isotretinoin **must never be taken during pregnancy**.",
+            "Pregnancy testing continues every month for people who can become pregnant. Only the place it can happen has changed.",
+            "If you can become pregnant, you still collect each prescription **within 7 days** of your pregnancy test.",
+            "Do not donate blood during treatment or for [one month after your last dose](/guides/how-long-does-accutane-stay-in-your-system).",
+          ],
+        },
+      ],
+    },
+    {
+      h: "Making the 7 days work",
+      body: [
+        {
+          photo: "ipledge-week",
+          alt: "A hand placing a round orange sticker in a blank week planner",
+        },
+        "If you can become pregnant, each month is a small chain: test, prescriber, pharmacy. The clock starts **at the test**, so a pharmacy that has to order your capsules in can use up most of the window.",
+        {
+          ul: [
+            "**Call the pharmacy before you test** and ask whether your strength is in stock.",
+            "Book the test early in the week, so a weekend does not take two of your seven days.",
+            "Put the test and the last pickup day in your calendar together.",
+          ],
+        },
+        "If you miss the window anyway, contact your prescriber and **repeat the test right away**. There is no waiting period now.",
       ],
     },
     {
       h: "Logging in and getting help",
-      p: [
-        "Patients sign in at ipledgeprogram.com. The FDA lists the iPLEDGE contact center as 866-495-0654. IsoLog is a separate app and is not connected to iPLEDGE, so it cannot sign you in or complete a monthly step for you.",
-      ],
-    },
-    {
-      h: "Fitting it into your month",
-      p: [
-        "Refills, tests and appointments all run on a monthly rhythm, and a late one can leave a gap in your doses. Put the test and the pickup in your calendar together. IsoLog covers the other half: it reminds you on dose days and keeps the record you bring to the [monthly check-up or blood test](/guides/accutane-blood-tests).",
+      body: [
+        "Patients sign in at ipledgeprogram.com. For account problems, the [FDA lists](src:fdaIpledgeQa) the iPLEDGE contact center as **866-495-0654**. If a problem could cost you your 7 days, tell your prescriber's office the same day.",
       ],
     },
   ],
+  next: "accutane-blood-tests",
+  app: {
+    h: "iPLEDGE covers the pickup. This covers the days",
+    text: "IsoLog is a separate app and is **not connected to iPLEDGE**, so it cannot sign you in or complete a monthly step. It does the other half: reminders on your dose days, and a record to bring to the [monthly check-up](/guides/accutane-blood-tests).",
+    screen: "home",
+  },
   faqs: [
     {
       q: "Can I take my iPLEDGE pregnancy test at home?",

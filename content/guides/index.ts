@@ -17,7 +17,7 @@ import howToTrackAccutaneSideEffects from "./how-to-track-accutane-side-effects"
 import lowDoseAccutane from "./low-dose-accutane";
 
 export { CATEGORIES } from "./types";
-export type { Category, Guide } from "./types";
+export type { Block, Category, Guide } from "./types";
 export { SOURCES } from "./sources";
 
 // Every published guide. To publish a new one: add the file, import it above

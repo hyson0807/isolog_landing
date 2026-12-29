@@ -14,7 +14,7 @@
 
 # This file has no extension, so its type has to be spelled out
 /guides/:slug/opengraph-image
-  Content-Type: image/png
+  Content-Type: image/jpeg
 
 # llms.txt may contain non-ASCII text
 /llms.txt

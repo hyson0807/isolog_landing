@@ -71,7 +71,7 @@ for (const [path, { status, text: html }] of pages) {
       err(path, "JSON-LD does not parse");
     }
   }
-  if (/\]\(\//.test(html.replace(/<script.*?<\/script>/gs, ""))) err(path, "raw [label](/path) in text");
+  if (/\]\((\/|src:)|\*\*/.test(html.replace(/<script.*?<\/script>/gs, ""))) err(path, "raw link or bold markup in text");
   for (const [tag] of html.matchAll(/<img [^>]*>/g)) if (!/ alt=/.test(tag)) err(path, "img without alt");
 
   // Only links in <main> count as inlinks; header and footer link everywhere.

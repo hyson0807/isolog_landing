@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 // visible date and the Article schema. Guides carry their own `updated`.
 export const PAGE_UPDATED = {
   home: "2026-12-26",
-  about: "2026-12-24",
+  about: "2026-12-29",
   tracker: "2026-12-26",
   community: "2026-12-26",
   legal: "2026-12-12",
