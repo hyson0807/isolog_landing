@@ -30,6 +30,23 @@ export const SOURCES = {
     label: "MedlinePlus (US National Library of Medicine): Isotretinoin",
     url: "https://medlineplus.gov/druginfo/meds/a681043.html",
   },
+  label: {
+    label: "FDA-approved isotretinoin label (DailyMed, US National Library of Medicine)",
+    url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0114567b-3bac-490d-b9eb-03a6c5d90935",
+  },
+  flareStudy: {
+    label:
+      "Predictive factors for acne flare during isotretinoin treatment (European Journal of Dermatology 2008, via PubMed)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/18573721/",
+  },
+  bad: {
+    label: "British Association of Dermatologists: Isotretinoin patient leaflet",
+    url: "https://www.bad.org.uk/pils/isotretinoin/",
+  },
+  mhraReview: {
+    label: "UK government: Outcome of the expert review of the safety of isotretinoin (2023)",
+    url: "https://www.gov.uk/government/news/outcome-of-the-expert-review-of-the-safety-of-isotretinoin",
+  },
   aad: {
     label: "American Academy of Dermatology: Isotretinoin overview",
     url: "https://www.aad.org/public/diseases/acne/derm-treat/isotretinoin",

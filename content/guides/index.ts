@@ -3,6 +3,8 @@ import accutaneCumulativeDoseCalculator from "./accutane-cumulative-dose-calcula
 import accutaneDryLips from "./accutane-dry-lips";
 import accutaneAndAlcohol from "./accutane-and-alcohol";
 import missedAccutaneDose from "./missed-accutane-dose";
+import accutaneSideEffects from "./accutane-side-effects";
+import accutaneLongTermSideEffects from "./accutane-long-term-side-effects";
 import accutanePurge from "./accutane-purge";
 import accutaneVsRoaccutane from "./accutane-vs-roaccutane";
 import howLongDoesAccutaneTakeToWork from "./how-long-does-accutane-take-to-work";
@@ -28,7 +30,9 @@ export const GUIDES: Guide[] = [
   accutaneDryLips,
   accutaneAndAlcohol,
   missedAccutaneDose,
+  accutaneSideEffects,
   accutanePurge,
+  accutaneLongTermSideEffects,
   accutaneVsRoaccutane,
   howLongDoesAccutaneTakeToWork,
   isotretinoinForOilySkin,

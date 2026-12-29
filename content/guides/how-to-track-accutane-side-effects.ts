@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-to-track-accutane-side-effects",
   category: "Side effects",
   published: "2026-12-24",
-  updated: "2026-12-24",
+  updated: "2026-12-29",
   title: "How to Track Accutane Side Effects",
   h1: "How to track Accutane side effects for your dermatologist",
   description:
@@ -40,7 +40,7 @@ const guide: Guide = {
         ],
       },
       p: [
-        "[Dry lips and skin](/guides/accutane-dry-lips) are the most common entries. An [early flare of acne](/guides/accutane-purge) is common too, and a weekly note shows when it turns.",
+        "[Dry lips and skin](/guides/accutane-dry-lips) are the most common entries. If you are one of those who get an [early flare of acne](/guides/accutane-purge), a weekly note shows when it turns. For how common each one is, see [Accutane side effects](/guides/accutane-side-effects).",
       ],
     },
     {

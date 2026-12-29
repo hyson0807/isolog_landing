@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-long-does-accutane-stay-in-your-system",
   category: "Basics",
   published: "2026-12-23",
-  updated: "2026-12-26",
+  updated: "2026-12-29",
   title: "How Long Does Accutane Stay in Your System?",
   h1: "How long does Accutane stay in your system?",
   description:
@@ -28,9 +28,16 @@ const guide: Guide = {
       ],
     },
     {
+      h: "Getting pregnant after Accutane",
+      p: [
+        "Wait at least one month after your last dose, and keep using contraception until then. The British Association of Dermatologists says that after that month, pregnancy carries no additional risk to the baby, and that there is no evidence isotretinoin affects fertility.",
+        "If you think you may be pregnant during treatment or in the month after it, stop taking isotretinoin and contact your prescriber straight away.",
+      ],
+    },
+    {
       h: "What about side effects?",
       p: [
-        "[Dryness](/guides/accutane-dry-lips) generally eases in the weeks after the course ends. MedlinePlus notes that some effects, such as dry eyes or changes in night vision, can continue after treatment stops. Tell your prescriber about anything that lingers.",
+        "[Dryness](/guides/accutane-dry-lips) generally eases in the weeks after the course ends. MedlinePlus notes that some effects, such as dry eyes or changes in night vision, can continue after treatment stops. Here is [what can last](/guides/accutane-long-term-side-effects). Tell your prescriber about anything that lingers.",
         "Your skin can also keep improving after the last capsule, which is one reason dermatologists wait before deciding on a second course.",
       ],
     },
@@ -44,7 +51,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "How long after Accutane can I get pregnant?",
-      a: "Official guidance is to continue contraception for at least 1 month after your last dose. Confirm the timing with your prescriber.",
+      a: "At least 1 month after your last dose, with contraception until then. The British Association of Dermatologists says pregnancy after that month carries no additional risk to the baby. Confirm the timing with your prescriber.",
     },
     {
       q: "How long after Accutane can I donate blood?",
@@ -55,7 +62,7 @@ const guide: Guide = {
       a: "MedlinePlus advises waiting 6 months after treatment for waxing, laser skin treatments and dermabrasion.",
     },
   ],
-  sources: ["medline", "nhs", "aadFaq", "fdaIpledge"],
+  sources: ["medline", "nhs", "aadFaq", "fdaIpledge", "bad"],
 };
 
 export default guide;

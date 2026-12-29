@@ -4,18 +4,47 @@ const guide: Guide = {
   slug: "accutane-purge",
   category: "Side effects",
   published: "2026-12-23",
-  updated: "2026-12-26",
-  title: "The Accutane Purge: Why Acne Can Flare First",
-  h1: "The Accutane purge: why acne can flare first",
+  updated: "2026-12-29",
+  title: "Accutane Purge: How Long It Lasts, Who Gets It",
+  h1: "Accutane purge: how long it lasts and who gets it",
   description:
-    "Acne often gets worse in the first weeks of isotretinoin (Accutane). Why the purge happens, what official sources say, and when to call your dermatologist.",
-  summary: "Why acne can get worse at the start, and when to call your doctor.",
-  lede: "Breaking out more in the first weeks of isotretinoin is common enough that the official US patient information mentions it: acne may get worse at the beginning of treatment, and that does not mean the medication is not working.",
+    "The Accutane purge is not a normal stage everyone goes through. In one study about 1 in 3 people flared. How long it lasts and what lowers the odds.",
+  summary: "Most people do not get one. How long it lasts and what helps.",
+  lede: "A purge is an early flare of acne on isotretinoin, and it is not something you have to go through. In a study of 244 patients, about one in three had one and most of those were mild. When it happens, acne may be worse for 1 to 2 months before it clears.",
   sections: [
     {
-      h: "What to expect",
+      h: "Does everyone purge on Accutane?",
       p: [
-        "People call it the purge. Clinicians call it an initial flare. It shows up early in the course and settles as treatment continues. MedlinePlus notes that it may take [several weeks or longer](/guides/how-long-does-accutane-take-to-work) to feel the full benefit, and that acne can keep improving even after the course ends.",
+        "No. The American Academy of Dermatology (AAD) says acne getting worse at the start does not happen often. A 2008 study counted it: 32% of patients flared, and severe flares were rare.",
+      ],
+      table: {
+        caption: "Flares in 244 people starting isotretinoin (European Journal of Dermatology, 2008)",
+        head: ["What happened", "Share of patients"],
+        rows: [
+          ["No flare recorded", "68%"],
+          ["Mild flare", "18%"],
+          ["Moderate flare", "10%"],
+          ["Severe flare", "4.5%"],
+        ],
+      },
+    },
+    {
+      h: "Is purging a sign that it is working?",
+      p: [
+        "It is not a sign either way. MedlinePlus says acne may get worse at the beginning and that this does not mean the medicine has failed. Not flaring does not mean it has failed either, since most people do not. [Full results take longer](/guides/how-long-does-accutane-take-to-work) for everyone.",
+      ],
+    },
+    {
+      h: "How long the purge lasts",
+      p: [
+        "The AAD puts it at 1 to 2 months before acne begins to clear. The British Association of Dermatologists describes a few days or weeks. Tell your dermatologist about any flare, and do not wait out two months if it is getting worse.",
+      ],
+    },
+    {
+      h: "Can you avoid it?",
+      p: [
+        "You cannot rule it out, but the starting dose matters. DermNet lists flares as a particular risk when the starting dose is above 0.5 mg per kilogram a day. In the 2008 study, severe flares were more likely in men and in people who began with severe acne, many blackheads and whiteheads, or nodules on the trunk.",
+        "If that sounds like you, ask before you start whether a lower first dose makes sense. Do not lower it yourself.",
       ],
     },
     {
@@ -29,7 +58,7 @@ const guide: Guide = {
     {
       h: "When to contact your dermatologist",
       p: [
-        "Get in touch if the flare is severe, painful or scarring. For a strong early flare, dermatologists can adjust the dose, and expert guidance recommends doing exactly that. It is their call to make, so tell them early.",
+        "Get in touch early if the flare is severe, painful or scarring. Severe flares can leave permanent scars, and your dermatologist can change the dose or add treatment.",
       ],
     },
     {
@@ -42,18 +71,22 @@ const guide: Guide = {
   faqs: [
     {
       q: "How long does the Accutane purge last?",
-      a: "It varies. It appears in the early weeks and settles as treatment continues. If it is severe or not easing, contact your dermatologist.",
+      a: "The American Academy of Dermatology says acne may worsen for 1 to 2 months before it begins to clear. If it is severe or keeps getting worse, contact your dermatologist early.",
     },
     {
       q: "Does everyone purge on Accutane?",
-      a: "No. Some people flare at the start and many do not.",
+      a: "No. In a study of 244 patients, 32% had a flare: 18% mild, 10% moderate and 4.5% severe. Most people did not have one.",
     },
     {
-      q: "Does purging mean Accutane is not working?",
-      a: "No. MedlinePlus says acne may get worse at the beginning of treatment and that this does not mean the medication is not working.",
+      q: "Is it bad if I do not purge on Accutane?",
+      a: "No. Most people do not flare, and there is no need to flare for isotretinoin to work.",
+    },
+    {
+      q: "How can I avoid the Accutane purge?",
+      a: "There is no sure way. Flares are a particular risk when the starting dose is above 0.5 mg/kg a day, so ask your dermatologist about your first dose. Do not change it yourself.",
     },
   ],
-  sources: ["medline", "consensus", "aad"],
+  sources: ["flareStudy", "aadSkin", "bad", "dermnet", "medline", "consensus"],
 };
 
 export default guide;

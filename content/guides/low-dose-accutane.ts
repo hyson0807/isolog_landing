@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "low-dose-accutane",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-24",
+  updated: "2026-12-29",
   title: "Low-Dose Accutane: How It Works",
   h1: "Low-dose Accutane: how it works and how to track it",
   description:
@@ -21,7 +21,7 @@ const guide: Guide = {
     {
       h: "What the evidence says",
       ul: [
-        "Side effects such as [dryness](/guides/accutane-dry-lips) are generally milder at lower doses.",
+        "Side effects such as [dryness](/guides/accutane-dry-lips) are generally milder at lower doses. For what is known about staying on it for years, see [long-term use](/guides/accutane-long-term-side-effects).",
         "Expert consensus recommends conventional dosing for severe nodular acne, and allows that low dose can be considered for milder, papulopustular acne.",
         "Reviews link low [cumulative totals](/guides/accutane-cumulative-dose-calculator) with a higher chance of relapse, so a low daily dose usually means a longer course to reach a meaningful total.",
       ],

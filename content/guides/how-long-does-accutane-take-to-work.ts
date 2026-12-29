@@ -4,7 +4,7 @@ const guide: Guide = {
   slug: "how-long-does-accutane-take-to-work",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-24",
+  updated: "2026-12-29",
   title: "How Long Does Accutane Take to Work?",
   h1: "How long does Accutane take to work?",
   description:
@@ -21,7 +21,7 @@ const guide: Guide = {
     {
       h: "When you see a difference",
       ul: [
-        "First weeks: dryness starts, and [acne may flare](/guides/accutane-purge) before it improves.",
+        "First weeks: dryness starts. Some people get a [flare of acne](/guides/accutane-purge) before it improves, but most do not.",
         "After several weeks: MedlinePlus notes it may take several weeks or longer to feel the full benefit.",
         "After the course: skin can keep improving even after you finish.",
       ],
