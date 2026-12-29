@@ -395,6 +395,7 @@
     }
   }
   .chat {
+    position: relative;
     display: flex;
     flex-direction: column;
     gap: 14px;
@@ -851,6 +852,58 @@
       i {
         width: 40px;
         height: 40px;
+      }
+    }
+    .iso.pin {
+      height: calc(160vh * var(--pace) + 100vh);
+
+      .inner {
+        grid-template-rows: auto minmax(0, 1fr);
+        align-content: stretch;
+        align-items: stretch;
+        gap: 20px;
+        padding-top: 72px;
+        padding-bottom: 28px;
+      }
+      .about {
+        display: grid;
+        grid-template-columns: 60px 1fr;
+        column-gap: 12px;
+        align-items: center;
+      }
+      .who {
+        width: 60px;
+        margin: 0;
+      }
+      h2 {
+        margin: 0;
+        font-size: 1.7rem;
+      }
+      .lead,
+      .fine {
+        grid-column: 1 / -1;
+        margin-top: 12px;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      .fine {
+        margin-top: 8px;
+        font-size: 12px;
+      }
+      .chatbox {
+        min-height: 0;
+        overflow: clip;
+        mask-image: linear-gradient(transparent, #000 20px);
+      }
+      .chat {
+        gap: 10px;
+        padding-top: 18px;
+        font-size: 15px;
+        transition: transform 0.6s;
+      }
+      .me,
+      .ai {
+        padding: 11px 15px;
       }
     }
     .iso {

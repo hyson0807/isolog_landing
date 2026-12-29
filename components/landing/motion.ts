@@ -87,7 +87,9 @@ export function startLanding(root: HTMLElement): () => void {
   const plan = el("plan");
   const steps = [...root.querySelectorAll<HTMLElement>("[data-m-step]")];
   const stops = [...stopsList.children];
-  const chat = [...el("chat").children];
+  const chatBox = el("chatBox");
+  const chatList = el("chat");
+  const chat = [...chatList.children] as HTMLElement[];
   const nightItems: [HTMLElement, number][] = [
     [el("note"), 0.57],
     [week, 0.85],
@@ -215,11 +217,19 @@ export function startLanding(root: HTMLElement): () => void {
     crop(liftGoal, phoneW, [0.047, 0.702, 0.906, 0.16], stacked ? 1.12 : 1.26, phoneH * 0.665);
   };
 
-  // The conversation is pinned only where all of it fits on the screen.
+  // Side by side, the conversation is pinned only where all of it fits. Stacked,
+  // it always is: older messages move up to make room for the next one.
+  let chatShift: number[] = [];
   const layoutIso = () => {
-    iso.classList.remove("pin");
-    pinned = !still && !stacked && isoInner.offsetHeight < H * 0.86;
+    if (stacked) {
+      pinned = !still && H >= 520;
+    } else {
+      iso.classList.remove("pin");
+      pinned = !still && isoInner.offsetHeight < H * 0.86;
+    }
     iso.classList.toggle("pin", pinned);
+    const room = stacked && pinned ? chatBox.clientHeight : Infinity;
+    chatShift = chat.map((node) => Math.max(0, node.offsetTop + node.offsetHeight - room));
   };
 
   const layoutLast = () => {
@@ -260,9 +270,9 @@ export function startLanding(root: HTMLElement): () => void {
     // Phones fire resize when the address bar moves; nothing to redo then.
     if (!same) {
       layoutCourse();
-      layoutIso();
       cutFrames();
     }
+    layoutIso(); // also when the font arrives, which changes the line breaks
     layoutLast();
     measure();
   };
@@ -453,13 +463,16 @@ export function startLanding(root: HTMLElement): () => void {
   const playIso = (pos: number) => {
     const r = iso.getBoundingClientRect();
     if (r.top > H * 1.2 || r.bottom < -H) return;
-    const t = (pos - at.iso) / H;
+    const t = (pos - at.iso) / H / (stacked ? STACKED_PACE : 1);
+    let last = 0;
     chat.forEach((node, i) => {
       const show = pinned
         ? t > -0.12 + i * 0.36
         : node.getBoundingClientRect().top < H * 0.8 || node.classList.contains("said");
       node.classList.toggle("said", show);
+      if (show) last = i;
     });
+    shift(chatList, -(chatShift[last] ?? 0));
   };
 
   const playGallery = () => {
