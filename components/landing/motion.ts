@@ -37,6 +37,10 @@ const PAD = 1.14;
 
 /** Below this width the layout is stacked. Same breakpoint as landing.css. */
 const STACKED = "(max-width: 1100px)";
+/** Touch flings go far and cannot be slowed down, so on the stacked layout the
+ *  pinned scenes take this much more scrolling. Same number as --pace in
+ *  landing.css. */
+const STACKED_PACE = 1.5;
 /** Share of the wheel distance that is used, and how softly it settles (ms). */
 const WHEEL = 0.7;
 const WHEEL_EASE = 110;
@@ -478,6 +482,7 @@ export function startLanding(root: HTMLElement): () => void {
   let pos: number | null = null;
   let tone = "";
   const frame = (now: number) => {
+    const pace = stacked ? STACKED_PACE : 1;
     raf = requestAnimationFrame(frame);
     const dt = Math.min(64, now - prev);
     prev = now;
@@ -495,7 +500,8 @@ export function startLanding(root: HTMLElement): () => void {
     if (real < at.course + at.courseH && real + H > at.course) {
       if (!shown && frames.length) shown = now;
       const intro = still ? 1 : shown ? clamp((now - shown - 100) / 1500) : 0;
-      playCourse(now, (pos - at.course) / H, intro);
+      const s = (pos - at.course) / H;
+      playCourse(now, s > 0 ? s / pace : s, intro);
     }
     const n = (pos - at.night) / H;
     const night01 = ramp(n, -0.75, -0.15) * (1 - ramp((pos - at.gallery) / H, -0.55, -0.1));
@@ -507,7 +513,7 @@ export function startLanding(root: HTMLElement): () => void {
       if (tone) html.dataset.tone = tone;
       else delete html.dataset.tone;
     }
-    if (n > -1 && n < 3.5) playNight(n);
+    if (n > -1 && n < 3.5 * pace) playNight(n > 0 ? n / pace : n);
     playIso(pos);
     playGallery();
     drawLast(now, dt);

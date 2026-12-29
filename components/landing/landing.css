@@ -6,6 +6,8 @@
   --side: max(32px, calc(50% - 544px));
   --line: rgb(22 27 46 / 0.1);
   --night: #121626;
+  /* How much scrolling the pinned scenes take, see STACKED_PACE in motion.ts */
+  --pace: 1;
   /* Phone width and its top edge while pinned. Pure CSS, so nothing jumps when
      the script starts. */
   --pw: min(330px, calc((100svh - 130px) / 2.2));
@@ -62,7 +64,7 @@
   .course {
     position: relative;
     z-index: 1;
-    height: 720vh;
+    height: calc(620vh * var(--pace) + 100vh);
     margin-top: calc(clamp(56px, 10vh, 100px) - var(--pt));
   }
   .stage {
@@ -219,7 +221,7 @@
   .night {
     position: relative;
     z-index: 1;
-    height: 350vh;
+    height: calc(250vh * var(--pace) + 100vh);
   }
   .nstage {
     position: sticky;
@@ -808,6 +810,7 @@
 
   /* ---- Stacked layout ---- */
   @media (max-width: 1100px) {
+    --pace: 1.5;
     --pw: min(236px, 60vw);
     --pt: 340px;
 
@@ -897,7 +900,7 @@
       margin-top: 36px;
 
       li {
-        flex-basis: min(400px, 78vw);
+        flex-basis: 31vw;
       }
     }
   }
@@ -933,6 +936,24 @@
     }
     .arrows {
       display: none;
+    }
+    /* Two cards and the edge of a third */
+    .rail {
+      gap: 12px;
+
+      li {
+        flex-basis: 41vw;
+      }
+      b {
+        margin-top: 12px;
+        font-size: 16px;
+      }
+      li:not(.all) span {
+        display: none;
+      }
+      .all a {
+        padding: 16px;
+      }
     }
     .finale {
       min-height: 700px;

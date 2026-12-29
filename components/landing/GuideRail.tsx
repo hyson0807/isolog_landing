@@ -67,7 +67,7 @@ export default function GuideRail({ guides, total }: { guides: GuideCardInfo[]; 
                 alt=""
                 width={1536}
                 height={864}
-                sizes="(min-width: 1101px) 45vw, 150vw"
+                sizes="(min-width: 1101px) 45vw, (min-width: 641px) 60vw, 80vw"
               />
               <b>{g.title}</b>
               <span>{g.summary}</span>
