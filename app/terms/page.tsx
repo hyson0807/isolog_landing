@@ -132,12 +132,13 @@ export default function TermsPage() {
 
       <h2>6. Accounts &amp; Sync</h2>
       <p>
-        You can create an account by signing in with Google or Apple. Account
-        sign-in and cross-device sync are exclusive to IsoLog Pro subscribers.
-        While signed in, your records are backed up to servers managed by
-        IsoLog and can be restored on other devices. You can delete your
-        account at any time in <strong>Settings &gt; Account</strong> inside
-        the App, which permanently deletes all data stored on our servers.
+        You can create an account by signing in with Google or Apple. An account
+        is free and optional. Backup and cross-device sync require IsoLog Pro:
+        while you have Pro and are signed in, your records are backed up to
+        servers managed by IsoLog and can be restored on other devices. You can
+        delete your account at any time in{" "}
+        <strong>Settings &gt; Account</strong> inside the App, which permanently
+        deletes all data stored on our servers.
       </p>
 
       <h2>7. Nicknames &amp; Leaderboards</h2>

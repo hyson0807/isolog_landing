@@ -8,7 +8,7 @@ export const PAGE_UPDATED = {
   faq: "2026-12-29",
   tracker: "2026-12-26",
   community: "2026-12-26",
-  legal: "2026-12-12",
+  legal: "2026-12-30",
 } as const;
 
 // Next merges `metadata` shallowly: a page that sets `openGraph` REPLACES the
