@@ -8,12 +8,9 @@ import FloatingDownload from "./FloatingDownload";
 import MobileNav from "./MobileNav";
 
 const NAV = [
-  { href: "/#tracking", label: "Tracking" },
-  { href: "/#community", label: "Community" },
-  { href: "/#iso", label: "Iso" },
-  { href: "/#pricing", label: "Pricing" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/guides/accutane-cumulative-dose-calculator", label: "Calculator" },
   { href: "/guides", label: "Guides" },
+  { href: "/#faq", label: "FAQ" },
 ];
 
 // The header slides away while you scroll down and comes back as soon as you
@@ -95,7 +92,7 @@ export default function Header() {
           </Link>
           <nav
             aria-label="Main"
-            className="hidden items-center gap-6 text-[15px] text-ink-2 md:flex lg:gap-8"
+            className="ml-auto hidden items-center gap-8 pr-2 text-[15px] text-ink-2 md:flex"
           >
             {NAV.map((item) => (
               <Link
