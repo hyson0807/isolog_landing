@@ -2,10 +2,9 @@
 /*
   Strict-Transport-Security: max-age=63072000
 
-# File names carry a content hash
-/_next/static/*
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
+# /_next/static has no long cache on purpose. These rules also apply to 404s,
+# and while a deploy spreads, a new page can ask for a file that is not there
+# yet. With a one-year cache that visitor keeps the 404 and a broken page.
 
 # Made by scripts/build-images.mjs, no hash in the name
 /img/*

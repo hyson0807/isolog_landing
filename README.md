@@ -33,6 +33,9 @@ your machine; use it only when the automatic build is broken.
   not available.
 - `wrangler.jsonc`: domain, 404 page and trailing-slash handling
 - `public/_headers`, `public/_redirects`: response headers and redirects
+- Every build gets a deployment id (the commit): `next.config.ts` adds it to script URLs and
+  `scripts/stamp-deployment.mjs` to the response headers. Do not give `/_next/static` a long cache:
+  header rules also apply to 404s, and a 404 saved while a deploy spreads would break the page for good
 - `scripts/build-images.mjs` makes the resized WebP files that `next/image` asks for. It runs before
   `dev` and `build`; a new image in `public/app` (screenshots) or `assets/guides` (guide photos)
   needs nothing else, but restart `npm run dev`.

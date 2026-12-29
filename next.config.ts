@@ -1,9 +1,17 @@
+import { execSync } from "node:child_process";
 import type { NextConfig } from "next";
+
+// Set by Cloudflare Workers Builds; read from git everywhere else.
+const commit =
+  process.env.WORKERS_CI_COMMIT_SHA ?? execSync("git rev-parse HEAD").toString().trim();
 
 const nextConfig: NextConfig = {
   // Every page is static: `next build` writes plain files to out/, and
   // Cloudflare serves them without running any server code.
   output: "export",
+  // Adds ?dpl=<commit> to script and style URLs, so every deploy is fetched
+  // fresh and a bad response saved during the last one is never reused.
+  deploymentId: commit.slice(0, 12),
   images: {
     // Resized copies are made at build time by scripts/build-images.mjs,
     // which reads the widths below from this file.

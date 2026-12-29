@@ -11,6 +11,7 @@
     "images": "node scripts/build-images.mjs",
     "predev": "npm run images",
     "prebuild": "npm run images",
+    "postbuild": "node scripts/stamp-deployment.mjs",
     "preview": "wrangler dev --port 3000",
     "deploy": "npm run build && wrangler deploy"
   },
