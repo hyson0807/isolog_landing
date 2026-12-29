@@ -54,11 +54,24 @@ export default function AccutaneCommunityPage() {
   return (
     <ArticlePage
       info={INFO}
+      summary="Reddit, forums, support groups and the IsoLog community compared."
+      cover={{
+        photo: "community-cover",
+        alt: "Four friends sitting on a wall, looking at a city at sunset",
+        text: "You are not\ndoing this alone",
+      }}
       lede="The best-known Accutane community is r/Accutane on Reddit. Acne.org has older forums full of personal logs, Drugs.com has a small support group, and IsoLog has a community inside its tracker app. Which one suits you depends on whether you want answers, company or a diary to follow."
       next={["how-to-track-accutane-side-effects", "accutane-purge", "accutane-dry-lips"]}
-      cta={{
+      toc={[
+        { id: "compare", label: "Forums and support groups compared" },
+        { id: "isolog", label: "What the IsoLog community is like" },
+        { id: "stories", label: "Reading other people's stories" },
+        { id: "doctor", label: "When to call your doctor" },
+      ]}
+      app={{
         h: "Read the IsoLog community",
-        p: "Download the app and open the Community tab. You can read everything without an account, and post as a guest when you have something to say.",
+        screen: "community",
+        text: "Download the app and open the Community tab. You can read everything without an account, and post as a guest when you have something to say.",
       }}
     >
       <ArticleSection id="compare" h="Accutane forums and support groups compared">
@@ -108,7 +121,7 @@ export default function AccutaneCommunityPage() {
         </p>
       </ArticleSection>
 
-      <ArticleSection h="How to read other people's Accutane stories">
+      <ArticleSection id="stories" h="How to read other people's Accutane stories">
         <ul className={UL}>
           <li>
             People post more when things go badly. A quiet, ordinary course
@@ -132,7 +145,7 @@ export default function AccutaneCommunityPage() {
         </ul>
       </ArticleSection>
 
-      <ArticleSection h="When to call your doctor instead">
+      <ArticleSection id="doctor" h="When to call your doctor instead">
         <p className={P}>
           A community is good for lip balm tips and for company. It is the
           wrong place for headaches, blurred vision, stomach pain or a
