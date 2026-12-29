@@ -792,20 +792,6 @@
       font-size: 17px;
       color: var(--color-ink-2);
     }
-    p a {
-      text-decoration: underline;
-      text-decoration-color: rgb(22 27 46 / 0.3);
-      text-underline-offset: 4px;
-      transition: text-decoration-color 0.15s;
-    }
-    p a:hover {
-      text-decoration-color: currentColor;
-    }
-    .more {
-      margin-top: 28px;
-      font-size: 15px;
-      line-height: 1.9;
-    }
   }
 
   /* ---- Stacked layout ---- */
@@ -960,10 +946,6 @@
     }
     .cta {
       padding-top: clamp(36px, 7vh, 72px);
-
-      .more {
-        margin-top: 18px;
-      }
     }
   }
 }
