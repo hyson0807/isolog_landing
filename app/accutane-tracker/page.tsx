@@ -82,6 +82,7 @@ const NEXT_GUIDES = [
   "ipledge-program",
   "accutane-blood-tests",
   "low-dose-accutane",
+  "accutane-dry-lips",
 ]
   .map(getGuide)
   .filter((g) => g !== undefined);
@@ -360,7 +361,7 @@ export default function AccutaneTrackerPage() {
           </div>
         </section>
 
-        <KeepReading guides={NEXT_GUIDES} title="Go deeper" plain />
+        <KeepReading guides={NEXT_GUIDES} title="Go deeper" />
 
         {/* Product tie-in + CTA */}
         <section className="mx-auto max-w-3xl px-5 sm:px-8 py-16 text-center lg:py-20">

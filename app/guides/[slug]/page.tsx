@@ -57,9 +57,10 @@ const TOOLS = {
 const LINK =
   "text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink";
 const H2 =
-  "text-balance text-2xl font-semibold leading-snug tracking-tight text-ink sm:text-[28px]";
-const BODY = "text-[17px] leading-[1.75] text-ink-2";
-const ARTICLE_SIZES = "(min-width: 768px) 704px, 100vw";
+  "max-w-[46rem] text-balance text-2xl font-medium leading-snug tracking-tight text-ink sm:text-[30px]";
+// Text keeps a readable line length; photos, tables and panels fill the column.
+const BODY = "max-w-[46rem] text-[17px] leading-[1.75] text-ink-2";
+const COLUMN_SIZES = "(min-width: 1024px) 66vw, 100vw";
 
 function BlockView({ block }: { block: Block }) {
   if (typeof block === "string")
@@ -85,12 +86,12 @@ function BlockView({ block }: { block: Block }) {
   if ("table" in block) return <DataTable {...block.table} />;
   return (
     <figure className="mt-6">
-      <div className="relative aspect-video overflow-hidden rounded-xl bg-ink/5">
+      <div className="relative aspect-video overflow-hidden rounded-2xl bg-ink/5">
         <Image
           src={`/guides/${block.photo}.jpg`}
           alt={block.alt}
           fill
-          sizes={ARTICLE_SIZES}
+          sizes={COLUMN_SIZES}
           className="object-cover"
         />
       </div>
@@ -197,8 +198,7 @@ export default async function GuidePage({ params }: Props) {
       <Header />
       <main className="flex-1">
         <article>
-          {/* A guide with a tool opens on the tool; its cover follows below. */}
-          <header className="mx-auto max-w-3xl px-5 pt-6 sm:px-8 lg:pt-12">
+          <header className="wide pt-8 lg:pt-16">
             <nav aria-label="Breadcrumb" className="text-sm text-ink-3">
               <Link href="/" className="transition-colors duration-150 hover:text-ink">
                 Home
@@ -214,117 +214,143 @@ export default async function GuidePage({ params }: Props) {
               </span>
               <span className="text-ink-2">{guide.category}</span>
             </nav>
-            <h1
-              className={`mt-4 text-balance font-semibold leading-[1.15] tracking-[-0.02em] text-ink sm:text-[42px] ${
-                Tool ? "text-[32px]" : "text-[34px]"
-              }`}
-            >
-              {guide.h1}
-            </h1>
+            <h1 className="page-title mt-4 max-w-[22em] text-ink">{guide.h1}</h1>
+            {/* A guide with a tool opens on the tool; its cover follows below. */}
             {Tool ? (
-              <div className="mt-5 lg:mt-7">
+              <div className="mt-5 lg:mt-10">
                 <Tool />
               </div>
             ) : (
               <>
-                <p className="mt-4 text-lg leading-relaxed text-ink-2">{guide.summary}</p>
-                {byline}
+                <p className="mt-4 text-[17px] leading-relaxed text-ink-2">{guide.summary}</p>
+                <GuideCover
+                  photo={guide.cover.photo}
+                  alt={guide.cover.alt}
+                  text={guide.cover.text}
+                  sizes="100vw"
+                  preload
+                  className="mt-8 rounded-2xl lg:mt-12 lg:aspect-[21/9] lg:rounded-[28px]"
+                />
               </>
             )}
           </header>
 
-          <div className="mx-auto max-w-3xl px-5 pb-12 pt-8 sm:px-8 lg:pb-16">
-            <GuideCover
-              photo={guide.cover.photo}
-              alt={guide.cover.alt}
-              text={guide.cover.text}
-              sizes={ARTICLE_SIZES}
-              preload={!Tool}
-              className="rounded-xl"
-            />
-            {Tool && byline}
-
-            <section
-              aria-labelledby="takeaways"
-              className="mt-8 rounded-xl border border-line bg-white px-5 py-5 sm:px-6"
+          <div className="wide grid gap-x-5 pt-12 lg:grid-cols-[1fr_2fr] lg:pt-24">
+            <nav
+              aria-label="On this page"
+              className="hidden self-start text-[15px] leading-snug text-ink-2 lg:sticky lg:top-24 lg:block lg:max-h-[calc(100vh-8rem)] lg:max-w-xs lg:overflow-y-auto"
             >
-              <h2 id="takeaways" className="text-[17px] font-semibold text-ink">
-                The short version
-              </h2>
-              <ul className={`mt-3 list-disc space-y-1.5 pl-5 marker:text-brand ${BODY}`}>
-                {guide.takeaways.map((t) => (
-                  <li key={t}>{t}</li>
+              <p className="font-medium text-ink">On this page</p>
+              <ol className="mt-4 space-y-3">
+                {guide.sections.map((s, i) => (
+                  <li key={s.h}>
+                    <a
+                      href={`#section-${i + 1}`}
+                      className="transition-colors duration-150 hover:text-ink"
+                    >
+                      {s.h}
+                    </a>
+                  </li>
                 ))}
-              </ul>
-            </section>
+                <li>
+                  <a href="#questions" className="transition-colors duration-150 hover:text-ink">
+                    Common questions
+                  </a>
+                </li>
+              </ol>
+            </nav>
 
-            <div className="mt-8">
-              {guide.intro.map((text) => (
-                <BlockView key={text} block={text} />
-              ))}
-            </div>
+            <div className="min-w-0">
+              {Tool && (
+                <GuideCover
+                  photo={guide.cover.photo}
+                  alt={guide.cover.alt}
+                  text={guide.cover.text}
+                  sizes={COLUMN_SIZES}
+                  className="mb-8 rounded-2xl"
+                />
+              )}
 
-            <div className="mt-12 space-y-14">
-              {guide.sections.map((s, i) => (
-                <section key={s.h}>
-                  <h2 className={H2}>
-                    {i + 1}. {s.h}
-                  </h2>
-                  {s.body.map((block, j) => (
-                    <BlockView key={j} block={block} />
-                  ))}
-                </section>
-              ))}
-
-              <p className={`border-t border-line pt-8 ${BODY}`}>
-                <strong className="font-semibold text-ink">Read this next:</strong>{" "}
-                <Link href={`/guides/${next.slug}`} className={LINK}>
-                  {next.h1}
-                </Link>
-              </p>
-
-              <AppPanel {...guide.app} />
-
-              <section>
-                <h2 className={H2}>Common questions</h2>
-                <dl className="mt-4 border-b border-line">
-                  {guide.faqs.map((f) => (
-                    <div key={f.q} className="border-t border-line py-5">
-                      <dt className="text-lg font-semibold text-ink">{f.q}</dt>
-                      <dd className={`mt-2 ${BODY}`}>{f.a}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </section>
-
-              <section>
-                <h2 className="text-lg font-medium text-ink">Sources</h2>
-                <ul className="mt-3 space-y-2 text-sm leading-relaxed text-ink-2">
-                  {guide.sources.map((key) => (
-                    <li key={key}>
-                      <a
-                        href={SOURCES[key].url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={LINK}
-                      >
-                        {SOURCES[key].label}
-                      </a>
-                    </li>
+              <section aria-labelledby="takeaways" className="rounded-2xl bg-white p-6 sm:p-8">
+                <h2 id="takeaways" className="text-xl font-medium text-ink">
+                  The short version
+                </h2>
+                <ul className={`mt-4 list-disc space-y-1.5 pl-5 marker:text-brand ${BODY}`}>
+                  {guide.takeaways.map((t) => (
+                    <li key={t}>{t}</li>
                   ))}
                 </ul>
-                <p className="mt-6 rounded-xl border border-line bg-white px-4 py-3 text-sm leading-relaxed text-ink-2">
-                  This page is general information, not medical advice. It
-                  cannot take your health, your dose or your blood results into
-                  account. Always follow your own prescriber and the leaflet
-                  that comes with your medicine, and contact them promptly
-                  about any severe symptom or change in mood.
-                </p>
-                <p className="mt-3 text-sm leading-relaxed text-ink-3">
-                  The photos are AI-generated illustrations. They do not show
-                  real patients or real products.
-                </p>
               </section>
+              {byline}
+
+              <div className="mt-8">
+                {guide.intro.map((text) => (
+                  <BlockView key={text} block={text} />
+                ))}
+              </div>
+
+              <div className="mt-16 space-y-20">
+                {guide.sections.map((s, i) => (
+                  <section key={s.h} id={`section-${i + 1}`} className="scroll-mt-24">
+                    <h2 className={H2}>
+                      {i + 1}. {s.h}
+                    </h2>
+                    {s.body.map((block, j) => (
+                      <BlockView key={j} block={block} />
+                    ))}
+                  </section>
+                ))}
+
+                <p className={`border-t border-line pt-8 ${BODY}`}>
+                  <strong className="font-semibold text-ink">Read this next:</strong>{" "}
+                  <Link href={`/guides/${next.slug}`} className={LINK}>
+                    {next.h1}
+                  </Link>
+                </p>
+
+                <AppPanel {...guide.app} />
+
+                <section id="questions" className="scroll-mt-24">
+                  <h2 className={H2}>Common questions</h2>
+                  <dl className="mt-4 border-b border-line">
+                    {guide.faqs.map((f) => (
+                      <div key={f.q} className="border-t border-line py-5">
+                        <dt className="text-lg font-semibold text-ink">{f.q}</dt>
+                        <dd className={`mt-2 ${BODY}`}>{f.a}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                </section>
+
+                <section>
+                  <h2 className="text-xl font-medium text-ink">Sources</h2>
+                  <ul className="mt-3 space-y-2 text-sm leading-relaxed text-ink-2">
+                    {guide.sources.map((key) => (
+                      <li key={key}>
+                        <a
+                          href={SOURCES[key].url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={LINK}
+                        >
+                          {SOURCES[key].label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-6 rounded-2xl bg-white px-6 py-5 text-sm leading-relaxed text-ink-2">
+                    This page is general information, not medical advice. It
+                    cannot take your health, your dose or your blood results into
+                    account. Always follow your own prescriber and the leaflet
+                    that comes with your medicine, and contact them promptly
+                    about any severe symptom or change in mood.
+                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-3">
+                    The photos are AI-generated illustrations. They do not show
+                    real patients or real products.
+                  </p>
+                </section>
+              </div>
             </div>
           </div>
         </article>

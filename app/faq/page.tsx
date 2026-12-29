@@ -46,20 +46,41 @@ const STRUCTURED_DATA = {
   ],
 };
 
-const H2 = "text-2xl font-semibold tracking-tight text-ink";
 const A =
   "text-brand-ink underline decoration-brand-ink/30 underline-offset-4 transition-colors duration-150 hover:decoration-brand-ink";
+
+// Title on the left, answers on the right. The title stays in view while its
+// answers scroll.
+function Group({
+  id,
+  title,
+  note,
+  children,
+}: {
+  id?: string;
+  title: string;
+  note?: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  return (
+    <section id={id} className="grid scroll-mt-20 gap-x-5 gap-y-6 lg:grid-cols-[1fr_2fr]">
+      <div className="self-start lg:sticky lg:top-24">
+        <h2 className="text-2xl font-medium tracking-tight text-ink lg:text-[28px]">{title}</h2>
+        {note && <p className="mt-3 max-w-sm leading-relaxed text-ink-2">{note}</p>}
+      </div>
+      <div className="min-w-0 space-y-8">{children}</div>
+    </section>
+  );
+}
 
 export default function FaqPage() {
   return (
     <>
       <Header />
       <main className="flex-1">
-        <div className="mx-auto max-w-6xl px-5 pb-16 pt-10 sm:px-8 lg:pb-24 lg:pt-14">
-          <h1 className="max-w-3xl text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
-            Frequently asked questions
-          </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-ink-2">
+        <div className="wide pb-20 pt-10 lg:pb-32 lg:pt-20">
+          <h1 className="page-title text-ink">Frequently asked questions</h1>
+          <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">
             About the IsoLog app. If yours is not here, email{" "}
             <a href={`mailto:${SUPPORT_EMAIL}`} className={A}>
               {SUPPORT_EMAIL}
@@ -67,24 +88,27 @@ export default function FaqPage() {
             .
           </p>
 
-          <div className="mt-12 space-y-14">
+          <div className="mt-14 space-y-20 lg:mt-24 lg:space-y-32">
             {FAQ_GROUPS.map((group) => (
-              <section key={group.id} id={group.id} className="scroll-mt-20">
-                <h2 className={H2}>{group.h}</h2>
-                <div className="mt-5 space-y-6">
-                  {group.id === "price-and-pro" && <Plans />}
-                  <FaqList items={group.items} />
-                </div>
-              </section>
+              <Group key={group.id} id={group.id} title={group.h}>
+                {group.id === "price-and-pro" && <Plans />}
+                <FaqList items={group.items} />
+              </Group>
             ))}
 
-            <section>
-              <h2 className={H2}>Questions about the medicine</h2>
-              <p className="mt-4 max-w-2xl leading-relaxed text-ink-2">
-                These need more than a short answer, so each has its own guide
-                with sources.
-              </p>
-              <ul className="mt-5 border-b border-line">
+            <Group
+              title="Questions about the medicine"
+              note={
+                <>
+                  These need more than a short answer, so each has its own{" "}
+                  <Link href="/guides" className={A}>
+                    guide
+                  </Link>{" "}
+                  with sources.
+                </>
+              }
+            >
+              <ul className="border-b border-line">
                 {GUIDE_QUESTIONS.map(({ q, slug }) => (
                   <li key={slug} className="border-t border-line">
                     <Link
@@ -108,12 +132,7 @@ export default function FaqPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-6">
-                <Link href="/guides" className={A}>
-                  All isotretinoin guides
-                </Link>
-              </p>
-            </section>
+            </Group>
           </div>
         </div>
       </main>

@@ -43,8 +43,32 @@
   }
 }
 
+/* Edge-to-edge page frame, shared by the header, footer and the wide pages. */
+@utility wide {
+  width: 100%;
+  max-width: 1920px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 1.7vw, 32px);
+}
+
+/* Page titles, the size of the home hero. */
+@utility page-title {
+  font-size: clamp(2rem, 3.1vw, 2.75rem);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
 html {
   scroll-behavior: smooth;
+}
+
+/* On navigation Next scrolls the first block after the sticky header into
+   view. Without this a new page opens 64px down. */
+main,
+#landing {
+  scroll-margin-top: 5rem;
 }
 
 body {

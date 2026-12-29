@@ -30,7 +30,7 @@ export default function NotFound() {
             or one of these guides.
           </p>
         </section>
-        <KeepReading guides={GUIDES.slice(0, 4)} title="Popular guides" />
+        <KeepReading guides={GUIDES.slice(0, 3)} title="Popular guides" />
       </main>
       <Footer />
     </>

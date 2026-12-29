@@ -4,7 +4,7 @@ import { useState } from "react";
 import GuideCard, { type CardInfo } from "./GuideCard";
 
 const ALL = "All";
-const GRID = "grid gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-3";
+const GRID = "grid gap-x-5 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 lg:gap-y-20";
 
 // The guide list with category tabs. "All" is the first render, so every link
 // is in the HTML that search engines and readers without JavaScript get.
@@ -42,8 +42,8 @@ export default function GuideGrid({
       </div>
 
       {active === ALL && (
-        <section className="mt-10 lg:mt-12">
-          <h2 className="text-2xl font-semibold tracking-tight text-ink">Start here</h2>
+        <section className="mt-12 lg:mt-16">
+          <h2 className="text-2xl font-medium tracking-tight text-ink">Start here</h2>
           <div className={`mt-6 ${GRID}`}>
             {featured.map((c) => (
               <GuideCard key={c.href} card={c} />
@@ -52,8 +52,8 @@ export default function GuideGrid({
         </section>
       )}
 
-      <section className={active === ALL ? "mt-16 lg:mt-20" : "mt-10 lg:mt-12"}>
-        <h2 className="text-2xl font-semibold tracking-tight text-ink">
+      <section className={active === ALL ? "mt-20 lg:mt-28" : "mt-12 lg:mt-16"}>
+        <h2 className="text-2xl font-medium tracking-tight text-ink">
           {active === ALL ? "More guides" : active}
         </h2>
         <div className={`mt-6 ${GRID}`}>

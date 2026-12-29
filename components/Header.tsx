@@ -67,8 +67,11 @@ function useStoreBadgesInView(initial: boolean) {
 export default function Header() {
   const scrolledAway = useHeaderHidden();
   // Only the home page opens with store buttons on the first screen.
-  const home = usePathname() === "/";
+  const pathname = usePathname();
+  const home = pathname === "/";
   const badgesInView = useStoreBadgesInView(home);
+  // The calculator is also a guide, so the first match in NAV wins.
+  const active = NAV.find(({ href }) => pathname === href || pathname.startsWith(`${href}/`));
   const [menuOpen, setMenuOpen] = useState(false);
   // An open menu keeps the header in place.
   const hidden = scrolledAway && !menuOpen;
@@ -77,21 +80,12 @@ export default function Header() {
     <>
       <header
         id="site-header"
-        // The home page runs edge to edge, and landing.css recolors the header
-        // over its night scenes.
-        className={`sticky top-0 z-50 transition-transform duration-300 ${
-          home ? "bg-page" : "border-b border-line bg-page/90 backdrop-blur-md"
-        } ${
+        // landing.css recolors it over the night scenes of the home page.
+        className={`sticky top-0 z-50 bg-page transition-transform duration-300 ${
           hidden ? "-translate-y-full" : "translate-y-0"
         }`}
       >
-        <div
-          className={`mx-auto flex h-16 items-center justify-between gap-6 ${
-            home
-              ? "max-w-[1920px] pl-5 pr-3 md:px-[clamp(20px,1.7vw,32px)]"
-              : "max-w-6xl pl-5 pr-3 sm:px-8"
-          }`}
-        >
+        <div className="wide flex h-16 items-center justify-between gap-6 max-md:pr-3">
           <Link href="/" className="flex h-11 items-center gap-2">
             <Image
               src="/logo.png"
@@ -110,7 +104,8 @@ export default function Header() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="transition-colors duration-150 hover:text-ink"
+                aria-current={item === active ? "page" : undefined}
+                className="transition-colors duration-150 hover:text-ink aria-[current]:font-medium aria-[current]:text-ink"
               >
                 {item.label}
               </Link>

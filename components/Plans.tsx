@@ -48,13 +48,13 @@ function List({ items }: { items: string[] }) {
 /** Free and Pro side by side, on /faq. */
 export default function Plans() {
   return (
-    <div id="plans" className="grid scroll-mt-20 gap-4 md:grid-cols-12 md:gap-6">
-      <article className="rounded-3xl border border-line bg-white p-6 md:col-span-7 md:p-8">
+    <div id="plans" className="grid scroll-mt-20 gap-4 md:grid-cols-2 md:gap-5">
+      <article className="rounded-3xl bg-white p-6 md:p-8">
         <h3 className="text-xl font-medium text-ink">Free</h3>
         <p className="mt-1 text-ink-2">No account needed to start</p>
         <List items={FREE} />
       </article>
-      <article className="rounded-3xl bg-brand-tint p-6 md:col-span-5 md:p-8">
+      <article className="rounded-3xl bg-brand-tint p-6 md:p-8">
         <h3 className="text-xl font-medium text-ink">IsoLog Pro</h3>
         <p className="mt-1 text-ink-2">
           A 6-month plan or a one-time lifetime purchase

@@ -27,7 +27,7 @@ export default function Finale() {
           </p>
         </div>
       </section>
-      <Footer compact />
+      <Footer />
     </div>
   );
 }

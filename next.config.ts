@@ -11,9 +11,9 @@ const nextConfig: NextConfig = {
     loaderFile: "./lib/imageLoader.ts",
     // 512 covers the 248px phone frames on 2x screens; without it they jump to 640
     imageSizes: [32, 48, 64, 96, 128, 256, 384, 512],
-    // Screenshots are 828px wide. 1200 is for the guide photos, which span the
-    // article column (704px) on 2x screens
-    deviceSizes: [640, 828, 1200],
+    // Screenshots are 828px wide. 1200 and 1536 are for the guide photos:
+    // cards take a third of the screen, article covers all of it
+    deviceSizes: [640, 828, 1200, 1536],
   },
 };
 
