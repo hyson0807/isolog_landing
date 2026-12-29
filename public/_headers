@@ -6,10 +6,11 @@
 # and while a deploy spreads, a new page can ask for a file that is not there
 # yet. With a one-year cache that visitor keeps the 404 and a broken page.
 
-# Made by scripts/build-images.mjs, no hash in the name
+# Made by scripts/build-images.mjs, no hash in the name. One hour, because a 404
+# saved while a deploy spreads is kept this long too.
 /img/*
   ! Cache-Control
-  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+  Cache-Control: public, max-age=3600
 
 # This file has no extension, so its type has to be spelled out
 /guides/:slug/opengraph-image
