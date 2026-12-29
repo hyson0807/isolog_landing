@@ -17,17 +17,17 @@ const guide: Guide = {
   },
   takeaways: [
     "The NHS says it is best not to drink alcohol while taking isotretinoin.",
-    "Both affect the liver, and both can push up the blood fats your prescriber is watching.",
+    "Alcohol and isotretinoin both affect the liver, and both can push up the blood fats your prescriber is watching.",
     "Drinking can also distort a blood test. The US label asks for at least 36 hours without alcohol first.",
   ],
   intro: [
-    "A course lasts months, so sooner or later there is a birthday, a wedding or a Friday. The leaflet says to be careful, and a friend says they drank the whole way through. **The safest answer is not to drink.** Official sources differ on how strict to be, though, so here is what each one says, why it matters, and what to do if you already had a drink.",
+    "A course lasts months, so sooner or later there is a birthday, a wedding or a Friday. The leaflet says to be careful, and a friend says they drank the whole way through. **The safest answer is not to drink.** Not every official source is that strict, though, and it helps to know why they care.",
   ],
   sections: [
     {
-      h: "What the guidance says",
+      h: "How strict is the advice?",
       body: [
-        "Lined up side by side, the advice runs from “best not to” to “keep it low.” **Nobody says it does not matter.**",
+        "It runs from “best not to” to “keep it low.” **Nobody says it does not matter.**",
         {
           table: {
             caption: "Official and professional advice on alcohol during isotretinoin treatment",
@@ -46,8 +46,22 @@ const guide: Guide = {
             ],
           },
         },
-        "Fourteen UK units is less than it sounds. The [NHS](src:nhsUnits) puts it at about **6 pints of average-strength beer or 10 small glasses of lower-strength wine** across a whole week. It is an upper limit for healthy adults, not a target for someone on isotretinoin.",
-        "Your own prescriber can be stricter than any of these, and has a reason to be if your **blood results** are already raised.",
+        "Fourteen UK units is about [6 pints of beer or 10 small glasses of weak wine](src:nhsUnits), spread over **a whole week**. It is an upper limit for healthy adults, not a target for someone on isotretinoin.",
+        "If your **blood results** are already raised, expect your own prescriber to be stricter than any of these.",
+      ],
+    },
+    {
+      h: "If you already had a drink",
+      body: [
+        "Do not panic. None of the sources above treats a single drink as an emergency.",
+        {
+          ul: [
+            "**Take your next dose as usual**, with food, unless your prescriber has told you otherwise.",
+            "**Write down the date and roughly how much.** It helps your prescriber read your next blood test.",
+            "**Stop taking isotretinoin and call your doctor right away** if you get severe stomach pain, vomiting, dark urine, or yellow skin or eyes. Those can be signs of a problem with the liver or pancreas.",
+          ],
+        },
+        "If you find it hard to stop at one, or you drink most days, tell your prescriber. They are not there to judge. It changes how closely they need to watch your blood tests.",
       ],
     },
     {
@@ -58,29 +72,15 @@ const guide: Guide = {
           alt: "A rack of plain capped sample tubes on a clean lab bench",
           caption: "Raised liver enzymes and blood fats usually have no symptoms. They show up here first.",
         },
-        "Isotretinoin puts some strain on the system by itself. In trials, about **one in four** people had a marked rise in triglycerides, a type of blood fat, and about 15% had raised liver enzymes, according to the [US label](src:label). Alcohol can raise the same numbers.",
-        "You would not feel any of that. It is one of the reasons for [blood tests](/guides/accutane-blood-tests), and a reason to be honest about what you drink. If your prescriber sees a high result and does not know about the weekend, they may **change your dose for the wrong reason**.",
+        "Both can push the same numbers up. On isotretinoin alone, about **one in four** people have a marked rise in triglycerides, a type of blood fat, and [about one in seven](src:label) have raised liver enzymes. Alcohol can raise both as well.",
+        "You would not feel any of that, which is why you have [blood tests](/guides/accutane-blood-tests). It is also why it pays to be honest about what you drink. If your prescriber sees a high result and does not know about the weekend, they may **change your dose for the wrong reason**.",
       ],
     },
     {
       h: "If you have a blood test coming up",
       body: [
-        "This is the detail most people have not heard. The US label says blood fats should be measured fasting, and that **at least 36 hours** should pass after drinking alcohol. A few drinks on Saturday night can still be in Monday morning's numbers.",
+        "Leave **at least 36 hours** [between your last drink and the test](src:label). A few drinks on Saturday night can still show up in Monday morning's numbers.",
         "If you did drink, say so when you book or when the blood is taken. It is **easier to move a test** than to explain a strange result.",
-      ],
-    },
-    {
-      h: "If you already had a drink",
-      body: [
-        "One drink is not a reason to panic. None of the sources above describes a single drink as an emergency.",
-        {
-          ul: [
-            "**Take your next dose as usual**, with food, unless your prescriber has told you otherwise.",
-            "**Write down the date and roughly how much.** It helps your prescriber read your next blood test.",
-            "**Stop taking isotretinoin and call your doctor right away** if you get severe stomach pain, vomiting, dark urine, or yellow skin or eyes. Those can be signs of a problem with the liver or pancreas.",
-          ],
-        },
-        "If you find it hard to stop at one, or you drink most days, tell your prescriber. They ask because it changes how closely they need to watch your blood tests.",
       ],
     },
     {
@@ -94,8 +94,8 @@ const guide: Guide = {
         {
           ul: [
             "Do not [skip doses](/guides/missed-accutane-dose) to make room for drinking unless they have told you to.",
-            "Decide what you will hold. A soda with lime gets no questions.",
-            "Be careful about the trip home. Isotretinoin can reduce **night vision** by itself.",
+            "Keep a drink in your hand. A soda with lime gets no questions.",
+            "Plan the trip home. Isotretinoin can weaken your **night vision** even if you have not had a drink.",
           ],
         },
       ],
@@ -111,10 +111,6 @@ const guide: Guide = {
     {
       q: "Can I have one drink on Accutane?",
       a: "The NHS says it is best not to drink at all. Other sources, such as DermNet and the British Association of Dermatologists, say to keep it minimal. Ask your prescriber, who can see your blood results.",
-    },
-    {
-      q: "Why is alcohol a problem with isotretinoin?",
-      a: "Both are processed by the liver, and isotretinoin can raise liver enzymes and triglycerides. Alcohol adds to that load.",
     },
     {
       q: "How long after Accutane can I drink?",

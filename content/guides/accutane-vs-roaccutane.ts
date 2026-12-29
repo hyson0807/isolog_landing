@@ -21,11 +21,11 @@ const guide: Guide = {
     "Do not swap products on your own. Strengths differ, and so does how some are absorbed with food.",
   ],
   intro: [
-    "Your prescription says Claravis, the forum says Accutane, and your cousin in London is on Roaccutane. It sounds like three drugs to compare. It is **one drug with several names**: isotretinoin. What does change from box to box is smaller, and worth a minute.",
+    "Your prescription says Claravis, the forum says Accutane, and your cousin in London is on Roaccutane. It sounds like three drugs to compare. It is **one drug with several names**: isotretinoin. A few things do change from box to box, though, and they matter when you pick up a refill.",
   ],
   sections: [
     {
-      h: "Which name belongs where",
+      h: "Which name is used where",
       body: [
         {
           table: {
@@ -42,7 +42,7 @@ const guide: Guide = {
             ],
           },
         },
-        "You may read that Accutane was discontinued. The original version did leave the US market, and MedlinePlus still lists it that way. The name has since come back: the [American Academy of Dermatology](src:aadSkin) lists **Accutane among the brands available in the US today**. Either way, most people who say Accutane mean isotretinoin in general. Whatever name is on your box, look for the word isotretinoin.",
+        "You may read that Accutane was discontinued. The original version was, but **the name is back** and is [sold in the US today](src:aadSkin). Most people who say Accutane mean any isotretinoin, so whatever name is on your box, look for the word isotretinoin.",
       ],
     },
     {
@@ -53,9 +53,9 @@ const guide: Guide = {
           alt: "Three amber softgel capsules of slightly different sizes on white paper",
           caption: "Size and color are up to the manufacturer. Check the strength in milligrams on the box.",
         },
-        "The active ingredient decides the effect and the side effects, and it is **the same in all of them**. So are [the precautions](/guides/what-to-avoid-on-accutane), including the ones on pregnancy.",
-        "Food is where they can differ. Ordinary isotretinoin needs a meal with some fat: DermNet says absorption may be **halved on an empty stomach**. Absorica and Absorica LD can be taken with or without food.",
-        "Milligrams are not always equal, either. The [Absorica label](src:absorica) says Absorica and Absorica LD **cannot be swapped milligram for milligram**, because the body absorbs them differently. Leave any switch to your prescriber or pharmacist.",
+        "Not for how well it works. The active ingredient is **the same in all of them**, and so are the side effects and [the precautions](/guides/what-to-avoid-on-accutane), including the ones on pregnancy.",
+        "It can matter for **how you take it**. Most versions need a meal with some fat, because your body [may absorb only half](src:dermnet) on an empty stomach. Absorica and Absorica LD can be taken without food.",
+        "Those two are also not equal to each other. Your body takes up more from Absorica LD, so they [cannot be swapped milligram for milligram](src:absorica). Leave any switch to your prescriber or pharmacist.",
       ],
     },
     {
@@ -73,7 +73,7 @@ const guide: Guide = {
             "Do the instructions about food still apply?",
           ],
         },
-        "Do not buy it online to save the trip. [MedlinePlus](src:medline) says **not to buy isotretinoin over the internet**, because that skips the checks that keep it safe.",
+        "However long the wait at the pharmacy, [do not buy isotretinoin over the internet](src:medline). That skips **the checks that keep it safe**.",
       ],
     },
   ],
@@ -91,10 +91,6 @@ const guide: Guide = {
     {
       q: "Is Accutane still sold?",
       a: "Yes, in the United States. The original version was discontinued, but the American Academy of Dermatology lists Accutane among the isotretinoin brands available today. Isotretinoin is also sold under other brand names and as a generic.",
-    },
-    {
-      q: "Can I switch between isotretinoin brands?",
-      a: "Only with your pharmacist or prescriber. Strengths and formulations differ between products.",
     },
   ],
   sources: ["aadSkin", "medline", "absorica", "nhs", "dermnet"],

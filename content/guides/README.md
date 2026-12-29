@@ -27,7 +27,7 @@ The order is fixed by the page: title, cover photo, "The short version", intro, 
 - **Sections:** 3 to 6, each answering one question. Short paragraphs of two or three sentences.
 - **Bold:** one phrase per paragraph, the one a skimmer needs. Never whole sentences, never brand names.
 - **Be concrete.** Work an example in milligrams, name the day, give the question to ask. When sources disagree, show both.
-- **Cite in the sentence** with `[DermNet](src:dermnet)` at the claim that matters most, and list the key in `sources`.
+- **The claim is the subject, not the source.** Write "Acne can [get worse for 1 to 2 months](src:aadSkin)", not "The AAD says acne can get worse". Name the source only when sources disagree, or when who said it changes how much to trust it. List the key in `sources`.
 
 ## Check before publishing
 
@@ -41,6 +41,17 @@ Read the guide once per question. A "no" means rewrite, not polish.
 6. **Honest:** where sources disagree or nobody knows, does the page say that?
 7. **Follow-up:** does it answer the next question ("I already did it", "it came back high", "what if it does not work")?
 8. **No padding:** delete clever lines and captions that carry no information.
+
+Then read it from top to bottom without stopping, as someone who does not care about the site. A guide that is easy to read is not one with short sentences. It is one where the reader always knows why the next line is there.
+
+9. **Outline:** do the headings alone tell the story? Use a question people ask, or the answer itself. Not a label such as "What you gain".
+10. **Reader's order:** does the first section answer what they came for tonight? Background and history go last.
+11. **First sentence:** does each section open with the answer, and explain after it?
+12. **Said once:** a point appears in the takeaways and once in the body. `faqs` are for questions the body does not answer directly, or the two or three that people search for word for word.
+13. **Links between sentences:** can you hear "because", "but" and "so"? A row of short separate statements is as tiring as one long sentence.
+14. **One number per point:** round it ("nearly 20,000", "fewer than 1 in 4") and keep the one that changes what the reader does.
+15. **Every table cell says something.** "Listed by DermNet" is not information.
+16. **No announcing:** cut "This page covers" and "Here is how". Start.
 
 Known traps: MedlinePlus on isotretinoin was last revised in 2018, so check brands and iPLEDGE elsewhere. A low daily dose and a low total dose are different things.
 

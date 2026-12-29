@@ -25,22 +25,6 @@ const guide: Guide = {
   ],
   sections: [
     {
-      h: "Call now, do not just log it",
-      body: [
-        "Some symptoms should not wait for your next visit. The [US label](src:label) tells patients to **stop taking isotretinoin and call their doctor right away** for these, among others.",
-        {
-          ul: [
-            "Bad headache, blurred vision, dizziness or vomiting.",
-            "Severe stomach, chest or bowel pain.",
-            "Muscle weakness, with or without pain.",
-            "Low mood, unusual behavior, or thoughts of harming yourself.",
-            "Trouble breathing, or a swollen face or mouth. **Get emergency care.**",
-          ],
-        },
-        "Ordinary back or joint pain goes in the log, and you tell your doctor about it. [MedlinePlus](src:medline) is stricter and says to stop and call for any joint or muscle pain, so **if you are unsure, call**. The full list is in the [side effects guide](/guides/accutane-side-effects).",
-      ],
-    },
-    {
       h: "What is worth writing down",
       body: [
         "Less than you think. A short log you keep for six months is worth more than a perfect one you drop in week two. **Dose, dryness and anything new** are enough for most days.",
@@ -62,13 +46,29 @@ const guide: Guide = {
       ],
     },
     {
-      h: "Two that are easy to miss",
+      h: "What should not go in a log first",
+      body: [
+        "For these, among others, **stop taking isotretinoin** and [call your doctor right away](src:label).",
+        {
+          ul: [
+            "Bad headache, blurred vision, dizziness or vomiting.",
+            "Severe stomach, chest or bowel pain.",
+            "Muscle weakness, with or without pain.",
+            "Low mood, unusual behavior, or thoughts of harming yourself.",
+            "Trouble breathing, or a swollen face or mouth. **Get emergency care.**",
+          ],
+        },
+        "Ordinary back or joint pain can go in the log, but tell your doctor about it too. Some advice [says to call for any joint or muscle pain](src:medline), so **if you are unsure, call**. The full list is in the [side effects guide](/guides/accutane-side-effects).",
+      ],
+    },
+    {
+      h: "Two effects that are easy to miss",
       body: [
         {
           photo: "track-run",
           alt: "A runner sitting on outdoor steps holding a sore knee",
         },
-        "**Aches after exercise.** It is easy to blame the gym. If you are sore after a workout you have done many times, write down the date and what you did. The [NHS](src:nhsSide) lists muscle and joint pain as a side effect and advises against too much intense exercise, which can cause severe joint and muscle pain. MedlinePlus suggests talking to your doctor before hard physical activity such as sports.",
+        "**Aches after exercise.** It is easy to blame the gym. If you are sore after a workout you have done many times, write down the date and what you did. Isotretinoin can cause [muscle and joint pain](src:nhsSide), and very intense exercise makes it worse. If you play a sport or train hard, talk to your doctor before you carry on as normal.",
         "**Night vision.** Isotretinoin can limit how well you see in the dark, sometimes suddenly. If headlights start to glare or a dark room takes longer to adjust to, write down when it began, tell your prescriber, and be very careful about driving at night.",
       ],
     },
@@ -102,10 +102,6 @@ const guide: Guide = {
     {
       q: "What Accutane side effects should I tell my doctor about right away?",
       a: "The US label says to stop isotretinoin and call right away for a bad headache, blurred vision, severe stomach pain, muscle weakness, or changes in mood. Trouble breathing or a swollen face needs emergency care. MedlinePlus adds any joint or muscle pain, so call if you are unsure.",
-    },
-    {
-      q: "What are the most common side effects of Accutane?",
-      a: "Dryness comes first: cracked lips, dry skin, dry eyes and a dry nose. The NHS also lists muscle and joint pain, headaches and skin that is easily irritated by the sun.",
     },
     {
       q: "How often should I log side effects on isotretinoin?",

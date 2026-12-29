@@ -16,19 +16,19 @@ const guide: Guide = {
     text: "What to put away\nbefore you start",
   },
   takeaways: [
-    "Pregnancy is the absolute one. Isotretinoin can cause severe birth defects.",
+    "Never take isotretinoin during pregnancy. It can cause severe birth defects.",
     "Put away vitamin A supplements, acne creams and exfoliants, and check any antibiotic first.",
     "Waxing, laser skin treatments and dermabrasion wait until 6 months after your last dose.",
   ],
   intro: [
-    "Most of the rules around isotretinoin are about things already **in your bathroom cabinet or your calendar**: a multivitamin, a scrub, a waxing appointment, a beach trip. This is the list official patient information agrees on, with the reason for each and what to do instead. Your own leaflet and prescriber come first.",
+    "Most of the rules around isotretinoin are about things already **in your bathroom cabinet or your calendar**: a multivitamin, a scrub, a waxing appointment, a beach trip. Most have an easy substitute. If your own leaflet or prescriber says something different, follow them.",
   ],
   sections: [
     {
-      h: "The one that matters most",
+      h: "Pregnancy",
       body: [
-        "Isotretinoin **must not be taken during pregnancy**. It carries a high risk of pregnancy loss and serious birth defects. That is why people who can become pregnant are placed on a prevention program, such as [iPLEDGE](/guides/ipledge-program) in the United States, with regular tests and contraception.",
-        "Two related points catch people out. The progestin-only **minipill** is not suitable, because [MedlinePlus](src:medline) says isotretinoin interferes with it. And **St. John's wort** can make hormonal birth control less reliable.",
+        "This is the rule with no exceptions. Isotretinoin **must not be taken during pregnancy**, because it carries a high risk of pregnancy loss and serious birth defects. If you can become pregnant, you will need regular tests and contraception through a program such as [iPLEDGE](/guides/ipledge-program) in the United States.",
+        "Two details are easy to miss. The **minipill**, a birth control pill with progestin only, [is not reliable enough](src:medline) with isotretinoin. And **St. John's wort**, a herbal remedy for low mood, can make hormonal birth control less reliable.",
       ],
     },
     {
@@ -37,21 +37,21 @@ const guide: Guide = {
         {
           photo: "avoid-vitamins",
           alt: "Vitamin tablets spilling from a plain glass bottle beside an orange and a carrot",
-          caption: "Carrots are fine. DermNet says beta-carotene is allowed. It is ready-made vitamin A in pills that adds up.",
+          caption: "Carrots are fine. The problem is ready-made vitamin A in pills.",
         },
         {
           ul: [
             "**Vitamin A supplements**, and multivitamins that contain vitamin A. Isotretinoin is related to vitamin A, so the side effects add up. Check the label for vitamin A, retinol, retinyl palmitate or retinyl acetate.",
             "**Tetracycline antibiotics**, including doxycycline, minocycline and lymecycline. Together they can raise the pressure around the brain. Tell any doctor who offers you an antibiotic that you take isotretinoin.",
-            "**Some blood thinners.** The [NHS](src:nhs) lists enoxaparin and dalteparin, and DermNet says warfarin needs careful monitoring.",
+            "**Some blood thinners**, including [enoxaparin and dalteparin](src:nhs). Warfarin needs closer monitoring.",
             "**Other acne treatments**, unless your prescriber has told you to use them.",
           ],
         },
-        "**Common painkillers are usually fine.** The [British Association of Dermatologists](src:bad) says paracetamol (acetaminophen) or ibuprofen can be taken for aches and headaches. For anything else new, including herbal products, ask a pharmacist and say you take isotretinoin.",
+        "**Common painkillers are usually fine.** You can take [acetaminophen (paracetamol) or ibuprofen](src:bad) for aches and mild headaches. For anything else new, including herbal products, ask a pharmacist and say you take isotretinoin.",
       ],
     },
     {
-      h: "Things that touch your skin",
+      h: "Skin treatments and products",
       body: [
         "Skin on isotretinoin is fragile and can heal more slowly. A treatment that was fine last year **can leave a scar** now.",
         {
@@ -79,12 +79,12 @@ const guide: Guide = {
             ],
           },
         },
-        "The waiting times come from [MedlinePlus](src:medline) and the [British Association of Dermatologists](src:bad). For what to use on your skin in the meantime, see [what helps with dryness](/guides/accutane-dry-lips).",
-        "Not every laser carries the same risk. A [2017 expert review](src:procedures) found too little evidence to justify delaying laser hair removal and some lighter treatments. The NHS and US labels still say to avoid them, so **ask your dermatologist** before you book or cancel anything.",
+        "The six-month wait is the [standard advice](src:medline), and for some treatments it may be stricter than it needs to be. An [expert review](src:procedures) found too little evidence for delaying laser hair removal and some lighter treatments. **Ask your dermatologist** before you book or cancel anything.",
+        "For what you can use on your skin in the meantime, see [what helps with dryness](/guides/accutane-dry-lips).",
       ],
     },
     {
-      h: "Everyday life",
+      h: "Exercise, alcohol, driving and the rest",
       body: [
         {
           photo: "avoid-sun",
@@ -94,19 +94,19 @@ const guide: Guide = {
           ul: [
             "**Donating blood**, during treatment and for [1 month after](/guides/how-long-does-accutane-stay-in-your-system). It could reach someone who is pregnant.",
             "**Sharing your capsules** with anyone, even a friend with the same acne.",
-            "[Alcohol](/guides/accutane-and-alcohol): the NHS says it is best not to drink.",
-            "**Very intense exercise.** The NHS warns it can cause severe joint and muscle pain, or kidney failure. Moderate exercise is a different matter. Ask about your sport.",
+            "**Alcohol.** It is best not to drink, and there is [more to know if you do](/guides/accutane-and-alcohol).",
+            "**Very intense exercise.** It can cause [severe joint and muscle pain, or kidney failure](src:nhs). Moderate exercise is usually fine. If you train hard, ask about your sport.",
             "**Night driving**, until you know whether your vision in the dark has changed. It can happen suddenly.",
-            "**Starting contact lenses** for the first time, or elective eye surgery. DermNet says to wait until 6 months after treatment for the surgery.",
+            "**Starting contact lenses** for the first time. Elective eye surgery waits until [6 months after treatment](src:dermnet).",
           ],
         },
-        "Do not keep the capsules in the bathroom, either. MedlinePlus says to store them **away from heat and moisture**.",
+        "Do not keep the capsules in the bathroom, either. They need to stay **away from heat and moisture**.",
       ],
     },
     {
-      h: "When to call instead of looking it up",
+      h: "When to call your prescriber",
       body: [
-        "Contact your prescriber straight away about changes in **mood, thoughts or behavior, severe headache, vision problems, or severe stomach pain**. The [side effects guide](/guides/accutane-side-effects) lists the other symptoms that mean stop and get help.",
+        "Contact your prescriber right away about changes in **mood, thoughts or behavior, severe headache, vision problems, or severe stomach pain**. The [side effects guide](/guides/accutane-side-effects) lists the other symptoms that mean stop and get help.",
       ],
     },
   ],
@@ -118,10 +118,6 @@ const guide: Guide = {
   },
   faqs: [
     {
-      q: "Can I take vitamin A on Accutane?",
-      a: "No. Both the NHS and MedlinePlus list vitamin A supplements among the products that do not mix with isotretinoin.",
-    },
-    {
       q: "Can I wax or get laser treatment on Accutane?",
       a: "Official patient information says to avoid waxing, laser skin treatments and dermabrasion during treatment, and MedlinePlus says for 6 months afterwards.",
     },
@@ -132,10 +128,6 @@ const guide: Guide = {
     {
       q: "Can I work out on Accutane?",
       a: "Moderate exercise is usually fine. The NHS warns against too much intense exercise, and the US label asks you to tell your doctor if you plan hard physical activity. Muscle weakness means stop isotretinoin and call right away.",
-    },
-    {
-      q: "Can I donate blood on isotretinoin?",
-      a: "No. Do not donate blood while taking it or for 1 month after your treatment ends.",
     },
   ],
   sources: ["nhs", "medline", "label", "aad", "bad", "dermnet", "procedures"],

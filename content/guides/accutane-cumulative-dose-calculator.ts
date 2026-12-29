@@ -25,20 +25,27 @@ const guide: Guide = {
     "In a 2026 trial, going up to 150 mg/kg did no better than stopping at 120. Your dermatologist decides which target fits you, if any.",
   ],
   intro: [
-    "You ask how much longer you will be on isotretinoin, and the answer comes back in milligrams per kilogram. That number is your **cumulative dose**: everything you have taken since day one, added up and divided by your weight. The calculator above does the math. This page explains what the result means, and what it does not.",
+    "You ask how much longer you will be on isotretinoin, and the answer comes back in milligrams per kilogram. That number is your **cumulative dose**: everything you have taken since day one, added up and divided by your weight. The calculator above does the math. What the number means for you takes a little more explaining.",
   ],
   tool: "cumulative-dose",
   sections: [
     {
-      h: "Where the 120 to 150 number comes from",
+      h: "How to work out your finish date by hand",
       body: [
         {
-          photo: "calc-weight",
-          alt: "Bare feet stepping onto a flat bathroom scale on a wooden floor",
-          caption: "The benchmark is per kilogram, so two people on the same capsule can have very different finish lines.",
+          photo: "calc-count",
+          alt: "Three glass jars of amber capsules on a shelf, filled to different levels",
         },
-        "Older studies followed people for years after treatment and noticed a pattern: acne came back more often in those who had taken less in total. From that came the **120 to 150 mg/kg** target that [a widely cited review](src:review) recommends and many dermatologists still plan around.",
-        "The review walks through an example. A 70 kg patient needs 8,400 mg to reach 120 mg/kg. They take 40 mg a day for the first month, which is 1,200 mg. Then they go up to 60 mg a day. The remaining 7,200 mg takes four more months, so the whole course is **about five months**, even though their skin was clear after three.",
+        "Say you weigh 60 kg (132 lb) and have taken 40 mg a day for 60 days:",
+        {
+          ul: [
+            "**Target:** 60 kg x 120 mg/kg = 7,200 mg.",
+            "**Taken so far:** 60 days x 40 mg = 2,400 mg, which is 40 mg/kg.",
+            "**Still to go:** 4,800 mg. At 40 mg a day, that is 120 more days.",
+          ],
+        },
+        "At 20 mg a day the rest would take **twice as long**. Rest days, dose changes and [missed doses](/guides/missed-accutane-dose) all push the date back, which is why a running total tells you more than [counting weeks](/guides/how-long-does-accutane-take-to-work).",
+        "The milligrams only count if your body absorbs them. A high-fat meal **more than doubled** [the amount absorbed](src:label) compared with an empty stomach, so take every dose with food.",
       ],
     },
     {
@@ -69,36 +76,29 @@ const guide: Guide = {
       ],
     },
     {
-      h: "What moves your finish date",
+      h: "Do you have to reach the number?",
       body: [
-        {
-          photo: "calc-count",
-          alt: "Three glass jars of amber capsules on a shelf, filled to different levels",
-        },
-        "To work it out by hand, use three steps. Here is someone who weighs 60 kg (132 lb) and has taken 40 mg a day for 60 days:",
-        {
-          ul: [
-            "**Target:** 60 kg x 120 mg/kg = 7,200 mg.",
-            "**Taken so far:** 60 days x 40 mg = 2,400 mg, which is 40 mg/kg.",
-            "**Still to go:** 4,800 mg. At 40 mg a day, that is 120 more days.",
-          ],
-        },
-        "At 20 mg a day the rest would take **twice as long**. Rest days, dose changes and [missed doses](/guides/missed-accutane-dose) all push the date back, which is why a running total tells you more than [counting weeks](/guides/how-long-does-accutane-take-to-work).",
-        "There is one thing the milligrams cannot show. Isotretinoin needs food, ideally with some fat in it. The [US label](src:label) reports that a high-fat meal **more than doubled** the amount absorbed compared with an empty stomach. Two people with the same total on paper may not have absorbed the same amount.",
+        "Not necessarily. Dermatologists themselves [do not agree](src:consensus) on it. Some treat to the number. Others stop once your skin has been clear for a while, and [UK guidelines](src:nice) allow for that after **4 to 8 weeks with no new spots**.",
+        "So treat your figure as a reason to talk, not a finish line. If you are close to 120 mg/kg and still breaking out, or clear long before it, ask your dermatologist **what they are aiming for**. Do not raise your own dose to get there faster.",
       ],
     },
     {
       h: "Is 150 better than 120?",
       body: [
-        "Probably not. A [2026 trial](src:totalDoseTrial) gave people with moderate to severe acne a total of either 120 or 150 mg/kg. A year after treatment, acne had come back in **27% of the 120 group and 32% of the 150 group**. That gap is small enough to be chance. It was one clinic and a modest number of people, so it is good evidence but not the last word.",
-        "Falling well short is a different matter. In a [US study of 19,907 people](src:relapseStudy), acne came back less often in those who had taken **a higher total**. Among people who got past 120 mg/kg, the size of the daily dose made no difference.",
+        "Probably not. A [2026 trial](src:totalDoseTrial) compared the two directly. A year after treatment, acne had come back in **27% of the 120 group and 32% of the 150 group**, a gap small enough to be chance. It was a single clinic, so it is good evidence but not the last word.",
+        "Falling well short of 120 is a different matter. In a [US study of nearly 20,000 people](src:relapseStudy), acne came back **more often after a low total**. Once people had passed 120 mg/kg, it made no difference how large their daily dose had been.",
       ],
     },
     {
-      h: "Do you have to reach the number?",
+      h: "Where the 120 to 150 number comes from",
       body: [
-        "Not necessarily. [DermNet](src:dermnet) calls the evidence for a cumulative target **controversial** and describes a trend toward lower doses that ignore body weight. A panel of 20 experts [could not agree](src:consensus) on it either. [UK guidelines](src:nice) aim for 120 to 150 mg/kg, but tell doctors to consider stopping sooner once there have been **no new spots for 4 to 8 weeks**.",
-        "So use your figure to ask better questions. If you are close to 120 mg/kg and still breaking out, or clear long before it, ask your dermatologist **what they are treating to**. Do not raise your own dose to get there faster.",
+        {
+          photo: "calc-weight",
+          alt: "Bare feet stepping onto a flat bathroom scale on a wooden floor",
+          caption: "The benchmark is per kilogram, so two people on the same capsule can have very different finish lines.",
+        },
+        "Older studies followed people for years after treatment and noticed a pattern: acne came back more often in those who had taken less in total. From that came the **120 to 150 mg/kg** target that [a widely cited review](src:review) recommends and many dermatologists still plan around.",
+        "The review walks through an example. A 70 kg patient needs 8,400 mg to reach 120 mg/kg. They take 40 mg a day for the first month, which is 1,200 mg. Then they go up to 60 mg a day. The remaining 7,200 mg takes four more months, so the whole course is **about five months**, even though their skin was clear after three.",
       ],
     },
   ],
@@ -130,7 +130,7 @@ const guide: Guide = {
       a: "No. Low totals are linked with more relapse, but a 2026 trial found no benefit from 150 mg/kg over 120 mg/kg. Do not raise your own dose to reach a number faster.",
     },
   ],
-  sources: ["review", "totalDoseTrial", "relapseStudy", "nice", "aadFaq", "medline", "label", "dermnet", "consensus"],
+  sources: ["review", "totalDoseTrial", "relapseStudy", "nice", "label", "consensus", "aadFaq", "medline"],
 };
 
 export default guide;

@@ -21,7 +21,7 @@ const guide: Guide = {
     "Side effects follow the dose, and the common ones usually clear within a few weeks of stopping.",
   ],
   intro: [
-    "The leaflet that comes with isotretinoin lists chapped lips and seizures in the same small print. It does not make clear **which effects you will probably get**, which are rare, and which cannot wait until Monday. This page sorts them, starting with the urgent ones.",
+    "The leaflet that comes with isotretinoin lists chapped lips and seizures in the same small print. It does not make clear **which effects you will probably get**, which are rare, and which cannot wait until Monday. Here they are, with the urgent ones first.",
   ],
   sections: [
     {
@@ -31,10 +31,10 @@ const guide: Guide = {
           photo: "side-urgent",
           alt: "A hand picking up a phone from a wooden table in a dim hallway",
         },
-        "The patient guide that comes with the [US label](src:label) separates symptoms by what you should do about them. These are the main ones.",
+        "Most side effects can wait for your next visit. These cannot, or should not wait long. The list follows the [patient guide in the US label](src:label).",
         {
           table: {
-            caption: "What to do, based on the Medication Guide in the US label",
+            caption: "Symptoms sorted by what to do. The full leaflet lists more.",
             head: ["What to do", "Symptoms"],
             rows: [
               [
@@ -53,19 +53,19 @@ const guide: Guide = {
           },
         },
         "**Low mood, unusual behavior, thoughts of harming yourself, or a possible pregnancy** also mean stop and call right away. In the US you can call or text 988 at any hour if you are thinking about harming yourself.",
-        "Sources draw the line in different places. [MedlinePlus](src:medline) is stricter and tells you to stop and call for any headache or any joint or muscle pain. If you are not sure which row you are in, **call and ask**.",
+        "Some advice is stricter. [MedlinePlus](src:medline), for one, says to stop and call for any headache or any joint or muscle pain. If you are not sure which row you are in, **call and ask**.",
       ],
     },
     {
-      h: "How common each side effect is",
+      h: "How common is each one?",
       body: [
-        "Some of them have been counted. These figures come from the [US label](src:label), [DermNet](src:dermnet) and a [2008 study of 244 patients](src:flareStudy).",
+        "Dryness is close to certain. Everything else on this list happens to **fewer than half of people**, and most of it to far fewer. The figures come from the [US label](src:label), [DermNet](src:dermnet) and a [2008 study](src:flareStudy).",
         {
           table: {
-            caption: "Figures from the FDA label, DermNet and a 2008 study of 244 patients",
+            caption: "Side effects that have been counted",
             head: ["Side effect", "How common"],
             rows: [
-              ["Dry, cracked lips", "Everyone at 1 mg/kg a day"],
+              ["Dry, cracked lips", "Everyone on a full dose (1 mg/kg a day)"],
               ["Triglycerides (a blood fat) rise a lot", "About 25%"],
               ["Early flare of acne", "32%, severe in 4.5%"],
               ["Muscle and joint symptoms", "About 16% in one trial"],
@@ -75,13 +75,13 @@ const guide: Guide = {
             ],
           },
         },
-        "**Dose makes the biggest difference.** DermNet says nearly everyone has some side effects at 1 mg per kilogram a day, which is 60 mg for someone who weighs 60 kg (132 lb). At a tenth of that, most people have none. Here is [how low-dose treatment works](/guides/low-dose-accutane). Changing brand will not change the list, because [Accutane, Roaccutane and generics](/guides/accutane-vs-roaccutane) are the same medicine.",
+        "**Dose makes the biggest difference.** For someone who weighs 60 kg (132 lb), a full dose is 60 mg a day, and nearly everyone on it has some side effects. At a tenth of that, most people have none. If yours are hard to live with, [a lower dose](/guides/low-dose-accutane) is worth asking about. Changing brand will not help, because [Accutane, Roaccutane and generics](/guides/accutane-vs-roaccutane) are the same medicine.",
       ],
     },
     {
-      h: "The ones nobody warned you about",
+      h: "Hair, nails and other surprises",
       body: [
-        "Dry lips are expected. These surprise people more. Most are a nuisance rather than a danger, and most have something you can do about them.",
+        "Everyone hears about dry lips. Fewer people are told about these, so they can be alarming when they show up. Most are a nuisance rather than a danger.",
         {
           table: {
             caption: "Less talked about effects",
@@ -89,7 +89,7 @@ const guide: Guide = {
             rows: [
               [
                 "Hair thinning",
-                "Usually mild and temporary, says the British Association of Dermatologists.",
+                "Usually mild, and it grows back after treatment.",
                 "Mention it early. Do not wait for the end of the course.",
               ],
               [
@@ -104,17 +104,17 @@ const guide: Guide = {
               ],
               [
                 "A red face",
-                "DermNet lists it among the common skin effects.",
+                "Dry, fragile skin turns red easily.",
                 "Gentle cleanser, moisturizer and daily sunscreen.",
               ],
               [
                 "Aching after exercise",
-                "Listed by the NHS, DermNet and the US label.",
+                "About 1 in 6 people had muscle or joint symptoms in one trial.",
                 "Ease off hard training and tell your prescriber.",
               ],
               [
                 "Tiredness",
-                "Listed by DermNet and MedlinePlus.",
+                "Some people report it, though it has many other causes.",
                 "Mention it, above all if your mood has changed too.",
               ],
               [
@@ -125,11 +125,11 @@ const guide: Guide = {
             ],
           },
         },
-        "For ordinary aches and headaches, the [British Association of Dermatologists](src:bad) says paracetamol (acetaminophen) or ibuprofen can be taken. A **bad headache**, or one with blurred vision or vomiting, is different. That is in the urgent table above.",
+        "For ordinary aches and mild headaches, [acetaminophen (paracetamol) or ibuprofen can be taken](src:bad). A **bad headache**, or one with blurred vision or vomiting, belongs in the urgent table above.",
       ],
     },
     {
-      h: "When they start",
+      h: "When do they start?",
       body: [
         {
           photo: "side-night",
@@ -148,30 +148,24 @@ const guide: Guide = {
       ],
     },
     {
-      h: "What differs between women and men",
+      h: "Is it different for women and men?",
       body: [
-        "Most side effects are the same for everyone. The one that matters most is not: isotretinoin can cause **severe birth defects and miscarriage**. In the US, [iPLEDGE](/guides/ipledge-program) sets the rules on tests and birth control.",
-        {
-          ul: [
-            "Periods can become irregular or heavy.",
-            "Vaginal dryness has been reported.",
-            "Erection problems, lower sex drive and, rarely, breast tissue growth in men have been reported. Whether isotretinoin is the cause is not settled.",
-          ],
-        },
+        "Mostly not, with one exception that matters more than everything else on this page. Isotretinoin can cause **severe birth defects and miscarriage**, so anyone who can become pregnant has extra rules to follow. In the US those rules are called [iPLEDGE](/guides/ipledge-program).",
+        "Sexual side effects have been reported in both: vaginal dryness in women, erection problems and, rarely, breast tissue growth in men, and lower sex drive. They are uncommon, and [whether isotretinoin causes them is not settled](/guides/accutane-long-term-side-effects). Tell your prescriber if it happens to you.",
       ],
     },
     {
-      h: "What about mood?",
+      h: "Does it cause depression?",
       body: [
-        "Large studies are reassuring. A [2024 analysis of 25 studies](src:moodMeta) covering 1.6 million people found **no higher risk** of depression or other psychiatric conditions in people on isotretinoin than in people who were not. The [American Academy of Dermatology](src:aadSkin) reads the evidence the same way.",
-        "An average cannot tell you what will happen to one person, though. The US label still warns about depression and suicidal thoughts, because individual reports exist. If you have had depression before, tell your prescriber before you start.",
-        "The practical step is to **tell someone close to you** that you have started, and ask them to speak up if you seem different. A change in mood is often easier to see from outside.",
+        "Large studies say probably not. An [analysis of 25 studies](src:moodMeta) covering 1.6 million people found **no higher risk** of depression or other psychiatric conditions on isotretinoin.",
+        "That is an average, though, and it cannot promise anything about one person. Individual cases of depression and suicidal thoughts have been reported, and the US label still warns about them. If you have had depression before, say so before you start.",
+        "Whoever you are, **tell someone close to you** that you are taking it, and ask them to speak up if you seem different. They may notice before you do.",
       ],
     },
     {
-      h: "What happens after you stop",
+      h: "Do they go away?",
       body: [
-        "The common ones usually fade **within a few weeks** of the last dose. A small number have been reported to last, and the honest answer is that nobody knows how often. That has its own page: [long-term side effects](/guides/accutane-long-term-side-effects).",
+        "The common ones usually fade **within a few weeks** of the last dose. A small number of people have reported effects that lasted longer, and nobody knows exactly how often that happens. If you are worried about that, read [what clears and what can last](/guides/accutane-long-term-side-effects).",
       ],
     },
   ],
@@ -184,15 +178,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "What is the most common side effect of Accutane?",
-      a: "Dry, cracked lips. DermNet says it affects everyone taking 1 mg per kilogram a day. Dry skin, eyes and nose are common too.",
-    },
-    {
-      q: "When do Accutane side effects start?",
-      a: "It depends on the effect. An acne flare comes in the first 1 to 2 months if it comes at all, dryness follows the dose, and night vision can change suddenly at any time.",
-    },
-    {
-      q: "Do Accutane side effects go away?",
-      a: "Common side effects usually resolve a few weeks after stopping. Some, such as changes in night vision, have been reported to last in a small number of people.",
+      a: "Dry, cracked lips. At a full dose of 1 mg per kilogram a day, everyone gets them. Dry skin, eyes and nose are common too.",
     },
     {
       q: "Does Accutane cause hair loss?",

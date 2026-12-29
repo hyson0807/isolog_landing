@@ -22,14 +22,14 @@ const guide: Guide = {
     "Put moisturizer on damp skin, and stop scrubs, acids and acne creams while you are on isotretinoin.",
   ],
   intro: [
-    "By week two you own four lip balms and none of them work. The trouble is often **what is in them**. Isotretinoin turns down the oil your skin makes, which leaves lips unprotected, and a balm with mint or fragrance irritates them further. What helps is plain, cheap and used often. Here is what to use on your lips, skin, eyes and nose, and when dryness needs a doctor.",
+    "By week two you own four lip balms and none of them work. The trouble is often what is in them. Isotretinoin turns down the oil your skin makes, which leaves lips unprotected, and a balm with mint or fragrance irritates them further. What helps is **plain, cheap and used often**.",
   ],
   sections: [
     {
       h: "Lips: plain, thick and often",
       body: [
-        "The [American Academy of Dermatology](src:aadSkin) gives two rules. Indoors, use **petroleum jelly** through the day and again before bed. Outdoors, switch to a lip balm with SPF 30 or higher. Start before they crack, because it is easier to protect lips than to heal them.",
-        "Then check the ingredients in what you already have. A [UK hospital skin-care leaflet](src:berkshire) says to avoid lip products that contain any of these:",
+        "Indoors, use **petroleum jelly** [through the day and again before bed](src:aadSkin). Outdoors, switch to a lip balm with SPF 30 or higher. Start before your lips crack, because protecting them is easier than healing them.",
+        "Then check the balms you already own. Put away any that [contain these](src:berkshire):",
         {
           ul: [
             "Menthol, camphor or eucalyptus, which are what makes a balm tingle.",
@@ -42,12 +42,12 @@ const guide: Guide = {
       ],
     },
     {
-      h: "A day of looking after dry skin",
+      h: "A simple daily routine",
       body: [
-        "You do not need many products. This covers the advice from the American Academy of Dermatology, DermNet and the UK leaflet in one place.",
+        "Four products cover it: a gentle cleanser, a moisturizer, sunscreen and petroleum jelly. **How often** you use them matters more than which brand you buy.",
         {
           table: {
-            caption: "A simple routine during treatment",
+            caption: "What to do, and when",
             head: ["When", "What to do"],
             rows: [
               ["Morning", "Gentle cleanser, moisturizer on damp skin, sunscreen, lip balm with SPF."],
@@ -67,7 +67,7 @@ const guide: Guide = {
           photo: "lips-moisturise",
           alt: "Hands pressing white cream onto a damp forearm beside a sink",
         },
-        "Timing matters more than price. Moisturizer works best **while your skin is still damp**, so put it on right after washing. DermNet adds that showers should be short and cool, without soap.",
+        "Moisturizer works best **while your skin is still damp**, so put it on right after washing. Keep showers [short and cool, without soap](src:dermnet).",
         {
           ul: [
             "Look for **ceramides, glycerin or hyaluronic acid**, and for “non-comedogenic” on the label.",
@@ -85,8 +85,8 @@ const guide: Guide = {
           photo: "lips-eyes",
           alt: "Eyeglasses, an eye drop bottle and a contact lens case on a bedside table",
         },
-        "Dry eyes can make **contact lenses** uncomfortable. Artificial tears or saline drops help, and glasses are an easy fallback. DermNet advises against starting contact lenses for the first time during treatment. The US label says to stop isotretinoin and call your doctor if your eyes are **painful or constantly dry**.",
-        "For a dry nose, use a moisturizing nasal spray, or dab a very small amount of petroleum jelly **just inside the nostril**. Dermatologists suggest a squeeze tube over a tub, so you are not carrying germs from the jar to your nose. Treating dryness early can prevent nosebleeds.",
+        "For dry eyes, use artificial tears or saline drops. Contact lenses may become uncomfortable, so keep a pair of glasses handy, and do not start lenses for the first time during treatment. If your eyes are **painful or constantly dry**, [stop isotretinoin and call your doctor](src:label).",
+        "For a dry nose, use a moisturizing nasal spray, or dab a very small amount of petroleum jelly **just inside the nostril**. Buy it in a squeeze tube, because fingers carry germs into a tub. Treating dryness early can prevent nosebleeds.",
       ],
     },
     {
@@ -101,13 +101,13 @@ const guide: Guide = {
             "Skin is blistering or peeling, or you have sores in your mouth or eyes. **Stop taking it and call right away.**",
           ],
         },
-        "Often the answer is simple. DermNet lists **a lower dose** first among the ways to treat dryness, and a prescriber can also give you a stronger cream for inflamed patches.",
+        "There is usually something they can do. **A lower dose** often helps, and inflamed patches can be treated with a prescription cream.",
       ],
     },
     {
       h: "When does it stop?",
       body: [
-        "Dryness lasts as long as you take isotretinoin, and eases **within a few weeks** of the last dose. In between it moves with your dose and with the weather, so a bad week in January may have more to do with the heating than with your capsules. [Logging it next to each dose](/guides/how-to-track-accutane-side-effects) helps you tell which.",
+        "Dryness lasts as long as you take isotretinoin, and eases **within a few weeks** of the last dose. In between, it gets better and worse with your dose and with the weather. If you [log it next to each dose](/guides/how-to-track-accutane-side-effects), you can tell which one is to blame.",
       ],
     },
   ],
@@ -118,10 +118,6 @@ const guide: Guide = {
     screen: "home",
   },
   faqs: [
-    {
-      q: "How long do dry lips last on Accutane?",
-      a: "Usually for as long as you take it. Dryness generally eases in the weeks after the course ends.",
-    },
     {
       q: "What lip balm is best on isotretinoin?",
       a: "Plain petroleum jelly or a fragrance-free ointment, used several times a day and before bed. Outdoors, use a lip balm with SPF 30 or higher. Avoid menthol, camphor and salicylic acid, which can irritate.",

@@ -21,7 +21,7 @@ const guide: Guide = {
     "Never take two doses to catch up. Every source agrees on that.",
   ],
   intro: [
-    "It is 11 pm, you are in bed, and you cannot remember whether you took it. Or you know you did not. **One missed dose changes very little.** The one thing to avoid is taking two to make up for it. Here is what to do tonight, and what to do if you have missed several.",
+    "It is 11 pm, you are in bed, and you cannot remember whether you took it. Or you know you did not. **One missed dose changes very little.** The one thing to avoid is taking two to make up for it.",
   ],
   sections: [
     {
@@ -31,7 +31,7 @@ const guide: Guide = {
           photo: "missed-two",
           alt: "Two amber capsules side by side on dark slate, one of them in shadow",
         },
-        "The advice depends slightly on where you live. Follow the leaflet in your own pack if it says something different.",
+        "If you know you missed it, the advice depends slightly on where you live. Follow the leaflet in your own pack if it says something different.",
         {
           table: {
             caption: "Official advice on a missed dose of isotretinoin",
@@ -48,10 +48,10 @@ const guide: Guide = {
       ],
     },
     {
-      h: "What one missed dose does to your course",
+      h: "Does one missed dose matter?",
       body: [
-        "A course works as a running total, so a gap does not reset it. A missed dose is simply not added to your [cumulative dose](/guides/accutane-cumulative-dose-calculator), so the finish moves back **by about one dose**. If you take 40 mg a day and miss three days in a month, you are 120 mg behind, or three days.",
-        "Missing often is different. A [US study of 19,907 people](src:relapseStudy) linked a **lower total** with acne coming back more often. If you miss one dose in every four, a six-month course is really four and a half months of medicine.",
+        "Hardly. A gap does not reset your course. The missed capsule is simply not added to your [total dose](/guides/accutane-cumulative-dose-calculator), so you finish **about one dose later**. Miss three days in a month and you are three days behind.",
+        "Missing often is different. If you skip one dose in every four, a six-month course is really **four and a half months of medicine**, and acne [comes back more often](src:relapseStudy) after a lower total.",
       ],
     },
     {
@@ -69,18 +69,18 @@ const guide: Guide = {
       ],
     },
     {
-      h: "Why people miss, and what fixes it",
+      h: "How to stop missing doses",
       body: [
         {
           photo: "missed-routine",
           alt: "Breakfast with toast, eggs, butter and milk, and one capsule in a small dish",
           caption: "A meal with some fat in it is both a reminder and the right way to take the capsule.",
         },
-        "The easiest fix is to tie the capsule to **a meal you never skip**. You need the food anyway: the [British Association of Dermatologists](src:bad) says isotretinoin works best with a main meal, or with a drink that contains some fat such as milk.",
+        "Tie the capsule to **a meal you never skip**. You need the food anyway, because isotretinoin [works best with a main meal](src:bad) or a drink that contains some fat, such as milk.",
         {
           ul: [
-            "Keep it where you eat. [MedlinePlus](src:medline) says to store it away from heat and moisture, so not in the bathroom.",
-            "If your plan is [every other day](/guides/low-dose-accutane), set a reminder that knows that. A daily alarm you ignore half the time soon gets ignored all the time.",
+            "Keep it where you eat, [not in the bathroom](src:medline), where heat and moisture can get to it.",
+            "If your plan is [every other day](/guides/low-dose-accutane), set a reminder that knows that. If a daily alarm is wrong half the time, you will stop listening to it.",
             "Mark it the moment you take it. Then you never have to wonder at 11 pm.",
           ],
         },
@@ -97,14 +97,6 @@ const guide: Guide = {
     {
       q: "Should I take two Accutane pills if I missed one?",
       a: "No. Both the NHS and MedlinePlus say not to take a double dose to make up for a missed one.",
-    },
-    {
-      q: "Will missing one dose of Accutane ruin my progress?",
-      a: "No. It only delays your cumulative total by one dose. Tell your dermatologist if you miss doses often.",
-    },
-    {
-      q: "What if I missed a week of Accutane?",
-      a: "Do not take extra to catch up. Call your prescriber before you restart, especially if a side effect was the reason. If you can become pregnant, keep using contraception through the gap.",
     },
     {
       q: "Does it matter what time I take isotretinoin?",
