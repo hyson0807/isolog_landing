@@ -28,4 +28,4 @@ That is all. The `/guides` index, the sitemap, related links, breadcrumbs and th
 
 ## Interactive blocks
 
-A guide can set `tool` to render a component under its lede. Tools live in `components/guides/` and are mapped in `app/guides/[slug]/page.tsx`.
+A guide can set `tool` to open the page with a component; its lede then follows the tool. Tools live in `components/guides/` and are mapped in `app/guides/[slug]/page.tsx`.

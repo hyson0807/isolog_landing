@@ -4,17 +4,17 @@ const guide: Guide = {
   slug: "accutane-cumulative-dose-calculator",
   category: "Dosing",
   published: "2026-12-23",
-  updated: "2026-12-24",
-  title: "Accutane (Isotretinoin) Cumulative Dose Calculator",
-  h1: "Accutane cumulative dose calculator",
+  updated: "2026-12-29",
+  title: "Accutane Calculator: Cumulative Dose & Timeline",
+  h1: "Accutane dose calculator",
   // Search Console (Sep to Dec 2026) showed this whole family of queries
   // landing on page 6 or 7: accutane calculator, dose / dosage / dosing
   // calculator, isotretinoin (cumulative) dose calculator.
   description:
-    "Free Accutane (isotretinoin) dosage calculator: get your cumulative dose target in mg from your weight, and the days left at your daily dose.",
+    "Free isotretinoin (Accutane) dosage calculator. Add your weight, dose and start date to see your mg/kg so far and when you reach 120 to 150 mg/kg.",
   summary:
-    "Enter your weight and daily dose to see a target range and how many days are left.",
-  lede: "Your cumulative dose is every milligram of isotretinoin you have taken over the whole course, added up. Dermatologists often plan a course around a total per kilogram of body weight. This calculator shows what that range looks like for you and how long it takes to get there.",
+    "Enter your weight, dose and start date to see when you reach the usual range.",
+  lede: "Your cumulative dose is every milligram of isotretinoin you have taken over the whole course, added up. Dermatologists often plan a course around a total per kilogram of body weight. This calculator adds up your doses and shows when you would reach that range.",
   tool: "cumulative-dose",
   sections: [
     {
@@ -60,6 +60,10 @@ const guide: Guide = {
     },
   ],
   faqs: [
+    {
+      q: "How long will I be on Accutane?",
+      a: "It depends on your weight, dose and schedule. At 40 mg a day, a 60 kg person reaches the common 120 to 150 mg/kg benchmark in 180 to 225 days, about 6 to 7 months. Your dermatologist decides when your course ends.",
+    },
     {
       q: "How do I calculate my Accutane cumulative dose?",
       a: "Multiply your weight in kilograms by the target in mg/kg. At the common 120 to 150 mg/kg benchmark, a 70 kg person gets 8,400 to 10,500 mg. To see how far along you are, add up every dose you have taken.",

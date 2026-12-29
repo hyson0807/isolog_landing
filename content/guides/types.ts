@@ -21,7 +21,7 @@ export type Guide = {
   summary: string;
   /** Opening paragraph: answer the question in the first two sentences. */
   lede: string;
-  /** Optional interactive block rendered under the lede. */
+  /** Optional interactive block. It opens the page, and the lede moves below it. */
   tool?: "cumulative-dose";
   /**
    * `p` and `ul` text may link to other pages with [label](/path). Link the

@@ -127,13 +127,39 @@ export default async function GuidePage({ params }: Props) {
     ],
   };
 
+  const intro = (
+    <>
+      <p className="mt-5 text-lg leading-relaxed text-ink-2">
+        {guide.lede}
+      </p>
+      <p className="mt-6 text-sm text-ink-3">
+        By the{" "}
+        <Link href="/about" className={LINK}>
+          maker of IsoLog
+        </Link>
+        . Last updated{" "}
+        <time dateTime={guide.updated}>
+          {formatGuideDate(guide.updated)}
+        </time>
+        . General information, not medical advice
+      </p>
+    </>
+  );
+
   return (
     <>
       <Header />
       <main className="flex-1">
         <article>
-          <header className="border-b border-line">
-            <div className="mx-auto max-w-3xl px-5 pb-12 pt-10 sm:px-8 lg:pb-16 lg:pt-14">
+          {/* A guide with a tool opens on the tool; its lede follows below. */}
+          <header className={Tool ? "" : "border-b border-line"}>
+            <div
+              className={
+                Tool
+                  ? "mx-auto max-w-3xl px-5 pt-6 sm:px-8 lg:pt-12"
+                  : "mx-auto max-w-3xl px-5 pb-12 pt-10 sm:px-8 lg:pb-16 lg:pt-14"
+              }
+            >
               <nav aria-label="Breadcrumb" className="text-sm text-ink-3">
                 <Link href="/" className="transition-colors duration-150 hover:text-ink">
                   Home
@@ -152,32 +178,23 @@ export default async function GuidePage({ params }: Props) {
                 </span>
                 <span className="text-ink-2">{guide.category}</span>
               </nav>
-              <h1 className="mt-5 text-balance text-4xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl">
+              <h1 className={`text-balance font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-5xl ${
+                  Tool ? "mt-3 text-[32px]" : "mt-5 text-4xl"
+                }`}>
                 {guide.h1}
               </h1>
-              <p className="mt-5 text-lg leading-relaxed text-ink-2">
-                {guide.lede}
-              </p>
-              <p className="mt-6 text-sm text-ink-3">
-                By the{" "}
-                <Link href="/about" className={LINK}>
-                  maker of IsoLog
-                </Link>
-                . Last updated{" "}
-                <time dateTime={guide.updated}>
-                  {formatGuideDate(guide.updated)}
-                </time>
-                . General information, not medical advice
-              </p>
+              {Tool ? (
+                <div className="mt-5 lg:mt-7">
+                  <Tool />
+                </div>
+              ) : (
+                intro
+              )}
             </div>
           </header>
 
           <div className="mx-auto max-w-3xl px-5 py-12 sm:px-8 lg:py-16">
-            {Tool && (
-              <div className="mb-12">
-                <Tool />
-              </div>
-            )}
+            {Tool && <div className="mb-12 [&>p:first-child]:mt-0">{intro}</div>}
 
             <div className="space-y-12">
               {guide.sections.map((s) => (
