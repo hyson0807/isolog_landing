@@ -10,7 +10,7 @@ import MobileNav from "./MobileNav";
 const NAV = [
   { href: "/guides/accutane-cumulative-dose-calculator", label: "Calculator" },
   { href: "/guides", label: "Guides" },
-  { href: "/#faq", label: "FAQ" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 // The header slides away while you scroll down and comes back as soon as you

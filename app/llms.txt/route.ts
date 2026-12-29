@@ -14,7 +14,8 @@ IsoLog is a personal tracking tool. It does not provide medical advice, diagnosi
 
 ## App
 
-- [Home](${SITE_URL}): features, free and Pro plans, FAQ
+- [Home](${SITE_URL}): features, free and Pro plans
+- [FAQ](${SITE_URL}/faq): using the app, price and Pro, records and privacy
 - [Accutane tracker guide](${SITE_URL}/accutane-tracker): what to track, and how an app compares with notes, a spreadsheet or a general pill reminder
 - [Accutane community](${SITE_URL}/accutane-community): Reddit, forums, support groups and the IsoLog community compared
 - [About IsoLog](${SITE_URL}/about): who makes it and how the guides are written

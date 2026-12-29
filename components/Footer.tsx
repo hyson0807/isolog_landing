@@ -36,6 +36,9 @@ export default function Footer() {
             <Link href="/accutane-community" className={LINK}>
               Accutane community
             </Link>
+            <Link href="/faq" className={LINK}>
+              FAQ
+            </Link>
             <Link href="/about" className={LINK}>
               About
             </Link>

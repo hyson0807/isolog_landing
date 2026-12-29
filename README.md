@@ -8,6 +8,7 @@ Marketing landing page for [IsoLog](https://apps.apple.com/app/id6756465278) —
 - `/accutane-tracker` — tracker guide, comparison of tracking methods, personal account
 - `/accutane-community` — Reddit, forums and the IsoLog community compared
 - `/guides`, `/guides/<slug>` — search-facing articles, see `content/guides/README.md`
+- `/faq` — questions about the app, from `content/faq.ts` (items marked `home` also show on `/`); medicine questions link to guides
 - `/about` — who makes IsoLog and how the guides are written
 - `/llms.txt` — plain-text site summary, generated from the guides
 - `/privacy` — Privacy Policy
