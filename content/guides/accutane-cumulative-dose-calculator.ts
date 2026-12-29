@@ -22,10 +22,10 @@ const guide: Guide = {
   takeaways: [
     "Your cumulative dose is every milligram you have taken over the whole course, added up.",
     "A common benchmark is 120 to 150 mg per kilogram of body weight. At 60 kg that is 7,200 to 9,000 mg.",
-    "It is a planning figure. Dermatologists do not all use it, and yours may aim for clear skin instead.",
+    "In a 2026 trial, going up to 150 mg/kg did no better than stopping at 120. Your dermatologist decides which target fits you, if any.",
   ],
   intro: [
-    "You ask how much longer you will be on isotretinoin, and the answer comes back in milligrams per kilogram. That number is your **cumulative dose**: everything you have swallowed since day one, added together. The calculator above does the adding. This page explains what the result means, and what it does not.",
+    "You ask how much longer you will be on isotretinoin, and the answer comes back in milligrams per kilogram. That number is your **cumulative dose**: everything you have taken since day one, added up and divided by your weight. The calculator above does the math. This page explains what the result means, and what it does not.",
   ],
   tool: "cumulative-dose",
   sections: [
@@ -75,15 +75,30 @@ const guide: Guide = {
           photo: "calc-count",
           alt: "Three glass jars of amber capsules on a shelf, filled to different levels",
         },
-        "The sum is simple: divide what is left by what you take per day. At 40 mg a day, 7,200 mg takes 180 days. At 20 mg a day it takes **twice as long**. Rest days, dose changes and [missed doses](/guides/missed-accutane-dose) all push the date back, which is why a running total tells you more than [counting weeks](/guides/how-long-does-accutane-take-to-work).",
+        "To work it out by hand, use three steps. Here is someone who weighs 60 kg (132 lb) and has taken 40 mg a day for 60 days:",
+        {
+          ul: [
+            "**Target:** 60 kg x 120 mg/kg = 7,200 mg.",
+            "**Taken so far:** 60 days x 40 mg = 2,400 mg, which is 40 mg/kg.",
+            "**Still to go:** 4,800 mg. At 40 mg a day, that is 120 more days.",
+          ],
+        },
+        "At 20 mg a day the rest would take **twice as long**. Rest days, dose changes and [missed doses](/guides/missed-accutane-dose) all push the date back, which is why a running total tells you more than [counting weeks](/guides/how-long-does-accutane-take-to-work).",
         "There is one thing the milligrams cannot show. Isotretinoin needs food, ideally with some fat in it. The [US label](src:label) reports that a high-fat meal **more than doubled** the amount absorbed compared with an empty stomach. Two people with the same total on paper may not have absorbed the same amount.",
+      ],
+    },
+    {
+      h: "Is 150 better than 120?",
+      body: [
+        "Probably not. A [2026 trial](src:totalDoseTrial) gave people with moderate to severe acne a total of either 120 or 150 mg/kg. A year after treatment, acne had come back in **27% of the 120 group and 32% of the 150 group**. That gap is small enough to be chance. It was one clinic and a modest number of people, so it is good evidence but not the last word.",
+        "Falling well short is a different matter. In a [US study of 19,907 people](src:relapseStudy), acne came back less often in those who had taken **a higher total**. Among people who got past 120 mg/kg, the size of the daily dose made no difference.",
       ],
     },
     {
       h: "Do you have to reach the number?",
       body: [
-        "Not necessarily. [DermNet](src:dermnet) calls the evidence for a cumulative target **controversial** and describes a trend toward lower doses that ignore body weight. When 20 experts were asked in 2024, [they could not agree](src:consensus) either: some plan to a total, others treat until the skin is clear and then a little longer.",
-        "So use the figure to ask better questions. If you are close to 120 mg/kg and still breaking out, or clear long before it, ask your dermatologist **what they are treating to**. Do not raise your own dose to get there faster.",
+        "Not necessarily. [DermNet](src:dermnet) calls the evidence for a cumulative target **controversial** and describes a trend toward lower doses that ignore body weight. A panel of 20 experts [could not agree](src:consensus) on it either. [UK guidelines](src:nice) aim for 120 to 150 mg/kg, but tell doctors to consider stopping sooner once there have been **no new spots for 4 to 8 weeks**.",
+        "So use your figure to ask better questions. If you are close to 120 mg/kg and still breaking out, or clear long before it, ask your dermatologist **what they are treating to**. Do not raise your own dose to get there faster.",
       ],
     },
   ],
@@ -112,10 +127,10 @@ const guide: Guide = {
     },
     {
       q: "Is a higher cumulative dose always better?",
-      a: "No. Reviews link very low totals with more relapse, but the target is individual. Do not raise your own dose to reach a number faster.",
+      a: "No. Low totals are linked with more relapse, but a 2026 trial found no benefit from 150 mg/kg over 120 mg/kg. Do not raise your own dose to reach a number faster.",
     },
   ],
-  sources: ["review", "aadFaq", "medline", "label", "dermnet", "consensus"],
+  sources: ["review", "totalDoseTrial", "relapseStudy", "nice", "aadFaq", "medline", "label", "dermnet", "consensus"],
 };
 
 export default guide;

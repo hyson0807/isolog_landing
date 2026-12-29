@@ -21,7 +21,7 @@ const guide: Guide = {
     "Drinking can also distort a blood test. The US label asks for at least 36 hours without alcohol first.",
   ],
   intro: [
-    "A course lasts months, so sooner or later there is a birthday, a wedding or a Friday. The leaflet says to be careful and a friend says they drank the whole way through. **The safest answer is not to drink**, but the official sources are not word for word the same, and the reasons behind them are worth knowing.",
+    "A course lasts months, so sooner or later there is a birthday, a wedding or a Friday. The leaflet says to be careful, and a friend says they drank the whole way through. **The safest answer is not to drink.** Official sources differ on how strict to be, though, so here is what each one says, why it matters, and what to do if you already had a drink.",
   ],
   sections: [
     {
@@ -46,6 +46,7 @@ const guide: Guide = {
             ],
           },
         },
+        "Fourteen UK units is less than it sounds. The [NHS](src:nhsUnits) puts it at about **6 pints of average-strength beer or 10 small glasses of lower-strength wine** across a whole week. It is an upper limit for healthy adults, not a target for someone on isotretinoin.",
         "Your own prescriber can be stricter than any of these, and has a reason to be if your **blood results** are already raised.",
       ],
     },
@@ -66,6 +67,20 @@ const guide: Guide = {
       body: [
         "This is the detail most people have not heard. The US label says blood fats should be measured fasting, and that **at least 36 hours** should pass after drinking alcohol. A few drinks on Saturday night can still be in Monday morning's numbers.",
         "If you did drink, say so when you book or when the blood is taken. It is **easier to move a test** than to explain a strange result.",
+      ],
+    },
+    {
+      h: "If you already had a drink",
+      body: [
+        "One drink is not a reason to panic. None of the sources above describes a single drink as an emergency.",
+        {
+          ul: [
+            "**Take your next dose as usual**, with food, unless your prescriber has told you otherwise.",
+            "**Write down the date and roughly how much.** It helps your prescriber read your next blood test.",
+            "**Stop taking isotretinoin and call your doctor right away** if you get severe stomach pain, vomiting, dark urine, or yellow skin or eyes. Those can be signs of a problem with the liver or pancreas.",
+          ],
+        },
+        "If you find it hard to stop at one, or you drink most days, tell your prescriber. They ask because it changes how closely they need to watch your blood tests.",
       ],
     },
     {
@@ -95,7 +110,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "Can I have one drink on Accutane?",
-      a: "The NHS advice is that it is best not to drink while taking isotretinoin. Whether an occasional drink is acceptable for you is a question for your prescriber, who can see your blood results.",
+      a: "The NHS says it is best not to drink at all. Other sources, such as DermNet and the British Association of Dermatologists, say to keep it minimal. Ask your prescriber, who can see your blood results.",
     },
     {
       q: "Why is alcohol a problem with isotretinoin?",
@@ -106,7 +121,7 @@ const guide: Guide = {
       a: "There is no single official waiting period for alcohol. Ask your prescriber, especially if your blood tests were raised during treatment.",
     },
   ],
-  sources: ["nhs", "medline", "dermnet", "label", "bad"],
+  sources: ["nhs", "bad", "dermnet", "medline", "label", "nhsUnits"],
 };
 
 export default guide;

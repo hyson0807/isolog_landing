@@ -16,12 +16,12 @@ const guide: Guide = {
     text: "Low dose:\nless per day, for longer",
   },
   takeaways: [
-    "Low dose usually means about 0.1 to 0.5 mg per kilogram a day, or a capsule only on some days.",
-    "Side effects are milder. In studies, more people needed treatment again afterward.",
-    "The US label says long-term use, even at low doses, has not been studied and is not recommended.",
+    "Low dose usually means about 0.1 to 0.5 mg per kilogram a day. For someone who weighs 60 kg (132 lb), that is 6 to 30 mg.",
+    "For moderate acne, studies found results close to a standard dose, with milder side effects and a longer course.",
+    "The main risk is stopping at a low total. That is when acne comes back more often.",
   ],
   intro: [
-    "Someone online takes 10 mg every other day and barely gets dry lips. You are on 40 mg a day and your face is peeling. It is fair to ask why. **Low-dose isotretinoin** is a real option that many dermatologists use, and it comes with a trade that is worth understanding before you ask for it.",
+    "Someone online takes 10 mg a day and barely gets dry lips. You are on 40 mg and your face is peeling. It is fair to ask why. **Low-dose isotretinoin** is a real option that many dermatologists use. This page covers what you gain, what you give up, and what to ask before you bring it up.",
   ],
   sections: [
     {
@@ -32,8 +32,56 @@ const guide: Guide = {
           alt: "Seven small dishes in a row, every other one holding a single capsule",
           caption: "On some low-dose plans, most of the change is in how often you take it.",
         },
-        "Conventional dosing is roughly 0.5 to 1 mg per kilogram of body weight a day. An [expert consensus](src:consensus) puts low dose at **0.1 to 0.5 mg/kg a day**. For someone who weighs 60 kg, that is 6 to 30 mg a day, compared with 30 to 60 mg.",
+        "Doses are set by body weight, in milligrams per kilogram (mg/kg). A standard dose is roughly 0.5 to 1 mg/kg a day. An [expert consensus](src:consensus) puts low dose at **0.1 to 0.5 mg/kg a day**.",
+        {
+          table: {
+            caption: "What that means in milligrams a day",
+            head: ["Body weight", "Low dose", "Standard dose"],
+            rows: [
+              ["50 kg (110 lb)", "5 to 25 mg", "25 to 50 mg"],
+              ["60 kg (132 lb)", "6 to 30 mg", "30 to 60 mg"],
+              ["70 kg (154 lb)", "7 to 35 mg", "35 to 70 mg"],
+              ["80 kg (176 lb)", "8 to 40 mg", "40 to 80 mg"],
+            ],
+          },
+        },
         "Some plans go by the calendar instead. [DermNet](src:dermnet) notes that some patients need only a small dose **once or twice a week**, and that the general trend has been toward lower doses such as 10 mg a day, whatever the person weighs.",
+      ],
+    },
+    {
+      h: "Does it work?",
+      body: [
+        "For moderate acne, the studies are encouraging. Most are small, and they measure different things, so compare them loosely.",
+        {
+          table: {
+            caption: "What low-dose studies found",
+            head: ["Study", "Dose", "Result"],
+            rows: [
+              [
+                "150 people, Malaysia, 2017",
+                "10 mg a day for everyone",
+                "All cleared, after 24 weeks on average. There was no comparison group.",
+              ],
+              [
+                "60 people, Korea, 2011",
+                "0.25 to 0.4 mg/kg a day",
+                "Similar results to a standard dose, and the most satisfied patients.",
+              ],
+              [
+                "388 people, China, 2024",
+                "0.2 to 0.4 mg/kg a day, up to a total of 120 mg/kg",
+                "90% cleared. The course took 13.5 months on average. About 11% relapsed within a year.",
+              ],
+              [
+                "About 50 people with severe acne, 1984",
+                "0.1 mg/kg a day",
+                "It cleared acne as well as higher doses, but 42% needed treatment again.",
+              ],
+            ],
+          },
+        },
+        "Links: [Malaysia](src:tenMgStudy), [Korea](src:threeRegimens), [China](src:lowDoseCohort), [1984 study](src:doseResponse).",
+        "Read the last two rows together. In China people took a small dose for a long time and reached a full total, and few relapsed. In the 1984 study the daily dose was tiny and many relapsed. **A low daily dose and a low total are different things**, and the total seems to matter more for whether acne comes back.",
       ],
     },
     {
@@ -49,22 +97,28 @@ const guide: Guide = {
         {
           photo: "low-path",
           alt: "A narrow footpath winding up a long green hill",
-          caption: "The same hill, a gentler path, and a longer walk.",
         },
-        "The [US label](src:label) describes studies that compared 0.1, 0.5 and 1 mg/kg a day. All three cleared acne at first, but **more people needed treatment again** after the lower doses.",
-        "Time is the other cost. To reach the same [cumulative dose](/guides/accutane-cumulative-dose-calculator), half the daily dose takes twice as long. Experts in the 2024 consensus preferred conventional dosing for severe nodular acne, and accepted low dose for **moderate or stubborn mild acne**.",
-        "Staying on it for years is a separate question. DermNet says isotretinoin may be prescribed for years, usually at a low dose. The US label says long-term use, even in low doses, **has not been studied and is not recommended**. Both are true at once, which is why a long plan needs a dermatologist who keeps checking it. More on that in [long-term side effects](/guides/accutane-long-term-side-effects).",
+        "**Time.** To reach the same [cumulative dose](/guides/accutane-cumulative-dose-calculator), half the daily dose takes twice as long. That also means more months of blood tests, sun care and, for people who can become pregnant, pregnancy tests and contraception.",
+        "**Strength for severe acne.** The same expert consensus preferred standard dosing for severe acne and accepted low dose for moderate or persistent acne.",
+        "**Certainty, if you stay on it for years.** DermNet says isotretinoin may be prescribed for years, usually at a low dose. The [US label](src:label) says long-term use, even in low doses, has not been studied and is not recommended. A long plan needs a dermatologist who keeps checking whether you still need it. More on that in [long-term side effects](/guides/accutane-long-term-side-effects).",
+      ],
+    },
+    {
+      h: "What about every other day, or less?",
+      body: [
+        "This is where the evidence gets thin. In a [trial of two schedules](src:alternateDay), 20 mg **every other day** worked well for moderate acne, while 20 mg every day was the better choice for severe acne.",
+        "Taking it for one week in every four did worse. In the Korean study above it was **less effective than either daily plan**. We found no trials of one capsule every third or fourth day. Some dermatologists do prescribe widely spaced doses, so if that is your plan, ask what it is meant to do: clear your acne, or keep clear skin clear.",
       ],
     },
     {
       h: "How to bring it up",
       body: [
-        "Do not cut your own dose and report it later. Ask first, with specifics, because **what bothers you** is what your dermatologist can adjust.",
+        "Do not cut your own dose and report it later. Ask first, and be specific about **what bothers you**, because that is what your dermatologist can adjust.",
         {
           ul: [
             "Which side effect is making this hard, and how many days a week?",
             "Is my type of acne one where a lower dose works well?",
-            "How much longer would the course be?",
+            "How much longer would the course be, and would we still aim for a total?",
             "What would we do if it came back?",
           ],
         },
@@ -81,18 +135,22 @@ const guide: Guide = {
   faqs: [
     {
       q: "Does low-dose Accutane work?",
-      a: "It can, particularly for milder acne, with fewer side effects. Reviews link low cumulative totals with more relapse, so courses tend to run longer.",
+      a: "For moderate acne, small studies found results close to a standard dose, with fewer side effects. It takes longer, and stopping at a low total dose is linked with more relapse.",
     },
     {
       q: "What is considered a low dose of isotretinoin?",
       a: "Expert guidance describes low dose as around 0.1 to 0.5 mg per kilogram per day, compared with 0.5 to 1 mg/kg per day for conventional dosing.",
     },
     {
+      q: "Is 10 mg of Accutane a day enough?",
+      a: "It was in one study of 150 people in Malaysia, where everyone cleared after 24 weeks on average, but there was no comparison group. Whether it is enough for you depends on your weight and how severe your acne is, so ask your dermatologist.",
+    },
+    {
       q: "Can I lower my own Accutane dose?",
       a: "No. Dose changes should be made by your prescriber, who can weigh your response, side effects and blood results.",
     },
   ],
-  sources: ["consensus", "review", "aadFaq", "dermnet", "label"],
+  sources: ["consensus", "tenMgStudy", "threeRegimens", "lowDoseCohort", "doseResponse", "alternateDay", "dermnet", "label"],
 };
 
 export default guide;

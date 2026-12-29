@@ -21,7 +21,7 @@ const guide: Guide = {
     "Tests before you start still happen in a medical setting, and everyone still has to enroll.",
   ],
   intro: [
-    "If you started isotretinoin a year ago, you may remember a prescription that expired on day eight and a **19-day lockout** after it. That rule is gone. So are a few others, and many leaflets and websites still describe the old version. Here is how iPLEDGE works now, in the order you will meet it.",
+    "If you started isotretinoin a year ago, you may remember a prescription that expired on day eight and a **19-day lockout** after it. That rule is gone. So are a few others, and many leaflets and websites still describe the old version. Here is how iPLEDGE works now, starting with what to do before your first box.",
   ],
   sections: [
     {
@@ -29,6 +29,42 @@ const guide: Guide = {
       body: [
         "Isotretinoin can cause severe birth defects. iPLEDGE is the program the FDA requires to **keep the medicine away from pregnancy**. Prescribers, pharmacies and patients all have to be enrolled before isotretinoin can be dispensed. That includes men and anyone who cannot become pregnant.",
         "It is a US program. Other countries run their own rules for the same medicine, often sold there as [Roaccutane or another brand](/guides/accutane-vs-roaccutane).",
+      ],
+    },
+    {
+      h: "Before your first prescription",
+      body: [
+        "You cannot sign yourself up. Your prescriber enrolls you, and what comes next depends on whether you can become pregnant.",
+        {
+          table: {
+            caption: "What to expect before you start",
+            head: ["Step", "If you can become pregnant", "If you cannot"],
+            rows: [
+              ["Enrollment", "Your prescriber enrolls you.", "Your prescriber enrolls you."],
+              [
+                "Pregnancy tests",
+                "Two negative tests at least 30 days apart, in a medical setting.",
+                "None.",
+              ],
+              [
+                "Birth control",
+                "Two forms together, starting one month before, or no sexual contact that could lead to pregnancy.",
+                "Not required.",
+              ],
+              [
+                "Earliest start",
+                "About a month after your first visit.",
+                "As soon as you are enrolled and any blood tests are back.",
+              ],
+              [
+                "Every month after",
+                "A pregnancy test, a few questions to answer in iPLEDGE, and pickup within 7 days of the test.",
+                "Your prescription. There is no pickup window now.",
+              ],
+            ],
+          },
+        },
+        "If you can become pregnant, **plan for that first month**. Asking about birth control at your first visit, rather than the second, can save you weeks. The steps come from the [American Academy of Dermatology](src:aadSkin) and the [US label](src:label).",
       ],
     },
     {
@@ -129,6 +165,10 @@ const guide: Guide = {
       a: "Under the rules in force since November 15, 2026, you can repeat the pregnancy test right away, with no extra waiting period. If you have not started isotretinoin yet, that repeat test must be done in a medical setting. Contact your prescriber to arrange it.",
     },
     {
+      q: "How long does it take to start Accutane with iPLEDGE?",
+      a: "If you can become pregnant, about a month, because you need two negative pregnancy tests at least 30 days apart and a month of birth control first. If you cannot become pregnant, you can start once your prescriber has enrolled you and any blood tests are back.",
+    },
+    {
       q: "Do men have to register with iPLEDGE?",
       a: "Yes. Every patient who gets isotretinoin in the United States must be enrolled. Patients who cannot become pregnant no longer have a 30-day pickup window or a monthly counseling record.",
     },
@@ -137,7 +177,7 @@ const guide: Guide = {
       a: "No. The FDA says enrolled patients can keep using their existing accounts.",
     },
   ],
-  sources: ["fdaIpledge", "fdaIpledgeQa", "fdaIpledgeApproval", "aadIpledge", "medline"],
+  sources: ["fdaIpledge", "fdaIpledgeQa", "fdaIpledgeApproval", "aadIpledge", "aadSkin", "label", "medline"],
 };
 
 export default guide;

@@ -27,22 +27,23 @@ const guide: Guide = {
     {
       h: "Call now, do not just log it",
       body: [
-        "These come from the [MedlinePlus](src:medline) list of serious effects, which is longer. Its advice is to **stop taking isotretinoin** and call your doctor or get emergency medical treatment immediately. For the changes in mood, call the doctor right away. A log is for everything milder than this.",
+        "Some symptoms should not wait for your next visit. The [US label](src:label) tells patients to **stop taking isotretinoin and call their doctor right away** for these, among others.",
         {
           ul: [
-            "Headache, blurred vision, or fainting.",
-            "Stomach pain.",
-            "Back, bone, joint or muscle pain, or muscle weakness.",
-            "Trouble breathing.",
-            "Sadness, anxiety, crying spells, irritability, hallucinations, or thoughts of harming yourself.",
+            "Bad headache, blurred vision, dizziness or vomiting.",
+            "Severe stomach, chest or bowel pain.",
+            "Muscle weakness, with or without pain.",
+            "Low mood, unusual behavior, or thoughts of harming yourself.",
+            "Trouble breathing, or a swollen face or mouth. **Get emergency care.**",
           ],
         },
+        "Ordinary back or joint pain goes in the log, and you tell your doctor about it. [MedlinePlus](src:medline) is stricter and says to stop and call for any joint or muscle pain, so **if you are unsure, call**. The full list is in the [side effects guide](/guides/accutane-side-effects).",
       ],
     },
     {
       h: "What is worth writing down",
       body: [
-        "Not everything. A log you keep for six months beats a perfect one you drop in week two, so **three daily items** are enough and the rest can wait until it happens.",
+        "Less than you think. A short log you keep for six months is worth more than a perfect one you drop in week two. **Dose, dryness and anything new** are enough for most days.",
         {
           table: {
             caption: "A simple daily and weekly log",
@@ -66,9 +67,8 @@ const guide: Guide = {
         {
           photo: "track-run",
           alt: "A runner sitting on outdoor steps holding a sore knee",
-          caption: "Sore after a run you have done a hundred times? Write down the date and the distance.",
         },
-        "**Aches after exercise.** It is easy to blame the gym. The [NHS](src:nhsSide) lists muscle and joint pain as a side effect and advises against too much intense exercise, which can cause severe joint and muscle pain. MedlinePlus suggests talking to your doctor before hard physical activity such as sports.",
+        "**Aches after exercise.** It is easy to blame the gym. If you are sore after a workout you have done many times, write down the date and what you did. The [NHS](src:nhsSide) lists muscle and joint pain as a side effect and advises against too much intense exercise, which can cause severe joint and muscle pain. MedlinePlus suggests talking to your doctor before hard physical activity such as sports.",
         "**Night vision.** Isotretinoin can limit how well you see in the dark, sometimes suddenly. If headlights start to glare or a dark room takes longer to adjust to, write down when it began, tell your prescriber, and be very careful about driving at night.",
       ],
     },
@@ -101,7 +101,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "What Accutane side effects should I tell my doctor about right away?",
-      a: "MedlinePlus says to stop isotretinoin and call your doctor or get emergency treatment for serious symptoms such as headache, blurred vision, stomach pain, joint or muscle pain, or trouble breathing. Changes in mood or thoughts of self-harm also need a call right away.",
+      a: "The US label says to stop isotretinoin and call right away for a bad headache, blurred vision, severe stomach pain, muscle weakness, or changes in mood. Trouble breathing or a swollen face needs emergency care. MedlinePlus adds any joint or muscle pain, so call if you are unsure.",
     },
     {
       q: "What are the most common side effects of Accutane?",
@@ -112,7 +112,7 @@ const guide: Guide = {
       a: "A quick note with each dose is enough for dryness and breakouts. Add anything new on the day it happens, and look back once a week.",
     },
   ],
-  sources: ["medline", "nhsSide", "nhs"],
+  sources: ["label", "medline", "nhsSide", "nhs"],
 };
 
 export default guide;

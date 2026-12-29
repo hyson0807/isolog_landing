@@ -21,7 +21,7 @@ const guide: Guide = {
     "Waxing, laser skin treatments and dermabrasion wait until 6 months after your last dose.",
   ],
   intro: [
-    "Most of the rules around isotretinoin are about things already **in your bathroom cabinet or your calendar**: a multivitamin, a scrub, a waxing appointment, a beach trip. This is the list official patient information agrees on, with the reason for each. Your own leaflet and prescriber come first.",
+    "Most of the rules around isotretinoin are about things already **in your bathroom cabinet or your calendar**: a multivitamin, a scrub, a waxing appointment, a beach trip. This is the list official patient information agrees on, with the reason for each and what to do instead. Your own leaflet and prescriber come first.",
   ],
   sections: [
     {
@@ -37,22 +37,23 @@ const guide: Guide = {
         {
           photo: "avoid-vitamins",
           alt: "Vitamin tablets spilling from a plain glass bottle beside an orange and a carrot",
-          caption: "Carrots are fine. DermNet says beta-carotene is allowed. It is vitamin A in pills that adds up.",
+          caption: "Carrots are fine. DermNet says beta-carotene is allowed. It is ready-made vitamin A in pills that adds up.",
         },
         {
           ul: [
-            "**Vitamin A supplements**, and multivitamins that contain vitamin A. Isotretinoin is related to vitamin A, so the side effects add up.",
+            "**Vitamin A supplements**, and multivitamins that contain vitamin A. Isotretinoin is related to vitamin A, so the side effects add up. Check the label for vitamin A, retinol, retinyl palmitate or retinyl acetate.",
             "**Tetracycline antibiotics**, including doxycycline, minocycline and lymecycline. Together they can raise the pressure around the brain. Tell any doctor who offers you an antibiotic that you take isotretinoin.",
             "**Some blood thinners.** The [NHS](src:nhs) lists enoxaparin and dalteparin, and DermNet says warfarin needs careful monitoring.",
             "**Other acne treatments**, unless your prescriber has told you to use them.",
           ],
         },
+        "**Common painkillers are usually fine.** The [British Association of Dermatologists](src:bad) says paracetamol (acetaminophen) or ibuprofen can be taken for aches and headaches. For anything else new, including herbal products, ask a pharmacist and say you take isotretinoin.",
       ],
     },
     {
       h: "Things that touch your skin",
       body: [
-        "Skin on isotretinoin is fragile and heals more slowly. A treatment it shrugged off last year **can leave a scar** now.",
+        "Skin on isotretinoin is fragile and can heal more slowly. A treatment that was fine last year **can leave a scar** now.",
         {
           table: {
             caption: "What to stop, and what to do instead",
@@ -79,6 +80,7 @@ const guide: Guide = {
           },
         },
         "The waiting times come from [MedlinePlus](src:medline) and the [British Association of Dermatologists](src:bad). For what to use on your skin in the meantime, see [what helps with dryness](/guides/accutane-dry-lips).",
+        "Not every laser carries the same risk. A [2017 expert review](src:procedures) found too little evidence to justify delaying laser hair removal and some lighter treatments. The NHS and US labels still say to avoid them, so **ask your dermatologist** before you book or cancel anything.",
       ],
     },
     {
@@ -94,10 +96,11 @@ const guide: Guide = {
             "**Sharing your capsules** with anyone, even a friend with the same acne.",
             "[Alcohol](/guides/accutane-and-alcohol): the NHS says it is best not to drink.",
             "**Very intense exercise.** The NHS warns it can cause severe joint and muscle pain, or kidney failure. Moderate exercise is a different matter. Ask about your sport.",
-            "**Night driving** if your vision in the dark has changed.",
+            "**Night driving**, until you know whether your vision in the dark has changed. It can happen suddenly.",
+            "**Starting contact lenses** for the first time, or elective eye surgery. DermNet says to wait until 6 months after treatment for the surgery.",
           ],
         },
-        "One small surprise: the bathroom cabinet is the wrong place for the capsules themselves. MedlinePlus says to store them **away from heat and moisture**.",
+        "Do not keep the capsules in the bathroom, either. MedlinePlus says to store them **away from heat and moisture**.",
       ],
     },
     {
@@ -123,11 +126,19 @@ const guide: Guide = {
       a: "Official patient information says to avoid waxing, laser skin treatments and dermabrasion during treatment, and MedlinePlus says for 6 months afterwards.",
     },
     {
+      q: "Can I take ibuprofen or Tylenol on Accutane?",
+      a: "The British Association of Dermatologists says paracetamol (acetaminophen, the ingredient in Tylenol) or anti-inflammatories such as ibuprofen may be taken for aches or headaches. A bad headache, or one with blurred vision or vomiting, means stop isotretinoin and call your doctor.",
+    },
+    {
+      q: "Can I work out on Accutane?",
+      a: "Moderate exercise is usually fine. The NHS warns against too much intense exercise, and the US label asks you to tell your doctor if you plan hard physical activity. Muscle weakness means stop isotretinoin and call right away.",
+    },
+    {
       q: "Can I donate blood on isotretinoin?",
       a: "No. Do not donate blood while taking it or for 1 month after your treatment ends.",
     },
   ],
-  sources: ["nhs", "medline", "aad", "bad", "dermnet"],
+  sources: ["nhs", "medline", "label", "aad", "bad", "dermnet", "procedures"],
 };
 
 export default guide;

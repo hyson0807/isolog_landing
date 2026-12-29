@@ -21,7 +21,7 @@ const guide: Guide = {
     "Never take two doses to catch up. Every source agrees on that.",
   ],
   intro: [
-    "It is 11 pm, you are in bed, and you cannot remember whether you took it. Or you know you did not. The good news is that **one missed dose changes very little**. What you do in the next five minutes matters more, and the main thing is not to double up.",
+    "It is 11 pm, you are in bed, and you cannot remember whether you took it. Or you know you did not. **One missed dose changes very little.** The one thing to avoid is taking two to make up for it. Here is what to do tonight, and what to do if you have missed several.",
   ],
   sections: [
     {
@@ -30,7 +30,6 @@ const guide: Guide = {
         {
           photo: "missed-two",
           alt: "Two amber capsules side by side on dark slate, one of them in shadow",
-          caption: "Two at once is the one thing no source allows.",
         },
         "The advice depends slightly on where you live. Follow the leaflet in your own pack if it says something different.",
         {
@@ -44,14 +43,29 @@ const guide: Guide = {
             ],
           },
         },
-        "**Not sure whether you took it?** Treat it as taken and carry on tomorrow. A second capsule might be a double dose, and a skipped one is only a skipped one. If you have already taken more than you were prescribed, call for advice: Poison Control on 1-800-222-1222 in the US, or NHS 111 in the UK.",
+        "**Not sure whether you took it?** The safer assumption is that you did, so carry on tomorrow. If you were wrong, you have missed one dose. If you take another and were wrong, you have doubled it.",
+        "**Already took more than you were prescribed?** Call for advice: Poison Control on 1-800-222-1222 in the US, or NHS 111 in the UK.",
       ],
     },
     {
       h: "What one missed dose does to your course",
       body: [
-        "Think of the course as a total and not a streak. A missed dose is simply not added to your [cumulative dose](/guides/accutane-cumulative-dose-calculator), so the finish moves back **by about one dose**. If you take 40 mg a day and miss three days in a month, you are 120 mg behind, or three days.",
-        "Missing often is different. [Reviews](src:review) link courses that end on a **low total** with acne coming back. If you are skipping one dose in every four, tell your dermatologist. They need to know that before they judge whether the dose is working, and there may be an easier schedule.",
+        "A course works as a running total, so a gap does not reset it. A missed dose is simply not added to your [cumulative dose](/guides/accutane-cumulative-dose-calculator), so the finish moves back **by about one dose**. If you take 40 mg a day and miss three days in a month, you are 120 mg behind, or three days.",
+        "Missing often is different. A [US study of 19,907 people](src:relapseStudy) linked a **lower total** with acne coming back more often. If you miss one dose in every four, a six-month course is really four and a half months of medicine.",
+      ],
+    },
+    {
+      h: "If you have missed several days",
+      body: [
+        {
+          ul: [
+            "**Go back to your usual dose**, not a bigger one. Nothing needs to be made up.",
+            "**Call your prescriber if you have been off it for a week or more**, or if you stopped because of a side effect. They may want to change the plan before you restart.",
+            "**Say so at your next visit**, even if you feel awkward. If they do not know, a slow result can look like the dose is too low.",
+            "**Keep using contraception** if you can become pregnant. The pregnancy rules cover gaps in treatment and the month after your last dose.",
+          ],
+        },
+        "If you ran out because of a pharmacy or [iPLEDGE](/guides/ipledge-program) delay, call the prescriber's office the same day. Do not borrow capsules from someone else.",
       ],
     },
     {
@@ -89,11 +103,15 @@ const guide: Guide = {
       a: "No. It only delays your cumulative total by one dose. Tell your dermatologist if you miss doses often.",
     },
     {
+      q: "What if I missed a week of Accutane?",
+      a: "Do not take extra to catch up. Call your prescriber before you restart, especially if a side effect was the reason. If you can become pregnant, keep using contraception through the gap.",
+    },
+    {
       q: "Does it matter what time I take isotretinoin?",
       a: "The NHS advises taking it at the same times each day and with food.",
     },
   ],
-  sources: ["nhs", "medline", "review", "bad", "label"],
+  sources: ["nhs", "medline", "label", "relapseStudy", "bad"],
 };
 
 export default guide;

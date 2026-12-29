@@ -18,10 +18,10 @@ const guide: Guide = {
   takeaways: [
     "Isotretinoin shrinks the skin's oil glands, so they make much less sebum.",
     "That is why it clears acne, and also why your lips crack.",
-    "The drop is temporary. Oil usually returns to some degree, even when the acne does not.",
+    "Oil drops within about 4 weeks. After treatment it comes back at least partly in most people, even when the acne does not.",
   ],
   intro: [
-    "A few weeks into isotretinoin, people notice the same odd thing: they reach the end of the day and **their face is not shiny**. For someone who has carried blotting paper since they were fourteen, that can feel like the best part. Here is what is happening, and whether it stays.",
+    "A few weeks into isotretinoin, many people reach the end of the day and notice that **their face is not shiny**. If you have carried blotting paper since you were fourteen, that can feel like the best part. This page explains why it happens, how fast, and whether it stays.",
   ],
   sections: [
     {
@@ -32,32 +32,32 @@ const guide: Guide = {
           alt: "A hand holding translucent blotting paper with faint oil marks up to the light",
         },
         "The oil is called **sebum**. In normal amounts it keeps skin supple and slows water loss. In large amounts it helps block pores and feeds the bacteria involved in acne.",
-        "So oil is not dirt, and you cannot wash the problem away. It is made in **glands under the surface**, and a stronger cleanser only strips what has already come out.",
+        "You cannot wash the problem away. Oil is made in **glands under the surface**, and a stronger cleanser only strips what has already come out.",
       ],
     },
     {
       h: "What isotretinoin changes",
       body: [
         "It works at the source. The [US label](src:label) describes a **reduction in the size of the oil glands**, along with less oil coming out of them. The [British Association of Dermatologists](src:bad) adds that it cuts keratin, the outer layer of skin that can plug a pore.",
-        "Less oil, fewer plugs, fewer bacteria, less inflammation. The American Academy of Dermatology calls it the only acne treatment that acts on **all four causes** at once, and that is why it works when others have not.",
+        "With less oil there are fewer blocked pores, fewer bacteria and less inflammation. The [American Academy of Dermatology](src:aadFaq) calls it the only acne treatment that acts on **all four causes**, which is why it can work when others have not.",
+        "It is quick, too. In a [1980 trial](src:oilStudy), oil output had fallen by **75% at week 4**. Spots take longer to follow, so less shine with the same number of spots is a normal stage. Here is [when clearer skin usually comes](/guides/how-long-does-accutane-take-to-work).",
       ],
     },
     {
-      h: "The price: dryness",
+      h: "Why you get so dry",
       body: [
         {
           photo: "oil-dry",
           alt: "Dry cracked ground with one patch of moist earth in low sun",
-          caption: "Lips go first. They had the least protection to begin with.",
         },
-        "The glands do not know which oil you wanted to keep. The same change that clears acne brings [dry lips](/guides/accutane-dry-lips), dry skin, dry eyes and a dry nose. It follows the dose, so **more milligrams usually means more dryness**.",
-        "It also means your old routine is now too harsh. Foaming cleansers, toners and acids made for oily skin will sting. Switch to a gentle cleanser and a plain moisturizer **before it starts to hurt**.",
+        "The same change that clears acne brings [dry lips](/guides/accutane-dry-lips), dry skin, dry eyes and a dry nose. It follows the dose, so **more milligrams usually means more dryness**.",
+        "Your old routine for oily skin is now too harsh. Toners, scrubs and acids are likely to sting, and foaming cleansers can be too stripping. Switch to a gentle cleanser and a plain moisturizer **in the first week**, before it starts to hurt.",
       ],
     },
     {
       h: "Does the oil come back?",
       body: [
-        "Usually, at least in part. The US label calls the decrease **temporary**, and says it depends on the dose and on how long you were treated. How much returns varies from person to person.",
+        "Usually, at least in part, and how fast varies a lot. A [small study](src:oilAfter) measured 20 people after they stopped. In 7 of them, oil was **back to its old level by week 30**. In 8 others it was still 30% to 80% lower as late as week 80. The US label calls the decrease temporary and says it depends on the dose and how long you were treated.",
         "Oil coming back does **not mean acne is coming back**. DermNet says at least half of patients have a long-lasting response after one adequate course. If breakouts do return, tell your dermatologist early.",
       ],
     },
@@ -77,7 +77,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "Does Accutane permanently reduce oil?",
-      a: "Oil production drops sharply during treatment and tends to recover partly afterwards. The long-term result varies between people.",
+      a: "Not reliably. Oil drops sharply during treatment and the US label calls the decrease temporary. In a small study, some people were back to their old level within 30 weeks, and others were still less oily after 80 weeks.",
     },
     {
       q: "Can I take isotretinoin just for oily skin?",
@@ -88,7 +88,7 @@ const guide: Guide = {
       a: "Because it reduces sebum, the oil that protects the skin barrier and slows water loss.",
     },
   ],
-  sources: ["dermnet", "review", "nhs", "label", "bad", "aadFaq"],
+  sources: ["label", "oilStudy", "oilAfter", "bad", "aadFaq", "dermnet", "review", "nhs"],
 };
 
 export default guide;

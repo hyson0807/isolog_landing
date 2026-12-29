@@ -33,7 +33,7 @@ const guide: Guide = {
             head: ["Name", "Where you will hear it"],
             rows: [
               ["Isotretinoin", "Everywhere. It is the generic name."],
-              ["Accutane", "The original US brand. People still use it for any version."],
+              ["Accutane", "United States. Also what many people call any version."],
               ["Roaccutane", "UK, much of Europe, Australia"],
               ["Reticutan", "UK"],
               ["Absorica, Amnesteem, Claravis, Myorisan, Zenatane", "United States"],
@@ -42,7 +42,7 @@ const guide: Guide = {
             ],
           },
         },
-        "The original Accutane is [listed by MedlinePlus](src:medline) as **no longer on the market** in the US. The name outlived it, in the way people say Kleenex. If a US pharmacist hands you a box with a name you do not know, look for the word isotretinoin on it.",
+        "You may read that Accutane was discontinued. The original version did leave the US market, and MedlinePlus still lists it that way. The name has since come back: the [American Academy of Dermatology](src:aadSkin) lists **Accutane among the brands available in the US today**. Either way, most people who say Accutane mean isotretinoin in general. Whatever name is on your box, look for the word isotretinoin.",
       ],
     },
     {
@@ -53,8 +53,9 @@ const guide: Guide = {
           alt: "Three amber softgel capsules of slightly different sizes on white paper",
           caption: "Size and color are up to the manufacturer. Check the strength in milligrams on the box.",
         },
-        "For the effect and the side effects, the active ingredient is what counts, and it is **the same in all of them**. So are [the precautions](/guides/what-to-avoid-on-accutane), including the ones on pregnancy.",
-        "Food is where they can differ. Ordinary isotretinoin needs a meal with some fat: DermNet says absorption may be **halved on an empty stomach**. A newer type called isotretinoin-lidose can be taken without food. That is why swapping one for the other is a question for your pharmacist, even when the milligrams match.",
+        "The active ingredient decides the effect and the side effects, and it is **the same in all of them**. So are [the precautions](/guides/what-to-avoid-on-accutane), including the ones on pregnancy.",
+        "Food is where they can differ. Ordinary isotretinoin needs a meal with some fat: DermNet says absorption may be **halved on an empty stomach**. Absorica and Absorica LD can be taken with or without food.",
+        "Milligrams are not always equal, either. The [Absorica label](src:absorica) says Absorica and Absorica LD **cannot be swapped milligram for milligram**, because the body absorbs them differently. Leave any switch to your prescriber or pharmacist.",
       ],
     },
     {
@@ -72,7 +73,7 @@ const guide: Guide = {
             "Do the instructions about food still apply?",
           ],
         },
-        "And do not buy it online to save the trip. MedlinePlus says plainly **not to buy isotretinoin over the internet**, because it skips the checks that keep it safe.",
+        "Do not buy it online to save the trip. [MedlinePlus](src:medline) says **not to buy isotretinoin over the internet**, because that skips the checks that keep it safe.",
       ],
     },
   ],
@@ -89,14 +90,14 @@ const guide: Guide = {
     },
     {
       q: "Is Accutane still sold?",
-      a: "The original Accutane brand was discontinued in the United States, but isotretinoin is widely available under other brand names and as a generic.",
+      a: "Yes, in the United States. The original version was discontinued, but the American Academy of Dermatology lists Accutane among the isotretinoin brands available today. Isotretinoin is also sold under other brand names and as a generic.",
     },
     {
       q: "Can I switch between isotretinoin brands?",
       a: "Only with your pharmacist or prescriber. Strengths and formulations differ between products.",
     },
   ],
-  sources: ["medline", "nhs", "dermnet"],
+  sources: ["aadSkin", "medline", "absorica", "nhs", "dermnet"],
 };
 
 export default guide;

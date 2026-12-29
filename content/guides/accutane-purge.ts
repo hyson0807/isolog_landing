@@ -17,11 +17,11 @@ const guide: Guide = {
   },
   takeaways: [
     "A purge is an early flare of acne. In a study of 244 patients, about one in three had one.",
-    "Most flares were mild. Severe ones happened in 4.5%.",
-    "If yours is painful, scarring or getting worse, call your dermatologist now. Do not wait it out.",
+    "It belongs to the first 1 to 2 months. Most flares are mild, and 4.5% of patients had a severe one.",
+    "Painful lumps that spread fast, open sores, fever or aching joints are not a normal purge. Call your dermatologist the same day.",
   ],
   intro: [
-    "You start isotretinoin to get rid of acne, and two weeks later you have more of it. Online you will read that this is **the purge**, that everyone goes through it, and that it proves the medicine is working. Two of those three things are wrong.",
+    "You start isotretinoin to get rid of acne, and two weeks later you have more of it. Online you will read that this is **the purge**, that everyone goes through it, and that it proves the medicine is working. Only the first part is right. This page covers how likely it is, how long it lasts, and how to tell a normal flare from one that needs a doctor.",
   ],
   sections: [
     {
@@ -46,7 +46,7 @@ const guide: Guide = {
     {
       h: "Is it a sign that it is working?",
       body: [
-        "It is not a sign either way. MedlinePlus says acne may get worse at the beginning and that this **does not mean the medicine has failed**. Not flaring does not mean it has failed either, since most people do not. [Full results take longer](/guides/how-long-does-accutane-take-to-work) for everyone.",
+        "It is not a sign either way. [MedlinePlus](src:medline) says acne may get worse at the beginning and that this **does not mean the medicine is failing**. Not flaring does not mean it is failing either, since most people do not. [Full results take months](/guides/how-long-does-accutane-take-to-work) with or without a flare.",
       ],
     },
     {
@@ -56,14 +56,42 @@ const guide: Guide = {
           photo: "purge-weeks",
           alt: "Blank calendar sheets pinned to a cork board, with crumpled ones on the desk below",
         },
-        "The AAD puts it at **1 to 2 months** before acne begins to clear. The [British Association of Dermatologists](src:bad) describes a few days or weeks. Either way it is a phase at the start and not the shape of the whole course.",
-        "Those numbers are not a reason to sit through a bad one. Tell your dermatologist about any flare, and **do not wait out two months** if it is getting worse.",
+        "The AAD says acne may worsen for **1 to 2 months** before it begins to clear. The [British Association of Dermatologists](src:bad) says a few days or weeks.",
+        "One [small trial](src:flareByWeek) shows how it fades. Among people taking 20 mg a day, 45% had new inflamed lumps at the week 2 check and 39% at week 4. **At week 16, nobody did.** The trial counted any new lump, so its figures are higher than the one in three above.",
+      ],
+    },
+    {
+      h: "Normal flare, or time to call?",
+      body: [
+        "No guideline gives a day when a flare stops being normal. What matters more is how it looks and which way it is heading.",
+        {
+          table: {
+            caption: "A practical guide. When in doubt, move down a row.",
+            head: ["What you see", "What to do"],
+            rows: [
+              [
+                "More of your usual spots in the first weeks",
+                "Keep taking your dose. Mention it at your next visit.",
+              ],
+              [
+                "Clearly worse than before you started, for more than 2 or 3 weeks",
+                "Call the office this week.",
+              ],
+              ["New deep lumps, or spots that are leaving scars", "Call the office this week."],
+              [
+                "Painful lumps spreading fast, open sores or crusts, fever, aching joints",
+                "Call the same day.",
+              ],
+            ],
+          },
+        },
+        "The last row describes **acne fulminans**, a rare and severe form of acne. In a [study of 28 people](src:fulminans) who developed it on isotretinoin, half had it within about 45 days of starting. It is treatable, but it needs a dermatologist quickly.",
       ],
     },
     {
       h: "Can you avoid it?",
       body: [
-        "You cannot rule it out, but the starting dose matters. [DermNet](src:dermnet) lists flares as a particular risk when the starting dose is **above 0.5 mg per kilogram a day**. For a 60 kg person that is more than 30 mg.",
+        "You cannot rule it out, but the starting dose matters. [DermNet](src:dermnet) lists flares as a particular risk when the starting dose is **above 0.5 mg per kilogram a day**. For someone who weighs 60 kg (132 lb), that is more than 30 mg.",
         "In the 2008 study, severe flares were more likely in men and in people who began with severe acne, many blackheads and whiteheads, or nodules on the trunk. If that sounds like you, ask before you start whether **a lower first dose** makes sense. Do not lower it yourself.",
       ],
     },
@@ -73,16 +101,16 @@ const guide: Guide = {
         {
           photo: "purge-hands",
           alt: "Hands folded in a lap on the edge of a bathtub, next to a towel and a cream tube",
-          caption: "Leaving your skin alone is harder than it sounds, and it is most of the job.",
         },
         {
           ul: [
             "**Keep taking your prescribed dose** unless your prescriber changes it.",
             "**Leave spots alone.** Skin on isotretinoin is fragile and marks more easily.",
             "Keep skincare gentle: [moisturizer and sunscreen](/guides/accutane-dry-lips), no exfoliants or other acne treatments unless your prescriber says so.",
+            "**Take a photo once a week** in the same light. Day to day you cannot see a trend. Over four photos you can.",
           ],
         },
-        "Get in touch early if the flare is **severe, painful or scarring**. Severe flares can leave permanent scars, and your dermatologist can change the dose or add treatment.",
+        "If it is bad, you do not have to sit through it. Your dermatologist can change the dose or add treatment. [UK guidelines](src:nice), for example, tell doctors to consider a course of **steroid tablets** for a flare that starts on isotretinoin.",
       ],
     },
   ],
@@ -95,7 +123,7 @@ const guide: Guide = {
   faqs: [
     {
       q: "How long does the Accutane purge last?",
-      a: "The American Academy of Dermatology says acne may worsen for 1 to 2 months before it begins to clear. If it is severe or keeps getting worse, contact your dermatologist early.",
+      a: "The American Academy of Dermatology says acne may worsen for 1 to 2 months before it begins to clear. If it is severe, leaves scars or keeps getting worse, contact your dermatologist early.",
     },
     {
       q: "Does everyone purge on Accutane?",
@@ -110,7 +138,7 @@ const guide: Guide = {
       a: "There is no sure way. Flares are a particular risk when the starting dose is above 0.5 mg/kg a day, so ask your dermatologist about your first dose. Do not change it yourself.",
     },
   ],
-  sources: ["flareStudy", "aadSkin", "bad", "dermnet", "medline", "consensus"],
+  sources: ["flareStudy", "flareByWeek", "fulminans", "nice", "aadSkin", "bad", "dermnet", "medline"],
 };
 
 export default guide;

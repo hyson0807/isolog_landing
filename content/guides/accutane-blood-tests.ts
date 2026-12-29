@@ -21,7 +21,7 @@ const guide: Guide = {
     "Fast if you are told to, and leave at least 36 hours after alcohol.",
   ],
   intro: [
-    "Your skin is the problem, so why does somebody want your blood? Because isotretinoin can change two things **you cannot feel**: how your liver is coping, and how much fat is in your blood. A test finds that early, while it is still simple to fix.",
+    "You came about your skin, and now somebody wants your blood. The reason is that isotretinoin can change two things **you cannot feel**: how your liver is coping, and how much fat is in your blood. A test finds that early, while it is still simple to fix. Here is what gets checked, how to prepare, and what a high result means.",
   ],
   sections: [
     {
@@ -48,7 +48,31 @@ const guide: Guide = {
             ],
           },
         },
-        "The percentages come from the [US label](src:label), which also says the changes in blood fats **reversed when treatment stopped**. A raised result is common enough that your prescriber will have seen many. It usually leads to a repeat test or a dose change.",
+        "The percentages come from the [US label](src:label), which also says the changes in blood fats **reversed when treatment stopped**.",
+      ],
+    },
+    {
+      h: "What if a result comes back high?",
+      body: [
+        "It is common, and it rarely means the end of treatment. What happens next depends on which number and how high.",
+        {
+          table: {
+            caption: "What the US label says about raised results",
+            head: ["Result", "What usually happens"],
+            rows: [
+              [
+                "Triglycerides raised",
+                "Some people brought them down with weight loss, less fat and alcohol, and a lower dose, while staying on treatment.",
+              ],
+              [
+                "Liver enzymes raised",
+                "Some settled with a lower dose, or while carrying on. If they do not settle, the medicine is stopped.",
+              ],
+            ],
+          },
+        },
+        "Before you worry, think back over the last few days. **Eating before the test, drinking alcohol or a very hard workout** can all shift the numbers. Tell your prescriber about any of them.",
+        "A blood test does not replace symptoms. Severe stomach pain, vomiting, dark urine, or yellow skin or eyes mean **stop taking isotretinoin and call right away**, even if your last test was normal.",
       ],
     },
     {
@@ -58,7 +82,7 @@ const guide: Guide = {
           photo: "blood-tubes",
           alt: "A single capped sample tube resting on a folded form",
         },
-        "Less than you might fear, or more, depending on where you live. The US label suggests checking blood fats before you start and then every week or two **until the response is clear**, which usually takes about 4 weeks.",
+        "It depends on where you live and who treats you. The US label suggests checking blood fats before you start and then every week or two **until your response is clear**, which usually takes about 4 weeks.",
         "[DermNet](src:dermnet) takes a lighter view: in an otherwise healthy person, blood tests are generally not needed, though some countries require them. It does recommend them for people on a **high dose**, on a course of more than 12 months, or with risks such as a family history of high blood fats, viral hepatitis or high alcohol intake.",
         "Pregnancy testing is stricter. In the US, [iPLEDGE](/guides/ipledge-program) requires negative tests in a medical setting before you start, then **one every month**. Your prescriber can let you do the later ones at home.",
       ],
@@ -75,7 +99,9 @@ const guide: Guide = {
           ul: [
             "**Ask whether to fast.** Blood fats are usually measured on an empty stomach. Your clinic will tell you for how long.",
             "**Leave alcohol out.** The US label says at least 36 hours. Here is [why the two do not mix](/guides/accutane-and-alcohol).",
-            "**Do not skip your capsule** to improve the result, unless you were told to.",
+            "**Skip the hard workout** the day before, or tell the clinic about it. Strenuous exercise can raise a muscle enzyme called CPK.",
+            "**Take your capsule as usual**, unless you were told not to.",
+            "**Ask whether you can drink water** while you fast. Usually you can.",
           ],
         },
       ],
@@ -83,7 +109,7 @@ const guide: Guide = {
     {
       h: "Getting more out of the visit",
       body: [
-        "The blood is the quick part. The conversation is where your dose gets decided, so arrive with **your dose history**: what you took, what you missed, and when the dose changed. Add the [side effects you wrote down](/guides/how-to-track-accutane-side-effects) as they happened.",
+        "The visit is also where your dose gets decided, so arrive with **your dose history**: what you took, what you missed, and when the dose changed. Add the [side effects you wrote down](/guides/how-to-track-accutane-side-effects) as they happened.",
         "Then ask three questions. **Were any results out of range? Does that change my dose? When is the next one?** If you were told a number was “a bit high,” ask what it was, so you can compare it next time.",
       ],
     },
@@ -102,6 +128,10 @@ const guide: Guide = {
     {
       q: "How often do you need blood work on isotretinoin?",
       a: "It depends on your country, dose and risk factors. Your prescriber sets the schedule. In the US, people who can become pregnant need a pregnancy test every month, which can be done at home if the prescriber permits it.",
+    },
+    {
+      q: "What happens if my triglycerides are high on Accutane?",
+      a: "About one in four people have a marked rise. The US label says some brought it down with weight loss, less dietary fat and alcohol, and a lower dose, without stopping. Your prescriber will decide, often after a repeat test.",
     },
     {
       q: "Do I need to fast before an Accutane blood test?",

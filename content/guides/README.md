@@ -29,6 +29,21 @@ The order is fixed by the page: title, cover photo, "The short version", intro, 
 - **Be concrete.** Work an example in milligrams, name the day, give the question to ask. When sources disagree, show both.
 - **Cite in the sentence** with `[DermNet](src:dermnet)` at the claim that matters most, and list the key in `sources`.
 
+## Check before publishing
+
+Read the guide once per question. A "no" means rewrite, not polish.
+
+1. **Answer:** do the title, takeaways and first section answer the search on their own, with a number or an action?
+2. **Plain:** would a 15-year-old on their first box follow it? Explain a term the first time (mg/kg, triglycerides), and give weights in kg and lb.
+3. **Next step:** does each section leave the reader with something to do, ask or stop doing?
+4. **Normal or urgent:** can the reader tell which symptoms are expected and which need a call? Use the three levels in `accutane-side-effects` (emergency / stop and call / tell your doctor), taken from the Medication Guide in the US label. No other guide may contradict them.
+5. **True today:** is every number in the source, with the right year and study size? Say so when a study is small or had no comparison group.
+6. **Honest:** where sources disagree or nobody knows, does the page say that?
+7. **Follow-up:** does it answer the next question ("I already did it", "it came back high", "what if it does not work")?
+8. **No padding:** delete clever lines and captions that carry no information.
+
+Known traps: MedlinePlus on isotretinoin was last revised in 2018, so check brands and iPLEDGE elsewhere. A low daily dose and a low total dose are different things.
+
 ## Photos
 
 - One cover and usually two photos inside. A photo should add something the text does not, and its caption should be worth reading. Skip the caption if it only describes the photo.
