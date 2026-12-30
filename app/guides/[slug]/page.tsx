@@ -4,9 +4,8 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Image from "next/image";
-import ArticleFrame, { WideCover } from "@/components/guides/ArticleFrame";
+import ArticleFrame from "@/components/guides/ArticleFrame";
 import AppPanel from "@/components/guides/AppPanel";
-import GuideCover from "@/components/guides/GuideCover";
 import CumulativeDoseCalculator from "@/components/guides/CumulativeDoseCalculator";
 import DataTable from "@/components/guides/DataTable";
 import RichText from "@/components/guides/RichText";
@@ -200,34 +199,10 @@ export default async function GuidePage({ params }: Props) {
         <ArticleFrame
           crumb={guide.category}
           h1={guide.h1}
-          top={
-            // A guide with a tool opens on the tool; its cover follows below.
-            Tool ? (
-              <div className="mt-5 lg:mt-10">
-                <Tool />
-              </div>
-            ) : (
-              <>
-                <p className="mt-4 text-[17px] leading-relaxed text-ink-2">{guide.summary}</p>
-                <WideCover cover={guide.cover} />
-              </>
-            )
-          }
-          toc={[
-            ...guide.sections.map((s, i) => ({ id: `section-${i + 1}`, label: s.h })),
-            { id: "questions", label: "Common questions" },
-          ]}
+          summary={guide.summary}
+          cover={guide.cover}
+          tool={Tool && <Tool />}
         >
-          {Tool && (
-            <GuideCover
-              photo={guide.cover.photo}
-              alt={guide.cover.alt}
-              text={guide.cover.text}
-              sizes={COLUMN_SIZES}
-              className="mb-8 rounded-2xl"
-            />
-          )}
-
           <section aria-labelledby="takeaways" className="rounded-2xl bg-white p-6 sm:p-8">
             <h2 id="takeaways" className="text-xl font-medium text-ink">
               The short version

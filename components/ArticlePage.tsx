@@ -5,7 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Reveal from "@/components/Reveal";
 import AppPanel from "@/components/guides/AppPanel";
-import ArticleFrame, { WideCover, type Cover, type TocItem } from "@/components/guides/ArticleFrame";
+import ArticleFrame, { type Cover } from "@/components/guides/ArticleFrame";
 import KeepReading from "@/components/guides/KeepReading";
 import { formatGuideDate, getGuide, type Guide } from "@/content/guides";
 import { SITE_URL } from "@/lib/constants";
@@ -112,7 +112,6 @@ export default function ArticlePage({
   summary,
   cover,
   lede,
-  toc,
   next,
   nextTitle,
   app,
@@ -124,8 +123,6 @@ export default function ArticlePage({
   summary: string;
   cover: Cover;
   lede: ReactNode;
-  /** The ids of the ArticleSections, in order. */
-  toc: TocItem[];
   /** Guide slugs for the "Keep reading" block. */
   next: string[];
   nextTitle?: string;
@@ -142,13 +139,8 @@ export default function ArticlePage({
         <ArticleFrame
           crumb={info.crumb}
           h1={info.h1}
-          top={
-            <>
-              <p className="mt-4 max-w-3xl text-[17px] leading-relaxed text-ink-2">{summary}</p>
-              <WideCover cover={cover} />
-            </>
-          }
-          toc={toc}
+          summary={summary}
+          cover={cover}
         >
           <p className="text-lg leading-[1.7] text-ink sm:text-xl">{lede}</p>
           <p className="mt-6 text-sm text-ink-3">

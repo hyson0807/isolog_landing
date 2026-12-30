@@ -137,16 +137,6 @@ export default function AccutaneTrackerPage() {
         text: "Your course,\nfrom day one",
       }}
       lede="An Accutane (isotretinoin) course runs for months, and the results depend on taking it consistently. This guide covers what an accutane tracker does, why your cumulative dose matters, and how to keep doses, reminders, side effects, and alcohol all in one place."
-      toc={[
-        { id: "what", label: "What is an Accutane tracker?" },
-        { id: "compare", label: "The best way to track Accutane" },
-        { id: "cumulative-dose", label: "Cumulative dose, explained" },
-        { id: "reminders", label: "Daily doses and reminders" },
-        { id: "side-effects", label: "Side effects, skin and alcohol" },
-        { id: "missed-dose", label: "What if I miss a dose?" },
-        { id: "questions", label: "Questions between appointments" },
-        { id: "personal-note", label: "A personal note" },
-      ]}
       next={NEXT_GUIDES}
       nextTitle="Go deeper"
       app={{

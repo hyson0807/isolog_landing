@@ -62,12 +62,6 @@ export default function AccutaneCommunityPage() {
       }}
       lede="The best-known Accutane community is r/Accutane on Reddit. Acne.org has older forums full of personal logs, Drugs.com has a small support group, and IsoLog has a community inside its tracker app. Which one suits you depends on whether you want answers, company or a diary to follow."
       next={["how-to-track-accutane-side-effects", "accutane-purge", "accutane-dry-lips"]}
-      toc={[
-        { id: "compare", label: "Forums and support groups compared" },
-        { id: "isolog", label: "What the IsoLog community is like" },
-        { id: "stories", label: "Reading other people's stories" },
-        { id: "doctor", label: "When to call your doctor" },
-      ]}
       app={{
         h: "Read the IsoLog community",
         screen: "community",
