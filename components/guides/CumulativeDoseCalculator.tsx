@@ -107,8 +107,8 @@ export default function CumulativeDoseCalculator() {
   };
 
   return (
-    <div className="text-ink md:grid md:grid-cols-2 md:gap-5">
-      <div className="space-y-5 rounded-t-3xl bg-white p-4 min-[380px]:p-5 md:space-y-7 md:rounded-[28px] md:p-7 lg:p-10">
+    <div className="text-ink md:grid md:grid-cols-[1.12fr_1fr] md:gap-3">
+      <div className="space-y-5 rounded-t-3xl bg-white p-4 min-[380px]:p-5 md:space-y-6 md:rounded-3xl md:p-6">
         <div className={changed ? "space-y-5" : "grid grid-cols-[1.55fr_1fr] gap-3"}>
           <div className="min-w-0">
             <label htmlFor="calc-weight" className={LABEL}>
@@ -284,11 +284,11 @@ export default function CumulativeDoseCalculator() {
         </div>
       </div>
 
-      <div className="rounded-b-3xl bg-[#fbe3d3] p-4 min-[380px]:p-5 md:flex md:flex-col md:justify-between md:rounded-[28px] md:p-7 lg:p-10">
+      <div className="rounded-b-3xl bg-[#fbe3d3] p-4 min-[380px]:p-5 md:flex md:flex-col md:justify-between md:rounded-3xl md:p-6">
         <div aria-live="polite">
-          <p className="text-[15px] text-ink-2 lg:text-lg">{out.label}</p>
+          <p className="text-[15px] text-ink-2">{out.label}</p>
           <p
-            className={`mt-1 text-balance text-[34px] font-medium leading-[1.08] tracking-[-0.025em] tabular-nums lg:mt-3 lg:text-[clamp(44px,4.6vw,76px)] ${
+            className={`mt-1 text-balance text-[34px] font-medium leading-[1.08] tracking-[-0.025em] tabular-nums md:mt-2 md:text-[42px] ${
               out.value ? "" : "text-ink/25"
             }`}
           >
@@ -296,16 +296,16 @@ export default function CumulativeDoseCalculator() {
           </p>
         </div>
         <div className="mt-6">
-          <div className="relative h-2.5 rounded-full bg-white lg:h-4" aria-hidden>
+          <div className="relative h-2.5 rounded-full bg-white md:h-3" aria-hidden>
             <div className="absolute inset-0 overflow-hidden rounded-full">
               <div
                 className="h-full rounded-full bg-brand transition-transform duration-300"
                 style={{ transform: `translateX(${Math.min(100, (out.perKg / HIGH) * 100) - 100}%)` }}
               />
             </div>
-            <span className="absolute -top-[3px] h-4 w-0.5 bg-ink lg:h-[22px]" style={{ left: `${(LOW / HIGH) * 100}%` }} />
+            <span className="absolute -top-[3px] h-4 w-0.5 bg-ink md:h-[18px]" style={{ left: `${(LOW / HIGH) * 100}%` }} />
           </div>
-          <div className="relative mt-2.5 flex justify-between text-sm tabular-nums text-ink-2 lg:mt-4 lg:text-base">
+          <div className="relative mt-2.5 flex justify-between text-sm tabular-nums text-ink-2">
             <span>
               <span className="font-medium text-ink">{Math.round(out.perKg)}</span> mg/kg
               <span className="sr-only"> so far</span>
@@ -315,7 +315,7 @@ export default function CumulativeDoseCalculator() {
             </span>
             <span aria-hidden>{HIGH}</span>
           </div>
-          <p className="mt-5 text-balance text-sm text-ink-2 lg:mt-8 lg:text-[15px]">
+          <p className="mt-5 text-balance text-sm text-ink-2">
             Not a stop date. Your dermatologist decides that.
           </p>
         </div>

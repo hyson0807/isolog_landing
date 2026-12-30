@@ -63,8 +63,8 @@ Once enabled, the site fires `PageVisit` on load and a `Custom` event named `Dow
 - `lib/seo.ts` — `OG_BASE`, the shared Open Graph fields
 - `app/page.tsx` — landing page sections
 - `components/` — Header, Footer, StoreBadges, RedditPixel, LegalLayout, Reveal
-- `app/globals.css` — `wide` (edge-to-edge frame of the header, footer, guides, FAQ and calculator) and `page-title`
-- `components/guides/ArticleFrame.tsx` — layout of every article: title, cover and text in one centered column, tools full width
+- `app/globals.css` — `wide` (edge-to-edge frame of the header, footer, guide list and FAQ) and `page-title`
+- `components/guides/ArticleFrame.tsx` — layout of every article: title, cover and text in one centered column
 - `components/ArticlePage.tsx` — meta tags, schema and page around hand-written articles (tracker, community)
 - `components/landing/` — homepage scenes. The components only render markup; `motion.ts` finds the elements marked `data-m`
   and moves them with the scroll, and `landing.css` (scoped to `#landing`) holds the layout
