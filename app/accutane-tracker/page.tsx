@@ -291,22 +291,6 @@ export default function AccutaneTrackerPage() {
           5&nbsp;mg capsules instead of 10&nbsp;mg.
         </p>
         <p className={P}>
-          The biggest thing I&apos;ve learned is that you have to find the
-          &quot;sweet spot&quot; for your own skin. Roughly how I think
-          about it:
-        </p>
-        <ul className={UL}>
-          <li>
-            One capsule every 2 days and skin stays clear? Try stretching
-            to every 3 days.
-          </li>
-          <li>Still clear? Try every 4 days.</li>
-          <li>
-            Acne comes back at every 4 days? Then every 3 days is probably
-            your maintenance rhythm.
-          </li>
-        </ul>
-        <p className={P}>
           After 6+ years, the two side effects I personally notice most
           are slower skin healing — marks and small scratches take longer
           to fade — and more facial redness, since my skin has grown more

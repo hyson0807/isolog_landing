@@ -6,7 +6,7 @@ export const PAGE_UPDATED = {
   home: "2026-12-30",
   about: "2026-12-29",
   faq: "2026-12-30",
-  tracker: "2026-12-26",
+  tracker: "2026-12-30",
   community: "2026-12-26",
   legal: "2026-12-30",
 } as const;
