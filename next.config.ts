@@ -12,6 +12,8 @@ const nextConfig: NextConfig = {
   // Adds ?dpl=<commit> to script and style URLs, so every deploy is fetched
   // fresh and a bad response saved during the last one is never reused.
   deploymentId: commit.slice(0, 12),
+  // The same for images, read by lib/imageLoader.ts.
+  env: { ASSET_VERSION: commit.slice(0, 12) },
   images: {
     // Resized copies are made at build time by scripts/build-images.mjs,
     // which reads the widths below from this file.
