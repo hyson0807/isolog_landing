@@ -166,6 +166,7 @@ export function startLanding(root: HTMLElement): () => void {
     [x, y, w, h]: [number, number, number, number],
     k: number,
     top: number,
+    lowest: number,
   ) => {
     const shotW = phoneW * 0.97 * k;
     const shotH = shotW * (1800 / 828);
@@ -174,7 +175,7 @@ export function startLanding(root: HTMLElement): () => void {
       width: `${shotW * w}px`,
       height: `${shotH * h}px`,
       left: `${(phoneW - shotW * w) / 2}px`,
-      top: `${top}px`,
+      top: `${Math.min(top, lowest - shotH * h)}px`,
       borderRadius: `${16 * k}px`,
     });
     Object.assign(img.style, {
@@ -213,8 +214,12 @@ export function startLanding(root: HTMLElement): () => void {
       full.push([g * (col + 0.5), (H / rows) * (row + 0.5)]);
       grid.push([sx + sg * (Math.floor(d / 7) + 0.5), sy + sg * ((d % 7) + 0.5)]);
     }
-    crop(liftDose, phoneW, [0.43, 0.141, 0.526, 0.2], stacked ? 1.55 : 1.95, phoneH * 0.27);
-    crop(liftGoal, phoneW, [0.047, 0.702, 0.906, 0.16], stacked ? 1.12 : 1.26, phoneH * 0.665);
+    // Stacked, the phone runs off the bottom of the screen. The cards stay above
+    // it, also while the address bar is showing: the night stage is 100svh.
+    const nightStage = night.firstElementChild as HTMLElement;
+    const lowest = stacked ? nightStage.clientHeight - phoneTop - 24 : Infinity;
+    crop(liftDose, phoneW, [0.43, 0.141, 0.526, 0.2], stacked ? 1.55 : 1.95, phoneH * 0.27, lowest);
+    crop(liftGoal, phoneW, [0.047, 0.702, 0.906, 0.16], stacked ? 1.12 : 1.26, phoneH * 0.665, lowest);
   };
 
   // Side by side, the conversation is pinned only where all of it fits. Stacked,

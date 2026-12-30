@@ -801,6 +801,11 @@
     --pw: min(236px, 60vw);
     --pt: 340px;
 
+    /* As tall as the screen without the address bar. With svh an empty strip
+       shows below the scene once the bar is gone. */
+    .stage {
+      height: 100lvh;
+    }
     .hero {
       padding-top: 40px;
 
